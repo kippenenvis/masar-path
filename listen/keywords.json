@@ -1,0 +1,6156 @@
+[
+  {
+    "arabic": "أين",
+    "transliteration": "ayna",
+    "english_meaning": "where",
+    "frequency": 3,
+    "clip_ids": [
+      "shtooka-mohamed-haythu-ayna",
+      "ll-rashed-aljahdali-ayna",
+      "commons-ayna-al-hammam"
+    ]
+  },
+  {
+    "arabic": "السلام",
+    "transliteration": "as-salām",
+    "english_meaning": "peace",
+    "frequency": 3,
+    "clip_ids": [
+      "commons-as-salamu-alaykum",
+      "commons-wa-alaykumu-s-salam",
+      "ll-shahjina-salam"
+    ]
+  },
+  {
+    "arabic": "أبيض",
+    "transliteration": "abyaḍ",
+    "english_meaning": "white",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mohamed-abyad",
+      "ll-fjmustak-al-bahr-al-abyad-al-mutawassit"
+    ]
+  },
+  {
+    "arabic": "أهلا",
+    "transliteration": "ahlan",
+    "english_meaning": "hello",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-kareem-akbarali-ahlan",
+      "ll-zinou2go-ahlan-wa-sahlan"
+    ]
+  },
+  {
+    "arabic": "الأوسط",
+    "transliteration": "awsaṭ",
+    "english_meaning": "middle",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-nehaoua-awsat",
+      "ll-rashed-aljahdali-alshrq-alawst"
+    ]
+  },
+  {
+    "arabic": "البداية",
+    "transliteration": "al-bidāya",
+    "english_meaning": "the beginning",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mohamed-min-al-bidaya-ila-al-nihaya",
+      "shtooka-mustapha-bidaya"
+    ]
+  },
+  {
+    "arabic": "الثاني",
+    "transliteration": "ath-thānī",
+    "english_meaning": "second",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-fjmustak-tishrin-ath-thani",
+      "ll-fjmustak-kanun-ath-thani"
+    ]
+  },
+  {
+    "arabic": "الحمام",
+    "transliteration": "al-ḥammām",
+    "english_meaning": "the bathroom",
+    "frequency": 2,
+    "clip_ids": [
+      "commons-ayna-al-hammam",
+      "shtooka-mustapha-hammam"
+    ]
+  },
+  {
+    "arabic": "الخير",
+    "transliteration": "al-khayr",
+    "english_meaning": "goodness",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-fjmustak-sabah-al-khayr",
+      "ll-rashed-aljahdali-masa-al-khayr"
+    ]
+  },
+  {
+    "arabic": "السبت",
+    "transliteration": "as-sabt",
+    "english_meaning": "Saturday",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-fjmustak-as-sabt",
+      "ll-rashed-aljahdali-yawm-as-sabt"
+    ]
+  },
+  {
+    "arabic": "السلامة",
+    "transliteration": "as-salāma",
+    "english_meaning": "safety (as in 'goodbye')",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-fjmustak-maa-s-salama",
+      "ll-fjmustak-slama"
+    ]
+  },
+  {
+    "arabic": "النهاية",
+    "transliteration": "an-nihāya",
+    "english_meaning": "the end",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mohamed-min-al-bidaya-ila-al-nihaya",
+      "shtooka-mustapha-nihaya"
+    ]
+  },
+  {
+    "arabic": "اليوم",
+    "transliteration": "al-yawm",
+    "english_meaning": "today",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mohamed-al-yawm",
+      "ll-rashed-aljahdali-yawm-as-sabt"
+    ]
+  },
+  {
+    "arabic": "بحر",
+    "transliteration": "baḥr",
+    "english_meaning": "sea",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-zinou2go-bahr",
+      "ll-fjmustak-al-bahr-al-abyad-al-mutawassit"
+    ]
+  },
+  {
+    "arabic": "بسم",
+    "transliteration": "bism",
+    "english_meaning": "in the name of",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-rashed-aljahdali-bismi-llah",
+      "ll-fenakhay-bismi-llahi-r-rahmani-r-rahim"
+    ]
+  },
+  {
+    "arabic": "جزيرة",
+    "transliteration": "jazīra",
+    "english_meaning": "island",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mustapha-jazira",
+      "ll-fjmustak-shibh-jazira"
+    ]
+  },
+  {
+    "arabic": "شاء",
+    "transliteration": "shāʾa",
+    "english_meaning": "willed",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-fjmustak-in-shaa-allah",
+      "ll-rashed-aljahdali-ma-shaa-allah"
+    ]
+  },
+  {
+    "arabic": "شرق",
+    "transliteration": "sharq",
+    "english_meaning": "east",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mustapha-sharq",
+      "ll-rashed-aljahdali-alshrq-alawst"
+    ]
+  },
+  {
+    "arabic": "صباح",
+    "transliteration": "ṣabāḥ",
+    "english_meaning": "morning",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-fjmustak-sabah-al-khayr",
+      "ll-zinou2go-sabah"
+    ]
+  },
+  {
+    "arabic": "لماذا",
+    "transliteration": "limādhā",
+    "english_meaning": "why",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mohamed-limadha-lima",
+      "ll-fjmustak-limadha"
+    ]
+  },
+  {
+    "arabic": "متوسط",
+    "transliteration": "mtwst",
+    "english_meaning": "average",
+    "frequency": 2,
+    "clip_ids": [
+      "shtooka-mustapha-mtwst",
+      "ll-fjmustak-al-bahr-al-abyad-al-mutawassit"
+    ]
+  },
+  {
+    "arabic": "مرحبا",
+    "transliteration": "marḥaban",
+    "english_meaning": "hello",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-zinou2go-marhaban",
+      "ll-ali-opsylac-marhaban-bikum"
+    ]
+  },
+  {
+    "arabic": "مساء",
+    "transliteration": "masāʾ",
+    "english_meaning": "evening",
+    "frequency": 2,
+    "clip_ids": [
+      "ll-rashed-aljahdali-masa-al-khayr",
+      "ll-nehaoua-masa"
+    ]
+  },
+  {
+    "arabic": "آب",
+    "transliteration": "ab",
+    "english_meaning": "father",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-ab"
+    ]
+  },
+  {
+    "arabic": "آثار",
+    "transliteration": "athar",
+    "english_meaning": "to excite, thrill",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-athar"
+    ]
+  },
+  {
+    "arabic": "آخر",
+    "transliteration": "ākhar",
+    "english_meaning": "other",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-akhar"
+    ]
+  },
+  {
+    "arabic": "آذار",
+    "transliteration": "ādhār",
+    "english_meaning": "March",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-adhar"
+    ]
+  },
+  {
+    "arabic": "آنسة",
+    "transliteration": "ānisa",
+    "english_meaning": "Miss",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-anisa"
+    ]
+  },
+  {
+    "arabic": "أبدا",
+    "transliteration": "abadan",
+    "english_meaning": "never",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-abadan"
+    ]
+  },
+  {
+    "arabic": "أبريل",
+    "transliteration": "abrīl",
+    "english_meaning": "April",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-xana000-abril"
+    ]
+  },
+  {
+    "arabic": "أتى",
+    "transliteration": "atā",
+    "english_meaning": "to come",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-ata"
+    ]
+  },
+  {
+    "arabic": "أثاث",
+    "transliteration": "athāth",
+    "english_meaning": "furniture",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zakaria-mimouni-athath"
+    ]
+  },
+  {
+    "arabic": "أثناء",
+    "transliteration": "athnāʾa",
+    "english_meaning": "during",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-athnaa"
+    ]
+  },
+  {
+    "arabic": "أجاب",
+    "transliteration": "ajāba",
+    "english_meaning": "to answer",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ajaba"
+    ]
+  },
+  {
+    "arabic": "أجرى",
+    "transliteration": "ajra",
+    "english_meaning": "to perform",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ajra"
+    ]
+  },
+  {
+    "arabic": "أجنبي",
+    "transliteration": "ajnabī",
+    "english_meaning": "foreign",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ajnabi"
+    ]
+  },
+  {
+    "arabic": "أحب",
+    "transliteration": "aḥabba",
+    "english_meaning": "to love",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ahabba"
+    ]
+  },
+  {
+    "arabic": "أحضر",
+    "transliteration": "aḥḍara",
+    "english_meaning": "to bring",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ahdara"
+    ]
+  },
+  {
+    "arabic": "أحمر",
+    "transliteration": "aḥmar",
+    "english_meaning": "red",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ahmar"
+    ]
+  },
+  {
+    "arabic": "أحياء",
+    "transliteration": "aḥyāʾ",
+    "english_meaning": "biology",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zakaria-mimouni-ahya"
+    ]
+  },
+  {
+    "arabic": "أخ",
+    "transliteration": "akh",
+    "english_meaning": "brother",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-akh"
+    ]
+  },
+  {
+    "arabic": "أخت",
+    "transliteration": "ukht",
+    "english_meaning": "sister",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-ukht"
+    ]
+  },
+  {
+    "arabic": "أخذ",
+    "transliteration": "akhadha",
+    "english_meaning": "to take",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-akhadha"
+    ]
+  },
+  {
+    "arabic": "أخرج",
+    "transliteration": "akhraja",
+    "english_meaning": "to direct",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-akhraja"
+    ]
+  },
+  {
+    "arabic": "أخضر",
+    "transliteration": "akhḍar",
+    "english_meaning": "green",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-akhdar"
+    ]
+  },
+  {
+    "arabic": "أخيرا",
+    "transliteration": "akhīran",
+    "english_meaning": "finally",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-akhiran"
+    ]
+  },
+  {
+    "arabic": "أراد",
+    "transliteration": "arāda",
+    "english_meaning": "to want",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-arada"
+    ]
+  },
+  {
+    "arabic": "أربعة",
+    "transliteration": "arbaʿa",
+    "english_meaning": "four",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-arbaa"
+    ]
+  },
+  {
+    "arabic": "أرز",
+    "transliteration": "aruzz",
+    "english_meaning": "rice",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-aruzz"
+    ]
+  },
+  {
+    "arabic": "أريكة",
+    "transliteration": "arīka",
+    "english_meaning": "couch",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-arika"
+    ]
+  },
+  {
+    "arabic": "أزرق",
+    "transliteration": "azraq",
+    "english_meaning": "blue",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-azraq"
+    ]
+  },
+  {
+    "arabic": "أساسي",
+    "transliteration": "asasy",
+    "english_meaning": "essential",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-asasy"
+    ]
+  },
+  {
+    "arabic": "أسبوع",
+    "transliteration": "usbūʿ",
+    "english_meaning": "week",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-usbu"
+    ]
+  },
+  {
+    "arabic": "أستاذ",
+    "transliteration": "ustādh",
+    "english_meaning": "teacher",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-ustadh"
+    ]
+  },
+  {
+    "arabic": "أسد",
+    "transliteration": "asd",
+    "english_meaning": "lion",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-asd"
+    ]
+  },
+  {
+    "arabic": "أسرة",
+    "transliteration": "usra",
+    "english_meaning": "family",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-usra"
+    ]
+  },
+  {
+    "arabic": "أسطول",
+    "transliteration": "usṭūl",
+    "english_meaning": "fleet",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-ustul"
+    ]
+  },
+  {
+    "arabic": "أسف",
+    "transliteration": "āsif",
+    "english_meaning": "sorry",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-asif"
+    ]
+  },
+  {
+    "arabic": "أسفل",
+    "transliteration": "asfal",
+    "english_meaning": "below",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-asfal"
+    ]
+  },
+  {
+    "arabic": "أسلوب",
+    "transliteration": "aslwb",
+    "english_meaning": "method, style",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-aslwb"
+    ]
+  },
+  {
+    "arabic": "أسمر",
+    "transliteration": "asmar",
+    "english_meaning": "brown-skinned",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-asmar"
+    ]
+  },
+  {
+    "arabic": "أسود",
+    "transliteration": "aswad",
+    "english_meaning": "black",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-aswad"
+    ]
+  },
+  {
+    "arabic": "أصبح",
+    "transliteration": "aṣbaḥa",
+    "english_meaning": "to become",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-asbaha"
+    ]
+  },
+  {
+    "arabic": "أصدر",
+    "transliteration": "asdr",
+    "english_meaning": "to issue",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-asdr"
+    ]
+  },
+  {
+    "arabic": "أصفر",
+    "transliteration": "aṣfar",
+    "english_meaning": "yellow",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-asfar"
+    ]
+  },
+  {
+    "arabic": "أصل",
+    "transliteration": "aṣl",
+    "english_meaning": "origin",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-asl"
+    ]
+  },
+  {
+    "arabic": "أعزب",
+    "transliteration": "aʿzab",
+    "english_meaning": "single (unmarried, m.)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-azab"
+    ]
+  },
+  {
+    "arabic": "أعطى",
+    "transliteration": "aʿṭā",
+    "english_meaning": "to give",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ata"
+    ]
+  },
+  {
+    "arabic": "أعلن",
+    "transliteration": "aʿlana",
+    "english_meaning": "to announce",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-alana"
+    ]
+  },
+  {
+    "arabic": "أغسطس",
+    "transliteration": "aghusṭus",
+    "english_meaning": "August",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-aghustus"
+    ]
+  },
+  {
+    "arabic": "أغلق",
+    "transliteration": "aghlaqa",
+    "english_meaning": "to close",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-aghlaqa"
+    ]
+  },
+  {
+    "arabic": "أغنية",
+    "transliteration": "ughnīya",
+    "english_meaning": "song",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ughniya"
+    ]
+  },
+  {
+    "arabic": "أقفل",
+    "transliteration": "aqfala",
+    "english_meaning": "to lock",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-aqfala"
+    ]
+  },
+  {
+    "arabic": "أكتوبر",
+    "transliteration": "uktūbir",
+    "english_meaning": "October",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-xana000-uktubir"
+    ]
+  },
+  {
+    "arabic": "أكل",
+    "transliteration": "akala",
+    "english_meaning": "to eat",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-akala"
+    ]
+  },
+  {
+    "arabic": "أكمل",
+    "transliteration": "akmala",
+    "english_meaning": "to complete",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-akmala"
+    ]
+  },
+  {
+    "arabic": "ألف",
+    "transliteration": "alf",
+    "english_meaning": "thousand",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-alf"
+    ]
+  },
+  {
+    "arabic": "أمام",
+    "transliteration": "amām",
+    "english_meaning": "in front of",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-amam"
+    ]
+  },
+  {
+    "arabic": "أمامي",
+    "transliteration": "amāmī",
+    "english_meaning": "in front",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-amami"
+    ]
+  },
+  {
+    "arabic": "أمر",
+    "transliteration": "amr",
+    "english_meaning": "imperative",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-amr"
+    ]
+  },
+  {
+    "arabic": "أمريكا",
+    "transliteration": "amrīkā",
+    "english_meaning": "America",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-amrika"
+    ]
+  },
+  {
+    "arabic": "أمريكي",
+    "transliteration": "amrīkī",
+    "english_meaning": "American",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-amriki"
+    ]
+  },
+  {
+    "arabic": "أمس",
+    "transliteration": "ams",
+    "english_meaning": "yesterday",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ams"
+    ]
+  },
+  {
+    "arabic": "أنتج",
+    "transliteration": "antaja",
+    "english_meaning": "to produce",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-antaja"
+    ]
+  },
+  {
+    "arabic": "أنهى",
+    "transliteration": "anhā",
+    "english_meaning": "to finish",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-anha"
+    ]
+  },
+  {
+    "arabic": "أهل",
+    "transliteration": "ahl",
+    "english_meaning": "relatives",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ahl"
+    ]
+  },
+  {
+    "arabic": "أوسع",
+    "transliteration": "awsaʿ",
+    "english_meaning": "wider",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-awsa"
+    ]
+  },
+  {
+    "arabic": "أولا",
+    "transliteration": "awwalan",
+    "english_meaning": "firstly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-awwalan"
+    ]
+  },
+  {
+    "arabic": "أيار",
+    "transliteration": "ayyār",
+    "english_meaning": "May",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-ayyar"
+    ]
+  },
+  {
+    "arabic": "أيلول",
+    "transliteration": "aylūl",
+    "english_meaning": "September",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-aylul"
+    ]
+  },
+  {
+    "arabic": "إجابة",
+    "transliteration": "ijaba",
+    "english_meaning": "answer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ijaba"
+    ]
+  },
+  {
+    "arabic": "إجازة",
+    "transliteration": "ijāza",
+    "english_meaning": "vacation",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ijaza"
+    ]
+  },
+  {
+    "arabic": "إدارة",
+    "transliteration": "idāra",
+    "english_meaning": "administration",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-idara"
+    ]
+  },
+  {
+    "arabic": "إذ",
+    "transliteration": "idh",
+    "english_meaning": "since",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-idh"
+    ]
+  },
+  {
+    "arabic": "إطار",
+    "transliteration": "itar",
+    "english_meaning": "tire",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-itar"
+    ]
+  },
+  {
+    "arabic": "إعلام",
+    "transliteration": "iʿlām",
+    "english_meaning": "media",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ilam"
+    ]
+  },
+  {
+    "arabic": "إعلان",
+    "transliteration": "iʿlān",
+    "english_meaning": "advertisement",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ilan"
+    ]
+  },
+  {
+    "arabic": "إنتاج",
+    "transliteration": "intāj",
+    "english_meaning": "production",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-intaj"
+    ]
+  },
+  {
+    "arabic": "إيقاع",
+    "transliteration": "iyqaa",
+    "english_meaning": "rhythm",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-iyqaa"
+    ]
+  },
+  {
+    "arabic": "ابن",
+    "transliteration": "ibn",
+    "english_meaning": "son",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ibn"
+    ]
+  },
+  {
+    "arabic": "ابنة",
+    "transliteration": "ibna",
+    "english_meaning": "daughter",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-ibna"
+    ]
+  },
+  {
+    "arabic": "اتحاد",
+    "transliteration": "athad",
+    "english_meaning": "association, union",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-athad"
+    ]
+  },
+  {
+    "arabic": "اتصال",
+    "transliteration": "ittiṣāl",
+    "english_meaning": "a call",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ittisal"
+    ]
+  },
+  {
+    "arabic": "اثنان",
+    "transliteration": "ithnān",
+    "english_meaning": "two",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-ithnan"
+    ]
+  },
+  {
+    "arabic": "ارتفاع",
+    "transliteration": "artfaa",
+    "english_meaning": "altitude",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-artfaa"
+    ]
+  },
+  {
+    "arabic": "ارض",
+    "transliteration": "arḍ",
+    "english_meaning": "earth",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ard"
+    ]
+  },
+  {
+    "arabic": "استقلال",
+    "transliteration": "istiqlāl",
+    "english_meaning": "independence",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-istiqlal"
+    ]
+  },
+  {
+    "arabic": "استلام",
+    "transliteration": "istilām",
+    "english_meaning": "receiving",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-istilam"
+    ]
+  },
+  {
+    "arabic": "استمتاع",
+    "transliteration": "istimtāʿ",
+    "english_meaning": "enjoying",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-istimta"
+    ]
+  },
+  {
+    "arabic": "استمتع",
+    "transliteration": "astmta",
+    "english_meaning": "to enjoy",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-astmta"
+    ]
+  },
+  {
+    "arabic": "استمع",
+    "transliteration": "istamaʿa",
+    "english_meaning": "to listen",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-istamaa"
+    ]
+  },
+  {
+    "arabic": "اسم",
+    "transliteration": "ism",
+    "english_meaning": "name",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ism"
+    ]
+  },
+  {
+    "arabic": "اسمك",
+    "transliteration": "ismuka",
+    "english_meaning": "your name",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-ma-ismuka"
+    ]
+  },
+  {
+    "arabic": "اشترى",
+    "transliteration": "ishtarā",
+    "english_meaning": "to buy",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ishtara"
+    ]
+  },
+  {
+    "arabic": "اقتراح",
+    "transliteration": "iqtirāḥ",
+    "english_meaning": "suggestion",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-iqtirah"
+    ]
+  },
+  {
+    "arabic": "اقترح",
+    "transliteration": "iqtaraha",
+    "english_meaning": "to suggest",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-iqtaraha"
+    ]
+  },
+  {
+    "arabic": "الأحد",
+    "transliteration": "al-aḥad",
+    "english_meaning": "Sunday",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-ahad"
+    ]
+  },
+  {
+    "arabic": "الأحيان",
+    "transliteration": "al-aḥyān",
+    "english_meaning": "times (as in 'sometimes')",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bad-al-ahyan"
+    ]
+  },
+  {
+    "arabic": "الأربعاء",
+    "transliteration": "al-arbiʿāʾ",
+    "english_meaning": "Wednesday",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-arbia"
+    ]
+  },
+  {
+    "arabic": "الأرجح",
+    "transliteration": "al-arjaḥ",
+    "english_meaning": "the more probable",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ala-al-arjah"
+    ]
+  },
+  {
+    "arabic": "الأردن",
+    "transliteration": "al-urdunn",
+    "english_meaning": "Jordan",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-al-urdunn"
+    ]
+  },
+  {
+    "arabic": "الأزمة",
+    "transliteration": "azma",
+    "english_meaning": "crisis",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-azma"
+    ]
+  },
+  {
+    "arabic": "الإمارات",
+    "transliteration": "al-imārāt",
+    "english_meaning": "the UAE",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-al-imarat"
+    ]
+  },
+  {
+    "arabic": "الاثنين",
+    "transliteration": "al-ithnayn",
+    "english_meaning": "Monday",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-ithnayn"
+    ]
+  },
+  {
+    "arabic": "الانتخابات",
+    "transliteration": "intikhābāt",
+    "english_meaning": "elections",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-intikhabat"
+    ]
+  },
+  {
+    "arabic": "البحرين",
+    "transliteration": "al-baḥrayn",
+    "english_meaning": "Bahrain",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-al-bahrayn"
+    ]
+  },
+  {
+    "arabic": "البندقية",
+    "transliteration": "bndqya",
+    "english_meaning": "rifle",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-bndqya"
+    ]
+  },
+  {
+    "arabic": "التعاون",
+    "transliteration": "taʿāwana",
+    "english_meaning": "to cooperate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-taawana"
+    ]
+  },
+  {
+    "arabic": "التواصل",
+    "transliteration": "twasl",
+    "english_meaning": "to communicate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-twasl"
+    ]
+  },
+  {
+    "arabic": "الثلاثاء",
+    "transliteration": "ath-thulāthāʾ",
+    "english_meaning": "Tuesday",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ath-thulatha"
+    ]
+  },
+  {
+    "arabic": "الجزائر",
+    "transliteration": "al-jazāʾir",
+    "english_meaning": "Algeria",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-abdeaitali-al-jazair"
+    ]
+  },
+  {
+    "arabic": "الجغرافيا",
+    "transliteration": "jughrāfiyā",
+    "english_meaning": "geography",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ali-opsylac-jughrafiya"
+    ]
+  },
+  {
+    "arabic": "الجمعة",
+    "transliteration": "al-jumʿa",
+    "english_meaning": "Friday",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-juma"
+    ]
+  },
+  {
+    "arabic": "الجو",
+    "transliteration": "jw",
+    "english_meaning": "airspace",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-shahjina-jw"
+    ]
+  },
+  {
+    "arabic": "الحدود",
+    "transliteration": "ḥudūd",
+    "english_meaning": "border",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-hudud"
+    ]
+  },
+  {
+    "arabic": "الحمد",
+    "transliteration": "al-ḥamd",
+    "english_meaning": "praise",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-al-hamdu-li-llah"
+    ]
+  },
+  {
+    "arabic": "الخارج",
+    "transliteration": "khārij",
+    "english_meaning": "outside",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-kharij"
+    ]
+  },
+  {
+    "arabic": "الخمس",
+    "transliteration": "al-khams",
+    "english_meaning": "the five",
+    "frequency": 1,
+    "clip_ids": [
+      "spokenwiki-al-rakaiz-al-khams"
+    ]
+  },
+  {
+    "arabic": "الخميس",
+    "transliteration": "al-khamīs",
+    "english_meaning": "Thursday",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-khamis"
+    ]
+  },
+  {
+    "arabic": "الرحمن",
+    "transliteration": "ar-raḥmān",
+    "english_meaning": "the Merciful",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-bismi-llahi-r-rahmani-r-rahim"
+    ]
+  },
+  {
+    "arabic": "الرحيم",
+    "transliteration": "ar-raḥīm",
+    "english_meaning": "the Compassionate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fenakhay-bismi-llahi-r-rahmani-r-rahim"
+    ]
+  },
+  {
+    "arabic": "الركائز",
+    "transliteration": "ar-rakāʾiz",
+    "english_meaning": "the pillars",
+    "frequency": 1,
+    "clip_ids": [
+      "spokenwiki-al-rakaiz-al-khams"
+    ]
+  },
+  {
+    "arabic": "الروضة",
+    "transliteration": "rawḍa",
+    "english_meaning": "kindergarten",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-shahjina-rawda"
+    ]
+  },
+  {
+    "arabic": "الرياض",
+    "transliteration": "ar-riyāḍ",
+    "english_meaning": "Riyadh",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ar-riyad"
+    ]
+  },
+  {
+    "arabic": "السعودية",
+    "transliteration": "as-saʿūdiyya",
+    "english_meaning": "Saudi Arabia",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-xana000-as-saudiyya"
+    ]
+  },
+  {
+    "arabic": "السودان",
+    "transliteration": "as-sūdān",
+    "english_meaning": "Sudan",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-as-sudan"
+    ]
+  },
+  {
+    "arabic": "العجوز",
+    "transliteration": "ʿajūz",
+    "english_meaning": "old (person)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-shahjina-ajuz"
+    ]
+  },
+  {
+    "arabic": "العديد",
+    "transliteration": "ʿadīd",
+    "english_meaning": "numerous",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-adid"
+    ]
+  },
+  {
+    "arabic": "العراق",
+    "transliteration": "al-ʿirāq",
+    "english_meaning": "Iraq",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-iraq"
+    ]
+  },
+  {
+    "arabic": "العربية",
+    "transliteration": "al-ʿarabiyya",
+    "english_meaning": "the Arabic language",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-arabiyya"
+    ]
+  },
+  {
+    "arabic": "الغد",
+    "transliteration": "al-ghad",
+    "english_meaning": "tomorrow",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-al-ghad"
+    ]
+  },
+  {
+    "arabic": "الغوص",
+    "transliteration": "ghawṣ",
+    "english_meaning": "diving",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-ghaws"
+    ]
+  },
+  {
+    "arabic": "الفيلم",
+    "transliteration": "film",
+    "english_meaning": "movie",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-film"
+    ]
+  },
+  {
+    "arabic": "القاهرة",
+    "transliteration": "al-qāhira",
+    "english_meaning": "Cairo",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-al-qahira"
+    ]
+  },
+  {
+    "arabic": "القيادة",
+    "transliteration": "qiyāda",
+    "english_meaning": "driving",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-qiyada"
+    ]
+  },
+  {
+    "arabic": "الكويت",
+    "transliteration": "al-kuwayt",
+    "english_meaning": "Kuwait",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-al-kuwayt"
+    ]
+  },
+  {
+    "arabic": "اللقاء",
+    "transliteration": "al-liqāʾ",
+    "english_meaning": "the meeting",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-ila-al-liqa"
+    ]
+  },
+  {
+    "arabic": "المشاركة",
+    "transliteration": "mushāraka",
+    "english_meaning": "participation",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-musharaka"
+    ]
+  },
+  {
+    "arabic": "المغرب",
+    "transliteration": "al-maghrib",
+    "english_meaning": "Morocco",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-eavqwiki-al-maghrib"
+    ]
+  },
+  {
+    "arabic": "الميلاد",
+    "transliteration": "al-mīlād",
+    "english_meaning": "the birth; Christmas",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-xana000-id-al-milad"
+    ]
+  },
+  {
+    "arabic": "الناس",
+    "transliteration": "an-nās",
+    "english_meaning": "people",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-an-nas"
+    ]
+  },
+  {
+    "arabic": "النسخة",
+    "transliteration": "an-nuskhah",
+    "english_meaning": "the copy / manuscript",
+    "frequency": 1,
+    "clip_ids": [
+      "librivox-kalila-01-muqaddima"
+    ]
+  },
+  {
+    "arabic": "الواقع",
+    "transliteration": "al-wāqiʿ",
+    "english_meaning": "reality",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-fi-al-waqi"
+    ]
+  },
+  {
+    "arabic": "اليمن",
+    "transliteration": "al-yaman",
+    "english_meaning": "Yemen",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-al-yaman"
+    ]
+  },
+  {
+    "arabic": "امرأة",
+    "transliteration": "imraʾa",
+    "english_meaning": "woman",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-imraa"
+    ]
+  },
+  {
+    "arabic": "انتظر",
+    "transliteration": "intaẓara",
+    "english_meaning": "to wait",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-intazara"
+    ]
+  },
+  {
+    "arabic": "اهتمام",
+    "transliteration": "ihtimām",
+    "english_meaning": "concern",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ihtimam"
+    ]
+  },
+  {
+    "arabic": "باب",
+    "transliteration": "bāb",
+    "english_meaning": "door",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-bab"
+    ]
+  },
+  {
+    "arabic": "بات",
+    "transliteration": "bat",
+    "english_meaning": "to become, stay",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-shahjina-bat"
+    ]
+  },
+  {
+    "arabic": "بارع",
+    "transliteration": "bara",
+    "english_meaning": "skillful",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-bara"
+    ]
+  },
+  {
+    "arabic": "باكرا",
+    "transliteration": "bākiran",
+    "english_meaning": "early",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bakiran"
+    ]
+  },
+  {
+    "arabic": "بالتأكيد",
+    "transliteration": "bi-l-taʾkīd",
+    "english_meaning": "certainly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bi-l-takid"
+    ]
+  },
+  {
+    "arabic": "بالنسبة",
+    "transliteration": "balnsba",
+    "english_meaning": "regarding",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-balnsba"
+    ]
+  },
+  {
+    "arabic": "ببطء",
+    "transliteration": "bi-buṭʾ",
+    "english_meaning": "slowly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bi-but"
+    ]
+  },
+  {
+    "arabic": "بجانب",
+    "transliteration": "bi-jānib",
+    "english_meaning": "beside",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-bi-janib"
+    ]
+  },
+  {
+    "arabic": "بحيرة",
+    "transliteration": "buḥayra",
+    "english_meaning": "lake",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-buhayra"
+    ]
+  },
+  {
+    "arabic": "بخير",
+    "transliteration": "bi-khayr",
+    "english_meaning": "fine",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-bi-khayr"
+    ]
+  },
+  {
+    "arabic": "بدأ",
+    "transliteration": "badaʾa",
+    "english_meaning": "to begin",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-badaa"
+    ]
+  },
+  {
+    "arabic": "بدلا",
+    "transliteration": "badalan",
+    "english_meaning": "instead",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-badalan-min"
+    ]
+  },
+  {
+    "arabic": "بدلة",
+    "transliteration": "bdla",
+    "english_meaning": "suit",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-bdla"
+    ]
+  },
+  {
+    "arabic": "بر",
+    "transliteration": "barr",
+    "english_meaning": "land",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-barr"
+    ]
+  },
+  {
+    "arabic": "بربر",
+    "transliteration": "brbr",
+    "english_meaning": "Berber",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-brbr"
+    ]
+  },
+  {
+    "arabic": "برج",
+    "transliteration": "burj",
+    "english_meaning": "tower",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-burj"
+    ]
+  },
+  {
+    "arabic": "بركان",
+    "transliteration": "burkān",
+    "english_meaning": "volcano",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-burkan"
+    ]
+  },
+  {
+    "arabic": "برمجة",
+    "transliteration": "barmaja",
+    "english_meaning": "programming",
+    "frequency": 1,
+    "clip_ids": [
+      "spokenwiki-barmaja-programming"
+    ]
+  },
+  {
+    "arabic": "بشكل",
+    "transliteration": "bi-shakl",
+    "english_meaning": "in a … manner",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bi-shaklin-khass"
+    ]
+  },
+  {
+    "arabic": "بط",
+    "transliteration": "buṭʾ",
+    "english_meaning": "slowness",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-but"
+    ]
+  },
+  {
+    "arabic": "بطل",
+    "transliteration": "btl",
+    "english_meaning": "hero",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-btl"
+    ]
+  },
+  {
+    "arabic": "بطن",
+    "transliteration": "btn",
+    "english_meaning": "Abdomen",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-btn"
+    ]
+  },
+  {
+    "arabic": "بطيء",
+    "transliteration": "baṭīʾ",
+    "english_meaning": "slow",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bati"
+    ]
+  },
+  {
+    "arabic": "بعيدا",
+    "transliteration": "baʿīdan",
+    "english_meaning": "far away",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-baidan"
+    ]
+  },
+  {
+    "arabic": "بغداد",
+    "transliteration": "baghdād",
+    "english_meaning": "Baghdad",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-al-jahbad-baghdad"
+    ]
+  },
+  {
+    "arabic": "بقي",
+    "transliteration": "baqiya",
+    "english_meaning": "to stay",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-baqiya"
+    ]
+  },
+  {
+    "arabic": "بكم",
+    "transliteration": "bikum",
+    "english_meaning": "on you / with you (plural)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ali-opsylac-marhaban-bikum"
+    ]
+  },
+  {
+    "arabic": "بكى",
+    "transliteration": "bakā",
+    "english_meaning": "to cry",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-baka"
+    ]
+  },
+  {
+    "arabic": "بلد",
+    "transliteration": "balad",
+    "english_meaning": "country",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-balad"
+    ]
+  },
+  {
+    "arabic": "بلغ",
+    "transliteration": "blgh",
+    "english_meaning": "to reach",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-blgh"
+    ]
+  },
+  {
+    "arabic": "بناية",
+    "transliteration": "bināya",
+    "english_meaning": "building",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-binaya"
+    ]
+  },
+  {
+    "arabic": "بنت",
+    "transliteration": "bint",
+    "english_meaning": "girl",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-bint"
+    ]
+  },
+  {
+    "arabic": "بنطلون",
+    "transliteration": "banṭalūn",
+    "english_meaning": "pants",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-bantalun"
+    ]
+  },
+  {
+    "arabic": "بنين",
+    "transliteration": "banīn",
+    "english_meaning": "boys",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-banin"
+    ]
+  },
+  {
+    "arabic": "بوابة",
+    "transliteration": "bawwāba",
+    "english_meaning": "gate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ali-opsylac-bawwaba"
+    ]
+  },
+  {
+    "arabic": "بيت",
+    "transliteration": "bayt",
+    "english_meaning": "house",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-bayt"
+    ]
+  },
+  {
+    "arabic": "تأثير",
+    "transliteration": "tathyr",
+    "english_meaning": "Influence",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tathyr"
+    ]
+  },
+  {
+    "arabic": "تابع",
+    "transliteration": "taba",
+    "english_meaning": "to pursue",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-taba"
+    ]
+  },
+  {
+    "arabic": "تابوت",
+    "transliteration": "tabwt",
+    "english_meaning": "sarcophagus",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-tabwt"
+    ]
+  },
+  {
+    "arabic": "تاريخ",
+    "transliteration": "tārīkh",
+    "english_meaning": "history",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tarikh"
+    ]
+  },
+  {
+    "arabic": "تبع",
+    "transliteration": "tabiʿa",
+    "english_meaning": "to follow",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-tabia"
+    ]
+  },
+  {
+    "arabic": "تجمع",
+    "transliteration": "tajammuʿ",
+    "english_meaning": "concentration",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-tajammu"
+    ]
+  },
+  {
+    "arabic": "تحت",
+    "transliteration": "taḥt",
+    "english_meaning": "under",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-taht"
+    ]
+  },
+  {
+    "arabic": "تحقيق",
+    "transliteration": "taḥqīq",
+    "english_meaning": "achieving",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-tahqiq"
+    ]
+  },
+  {
+    "arabic": "تحمل",
+    "transliteration": "thml",
+    "english_meaning": "to endure",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-thml"
+    ]
+  },
+  {
+    "arabic": "تحية",
+    "transliteration": "taḥiyya",
+    "english_meaning": "salute",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-tahiyya"
+    ]
+  },
+  {
+    "arabic": "تدريب",
+    "transliteration": "tadrīb",
+    "english_meaning": "training",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tadrib"
+    ]
+  },
+  {
+    "arabic": "تذكر",
+    "transliteration": "tadhakkara",
+    "english_meaning": "to remember",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-tadhakkara"
+    ]
+  },
+  {
+    "arabic": "ترفيه",
+    "transliteration": "tarfīh",
+    "english_meaning": "leisure",
+    "frequency": 1,
+    "clip_ids": [
+      "spokenwiki-tarfih-leisure"
+    ]
+  },
+  {
+    "arabic": "ترك",
+    "transliteration": "taraka",
+    "english_meaning": "to leave",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-taraka"
+    ]
+  },
+  {
+    "arabic": "تسعة",
+    "transliteration": "tisʿa",
+    "english_meaning": "nine",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-tisa"
+    ]
+  },
+  {
+    "arabic": "تشرفنا",
+    "transliteration": "tasharrafnā",
+    "english_meaning": "pleased to meet you",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-tasharrafna"
+    ]
+  },
+  {
+    "arabic": "تشرين",
+    "transliteration": "tishrīn",
+    "english_meaning": "Tishrin (month name)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tishrin-ath-thani"
+    ]
+  },
+  {
+    "arabic": "تصوير",
+    "transliteration": "tswyr",
+    "english_meaning": "photography",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tswyr"
+    ]
+  },
+  {
+    "arabic": "تعادل",
+    "transliteration": "taʿādala",
+    "english_meaning": "to tie",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-taadala"
+    ]
+  },
+  {
+    "arabic": "تعريف",
+    "transliteration": "taʿrīf",
+    "english_meaning": "introducing",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tarif"
+    ]
+  },
+  {
+    "arabic": "تعلم",
+    "transliteration": "taʿallama",
+    "english_meaning": "to learn",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-taallama"
+    ]
+  },
+  {
+    "arabic": "تعليم",
+    "transliteration": "taʿlīm",
+    "english_meaning": "teaching",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-talim"
+    ]
+  },
+  {
+    "arabic": "تعليمات",
+    "transliteration": "taʿlīmāt",
+    "english_meaning": "instructions",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-talimat"
+    ]
+  },
+  {
+    "arabic": "تقريبا",
+    "transliteration": "taqrīban",
+    "english_meaning": "approximately",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-taqriban"
+    ]
+  },
+  {
+    "arabic": "تكلم",
+    "transliteration": "takallama",
+    "english_meaning": "to talk (with)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-takallama"
+    ]
+  },
+  {
+    "arabic": "تل",
+    "transliteration": "tall",
+    "english_meaning": "hill",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-tall"
+    ]
+  },
+  {
+    "arabic": "تلقى",
+    "transliteration": "talaqqā",
+    "english_meaning": "to receive",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-talaqqa"
+    ]
+  },
+  {
+    "arabic": "تلميع",
+    "transliteration": "talmīʿ",
+    "english_meaning": "shining",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-talmi"
+    ]
+  },
+  {
+    "arabic": "تماما",
+    "transliteration": "tamāman",
+    "english_meaning": "completely",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-tamaman"
+    ]
+  },
+  {
+    "arabic": "تمثال",
+    "transliteration": "tmthal",
+    "english_meaning": "statue",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tmthal"
+    ]
+  },
+  {
+    "arabic": "تموز",
+    "transliteration": "tammūz",
+    "english_meaning": "July",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-tammuz"
+    ]
+  },
+  {
+    "arabic": "تنظيم",
+    "transliteration": "tanẓīm",
+    "english_meaning": "organizing",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tanzim"
+    ]
+  },
+  {
+    "arabic": "تونس",
+    "transliteration": "tūnis",
+    "english_meaning": "Tunisia",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-eavqwiki-tunis"
+    ]
+  },
+  {
+    "arabic": "ثابت",
+    "transliteration": "thābit",
+    "english_meaning": "fixed",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-thabit"
+    ]
+  },
+  {
+    "arabic": "ثلاثة",
+    "transliteration": "thalātha",
+    "english_meaning": "three",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-thalatha"
+    ]
+  },
+  {
+    "arabic": "ثمانية",
+    "transliteration": "thamāniya",
+    "english_meaning": "eight",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-thamaniya"
+    ]
+  },
+  {
+    "arabic": "جاء",
+    "transliteration": "jāʾa",
+    "english_meaning": "to come",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jaa"
+    ]
+  },
+  {
+    "arabic": "جاف",
+    "transliteration": "jāff",
+    "english_meaning": "dry",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jaff"
+    ]
+  },
+  {
+    "arabic": "جامعة",
+    "transliteration": "jāmiʿa",
+    "english_meaning": "university",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jamia"
+    ]
+  },
+  {
+    "arabic": "جبل",
+    "transliteration": "jabal",
+    "english_meaning": "mountain",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jabal"
+    ]
+  },
+  {
+    "arabic": "جدار",
+    "transliteration": "jdar",
+    "english_meaning": "wall",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jdar"
+    ]
+  },
+  {
+    "arabic": "جديد",
+    "transliteration": "jadīd",
+    "english_meaning": "new",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jadid"
+    ]
+  },
+  {
+    "arabic": "جرى",
+    "transliteration": "jra",
+    "english_meaning": "to run",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jra"
+    ]
+  },
+  {
+    "arabic": "جريدة",
+    "transliteration": "jarīda",
+    "english_meaning": "newspaper",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-jarida"
+    ]
+  },
+  {
+    "arabic": "جسر",
+    "transliteration": "jisr",
+    "english_meaning": "bridge",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jisr"
+    ]
+  },
+  {
+    "arabic": "جسم",
+    "transliteration": "jsm",
+    "english_meaning": "body/shape",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jsm"
+    ]
+  },
+  {
+    "arabic": "جلد",
+    "transliteration": "jld",
+    "english_meaning": "leather (skin)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jld"
+    ]
+  },
+  {
+    "arabic": "جلس",
+    "transliteration": "jalasa",
+    "english_meaning": "to sit",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jalasa"
+    ]
+  },
+  {
+    "arabic": "جمع",
+    "transliteration": "jma",
+    "english_meaning": "to collect",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jma"
+    ]
+  },
+  {
+    "arabic": "جمهور",
+    "transliteration": "jmhwr",
+    "english_meaning": "public",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jmhwr"
+    ]
+  },
+  {
+    "arabic": "جميل",
+    "transliteration": "jamīl",
+    "english_meaning": "beautiful",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-jamil"
+    ]
+  },
+  {
+    "arabic": "جندي",
+    "transliteration": "jundī",
+    "english_meaning": "soldier",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-jundi"
+    ]
+  },
+  {
+    "arabic": "جنوب",
+    "transliteration": "janūb",
+    "english_meaning": "south",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-janub"
+    ]
+  },
+  {
+    "arabic": "جواز",
+    "transliteration": "jawāz",
+    "english_meaning": "passport / permit",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-jwaz-alsfr"
+    ]
+  },
+  {
+    "arabic": "جودة",
+    "transliteration": "jwda",
+    "english_meaning": "quality",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jwda"
+    ]
+  },
+  {
+    "arabic": "جورب",
+    "transliteration": "jwrb",
+    "english_meaning": "pair of socks",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-jwrb"
+    ]
+  },
+  {
+    "arabic": "جيش",
+    "transliteration": "al-jaysh",
+    "english_meaning": "the army",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-al-jaysh"
+    ]
+  },
+  {
+    "arabic": "حاسوب",
+    "transliteration": "ḥāsūb",
+    "english_meaning": "computer",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hasub"
+    ]
+  },
+  {
+    "arabic": "حافظ",
+    "transliteration": "ḥāfaẓa",
+    "english_meaning": "to keep",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-hafaza"
+    ]
+  },
+  {
+    "arabic": "حافلة",
+    "transliteration": "ḥāfila",
+    "english_meaning": "bus",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-hafila"
+    ]
+  },
+  {
+    "arabic": "حاليا",
+    "transliteration": "ḥāliyyan",
+    "english_meaning": "currently",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-haliyyan"
+    ]
+  },
+  {
+    "arabic": "حاول",
+    "transliteration": "ḥāwala",
+    "english_meaning": "to try",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-hawala"
+    ]
+  },
+  {
+    "arabic": "حب",
+    "transliteration": "ḥubb",
+    "english_meaning": "love",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-hubb"
+    ]
+  },
+  {
+    "arabic": "حج",
+    "transliteration": "al-ḥajj",
+    "english_meaning": "Pilgrimage",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-al-hajj"
+    ]
+  },
+  {
+    "arabic": "حجم",
+    "transliteration": "hjm",
+    "english_meaning": "size",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hjm"
+    ]
+  },
+  {
+    "arabic": "حد",
+    "transliteration": "ḥadd",
+    "english_meaning": "limit",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hadd"
+    ]
+  },
+  {
+    "arabic": "حديث",
+    "transliteration": "hdyth",
+    "english_meaning": "modern",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-hdyth"
+    ]
+  },
+  {
+    "arabic": "حذاء",
+    "transliteration": "ḥidhāʾ",
+    "english_meaning": "shoe",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hidha"
+    ]
+  },
+  {
+    "arabic": "حرب",
+    "transliteration": "ḥarb",
+    "english_meaning": "war",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-harb"
+    ]
+  },
+  {
+    "arabic": "حرس",
+    "transliteration": "ḥarasa",
+    "english_meaning": "to guard",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-harasa"
+    ]
+  },
+  {
+    "arabic": "حرق",
+    "transliteration": "hrq",
+    "english_meaning": "to burn",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-hrq"
+    ]
+  },
+  {
+    "arabic": "حرير",
+    "transliteration": "hryr",
+    "english_meaning": "silk",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hryr"
+    ]
+  },
+  {
+    "arabic": "حزام",
+    "transliteration": "hzam",
+    "english_meaning": "belt",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-hzam"
+    ]
+  },
+  {
+    "arabic": "حزيران",
+    "transliteration": "ḥazīrān",
+    "english_meaning": "June",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-haziran"
+    ]
+  },
+  {
+    "arabic": "حسب",
+    "transliteration": "ḥasaba",
+    "english_meaning": "according to",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-hasaba"
+    ]
+  },
+  {
+    "arabic": "حصة",
+    "transliteration": "ḥiṣṣa",
+    "english_meaning": "school hour",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hissa"
+    ]
+  },
+  {
+    "arabic": "حصل",
+    "transliteration": "ḥaṣala",
+    "english_meaning": "to get; to happen",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-hasala-ala"
+    ]
+  },
+  {
+    "arabic": "حضارة",
+    "transliteration": "hdara",
+    "english_meaning": "civilization",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-hdara"
+    ]
+  },
+  {
+    "arabic": "حضر",
+    "transliteration": "ḥaḍara",
+    "english_meaning": "to come",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-hadara"
+    ]
+  },
+  {
+    "arabic": "حفلة",
+    "transliteration": "ḥafla",
+    "english_meaning": "party",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hafla"
+    ]
+  },
+  {
+    "arabic": "حقا",
+    "transliteration": "ḥaqqan",
+    "english_meaning": "truly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-haqqan"
+    ]
+  },
+  {
+    "arabic": "حقيبة",
+    "transliteration": "ḥaqība",
+    "english_meaning": "bag",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-haqiba"
+    ]
+  },
+  {
+    "arabic": "حكم",
+    "transliteration": "hkm",
+    "english_meaning": "referee",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hkm"
+    ]
+  },
+  {
+    "arabic": "حكومة",
+    "transliteration": "hkwma",
+    "english_meaning": "government",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-hkwma"
+    ]
+  },
+  {
+    "arabic": "حلال",
+    "transliteration": "ḥalāl",
+    "english_meaning": "allowed",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-halal"
+    ]
+  },
+  {
+    "arabic": "حلم",
+    "transliteration": "hlm",
+    "english_meaning": "dream",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-hlm"
+    ]
+  },
+  {
+    "arabic": "حمل",
+    "transliteration": "ḥamala",
+    "english_meaning": "to carry",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-hamala"
+    ]
+  },
+  {
+    "arabic": "حوت",
+    "transliteration": "ḥūt",
+    "english_meaning": "whale",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-hut"
+    ]
+  },
+  {
+    "arabic": "حول",
+    "transliteration": "ḥawl",
+    "english_meaning": "around",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-hawl"
+    ]
+  },
+  {
+    "arabic": "حي",
+    "transliteration": "ḥayy",
+    "english_meaning": "neighborhood",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-hayy"
+    ]
+  },
+  {
+    "arabic": "حياة",
+    "transliteration": "ḥayāh",
+    "english_meaning": "life",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-hayah"
+    ]
+  },
+  {
+    "arabic": "خاص",
+    "transliteration": "khāṣṣ",
+    "english_meaning": "special",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-bi-shaklin-khass"
+    ]
+  },
+  {
+    "arabic": "خال",
+    "transliteration": "khāl",
+    "english_meaning": "maternal uncle",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-khal"
+    ]
+  },
+  {
+    "arabic": "خبرة",
+    "transliteration": "khibra",
+    "english_meaning": "experience",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-khibra"
+    ]
+  },
+  {
+    "arabic": "خبز",
+    "transliteration": "khubz",
+    "english_meaning": "bread",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-khubz"
+    ]
+  },
+  {
+    "arabic": "خبير",
+    "transliteration": "khbyr",
+    "english_meaning": "expert",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-khbyr"
+    ]
+  },
+  {
+    "arabic": "خدم",
+    "transliteration": "khadama",
+    "english_meaning": "to serve",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-khadama"
+    ]
+  },
+  {
+    "arabic": "خدمة",
+    "transliteration": "khidma",
+    "english_meaning": "service",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-khidma"
+    ]
+  },
+  {
+    "arabic": "خرج",
+    "transliteration": "kharaja",
+    "english_meaning": "to exit",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-kharaja"
+    ]
+  },
+  {
+    "arabic": "خريطة",
+    "transliteration": "kharīṭa",
+    "english_meaning": "map",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-kharita"
+    ]
+  },
+  {
+    "arabic": "خضراوات",
+    "transliteration": "khaḍrāwāt",
+    "english_meaning": "vegetables",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-khadrawat"
+    ]
+  },
+  {
+    "arabic": "خطر",
+    "transliteration": "khtr",
+    "english_meaning": "Dangerous/Critical",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-khtr"
+    ]
+  },
+  {
+    "arabic": "خلع",
+    "transliteration": "khalaʿa",
+    "english_meaning": "to take off (clothes, shoes)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-khalaa"
+    ]
+  },
+  {
+    "arabic": "خلف",
+    "transliteration": "khalf",
+    "english_meaning": "behind",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-khalf"
+    ]
+  },
+  {
+    "arabic": "خليج",
+    "transliteration": "khalīj",
+    "english_meaning": "gulf",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-khalij"
+    ]
+  },
+  {
+    "arabic": "خمر",
+    "transliteration": "khmr",
+    "english_meaning": "Liquor",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-khmr"
+    ]
+  },
+  {
+    "arabic": "خمسة",
+    "transliteration": "khamsa",
+    "english_meaning": "five",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-khamsa"
+    ]
+  },
+  {
+    "arabic": "خياط",
+    "transliteration": "khyat",
+    "english_meaning": "tailor seamstress",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-khyat"
+    ]
+  },
+  {
+    "arabic": "خيط",
+    "transliteration": "khyt",
+    "english_meaning": "thread",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-khyt"
+    ]
+  },
+  {
+    "arabic": "خيم",
+    "transliteration": "khayyama",
+    "english_meaning": "to camp",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-raghda-akbarali-khayyama"
+    ]
+  },
+  {
+    "arabic": "دائما",
+    "transliteration": "dāʾiman",
+    "english_meaning": "always",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-daiman"
+    ]
+  },
+  {
+    "arabic": "داخل",
+    "transliteration": "dākhil",
+    "english_meaning": "inside",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-dakhil"
+    ]
+  },
+  {
+    "arabic": "دار",
+    "transliteration": "dāra",
+    "english_meaning": "to turn",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-dara"
+    ]
+  },
+  {
+    "arabic": "دبابة",
+    "transliteration": "dabbāba",
+    "english_meaning": "tank",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-dabbaba"
+    ]
+  },
+  {
+    "arabic": "دجاج",
+    "transliteration": "dajāj",
+    "english_meaning": "chicken",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-dajaj"
+    ]
+  },
+  {
+    "arabic": "دخل",
+    "transliteration": "dakhala",
+    "english_meaning": "to enter",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-dakhala"
+    ]
+  },
+  {
+    "arabic": "دخول",
+    "transliteration": "dkhwl",
+    "english_meaning": "entrance",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-dkhwl"
+    ]
+  },
+  {
+    "arabic": "دراجة",
+    "transliteration": "darrāja",
+    "english_meaning": "bicycle",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-darraja"
+    ]
+  },
+  {
+    "arabic": "درب",
+    "transliteration": "darraba",
+    "english_meaning": "to train",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-darraba"
+    ]
+  },
+  {
+    "arabic": "درج",
+    "transliteration": "drj",
+    "english_meaning": "compartment",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-drj"
+    ]
+  },
+  {
+    "arabic": "درس",
+    "transliteration": "darasa",
+    "english_meaning": "to study",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-darasa"
+    ]
+  },
+  {
+    "arabic": "دعا",
+    "transliteration": "daʿā",
+    "english_meaning": "to invite",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-daa"
+    ]
+  },
+  {
+    "arabic": "دعوة",
+    "transliteration": "daʿwa",
+    "english_meaning": "invitation",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-dawa"
+    ]
+  },
+  {
+    "arabic": "دفتر",
+    "transliteration": "daftar",
+    "english_meaning": "notebook",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-daftar"
+    ]
+  },
+  {
+    "arabic": "دقيقة",
+    "transliteration": "daqīqa",
+    "english_meaning": "minute",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-daqiqa"
+    ]
+  },
+  {
+    "arabic": "دمشق",
+    "transliteration": "dimashq",
+    "english_meaning": "Damascus",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-dimashq"
+    ]
+  },
+  {
+    "arabic": "دولة",
+    "transliteration": "dawla",
+    "english_meaning": "country",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-dawla"
+    ]
+  },
+  {
+    "arabic": "دير",
+    "transliteration": "dyr",
+    "english_meaning": "monastery",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-dyr"
+    ]
+  },
+  {
+    "arabic": "ديسمبر",
+    "transliteration": "dīsambir",
+    "english_meaning": "December",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-disambir"
+    ]
+  },
+  {
+    "arabic": "ذهب",
+    "transliteration": "dhahaba",
+    "english_meaning": "to go",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-dhahaba"
+    ]
+  },
+  {
+    "arabic": "رأى",
+    "transliteration": "raʾā",
+    "english_meaning": "to see",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-raa"
+    ]
+  },
+  {
+    "arabic": "رئيس",
+    "transliteration": "raʾīs",
+    "english_meaning": "president",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-rais"
+    ]
+  },
+  {
+    "arabic": "رائع",
+    "transliteration": "rāʾiʿ",
+    "english_meaning": "wonderful",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-rai"
+    ]
+  },
+  {
+    "arabic": "راحة",
+    "transliteration": "rāḥa",
+    "english_meaning": "rest",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-raha"
+    ]
+  },
+  {
+    "arabic": "ربما",
+    "transliteration": "rubbamā",
+    "english_meaning": "perhaps",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-rubbama"
+    ]
+  },
+  {
+    "arabic": "رتب",
+    "transliteration": "rattaba",
+    "english_meaning": "to organize",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-rattaba"
+    ]
+  },
+  {
+    "arabic": "رجاء",
+    "transliteration": "rajāʾan",
+    "english_meaning": "please",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-rajaan"
+    ]
+  },
+  {
+    "arabic": "رجع",
+    "transliteration": "rajaʿa",
+    "english_meaning": "to return",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-rajaa"
+    ]
+  },
+  {
+    "arabic": "رجل",
+    "transliteration": "rajul",
+    "english_meaning": "man",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-rajul"
+    ]
+  },
+  {
+    "arabic": "رحلة",
+    "transliteration": "rhla",
+    "english_meaning": "trip",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-rhla"
+    ]
+  },
+  {
+    "arabic": "رسم",
+    "transliteration": "rasama",
+    "english_meaning": "to draw",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-rasama"
+    ]
+  },
+  {
+    "arabic": "رطب",
+    "transliteration": "raṭb",
+    "english_meaning": "humid",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ratb"
+    ]
+  },
+  {
+    "arabic": "رف",
+    "transliteration": "raff",
+    "english_meaning": "shelf",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-raff"
+    ]
+  },
+  {
+    "arabic": "ركب",
+    "transliteration": "rakiba",
+    "english_meaning": "to ride",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-rakiba"
+    ]
+  },
+  {
+    "arabic": "رياضيات",
+    "transliteration": "riyāḍiyyāt",
+    "english_meaning": "mathematics",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-riyadiyyat"
+    ]
+  },
+  {
+    "arabic": "زار",
+    "transliteration": "zāra",
+    "english_meaning": "to visit",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-zara"
+    ]
+  },
+  {
+    "arabic": "زفاف",
+    "transliteration": "zfaf",
+    "english_meaning": "wedding",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-zfaf"
+    ]
+  },
+  {
+    "arabic": "زوج",
+    "transliteration": "zawj",
+    "english_meaning": "husband",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-zawj"
+    ]
+  },
+  {
+    "arabic": "زوجة",
+    "transliteration": "zawja",
+    "english_meaning": "wife",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-zawja"
+    ]
+  },
+  {
+    "arabic": "زيارة",
+    "transliteration": "ziyāra",
+    "english_meaning": "a visit",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ziyara"
+    ]
+  },
+  {
+    "arabic": "سأل",
+    "transliteration": "saʾala",
+    "english_meaning": "to ask",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-saala"
+    ]
+  },
+  {
+    "arabic": "سائق",
+    "transliteration": "sāʾiq",
+    "english_meaning": "driver",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-saiq"
+    ]
+  },
+  {
+    "arabic": "ساحة",
+    "transliteration": "saha",
+    "english_meaning": "court",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-saha"
+    ]
+  },
+  {
+    "arabic": "ساحل",
+    "transliteration": "sāḥil",
+    "english_meaning": "coast",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-sahil"
+    ]
+  },
+  {
+    "arabic": "سار",
+    "transliteration": "sāra",
+    "english_meaning": "to move along",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-sara"
+    ]
+  },
+  {
+    "arabic": "ساعة",
+    "transliteration": "sāʿa",
+    "english_meaning": "hour",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-saa"
+    ]
+  },
+  {
+    "arabic": "ساعد",
+    "transliteration": "sāʿada",
+    "english_meaning": "to help",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-saada"
+    ]
+  },
+  {
+    "arabic": "ساق",
+    "transliteration": "sāqa",
+    "english_meaning": "to drive",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-saqa"
+    ]
+  },
+  {
+    "arabic": "سامية",
+    "transliteration": "alsamya",
+    "english_meaning": "Semitic",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-alsamya"
+    ]
+  },
+  {
+    "arabic": "سبب",
+    "transliteration": "sbb",
+    "english_meaning": "reason",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sbb"
+    ]
+  },
+  {
+    "arabic": "سبتمبر",
+    "transliteration": "sibtambir",
+    "english_meaning": "September",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-sibtambir"
+    ]
+  },
+  {
+    "arabic": "سبح",
+    "transliteration": "sabaḥa",
+    "english_meaning": "to swim",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-sabaha"
+    ]
+  },
+  {
+    "arabic": "سبعة",
+    "transliteration": "sabʿa",
+    "english_meaning": "seven",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-saba"
+    ]
+  },
+  {
+    "arabic": "ستارة",
+    "transliteration": "sitāra",
+    "english_meaning": "curtain",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sitara"
+    ]
+  },
+  {
+    "arabic": "ستة",
+    "transliteration": "sitta",
+    "english_meaning": "six",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-sitta"
+    ]
+  },
+  {
+    "arabic": "سجن",
+    "transliteration": "sijn",
+    "english_meaning": "prison",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sijn"
+    ]
+  },
+  {
+    "arabic": "سرطان",
+    "transliteration": "srtan",
+    "english_meaning": "cancer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-srtan"
+    ]
+  },
+  {
+    "arabic": "سرعة",
+    "transliteration": "surʿa",
+    "english_meaning": "speed",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-sura"
+    ]
+  },
+  {
+    "arabic": "سرير",
+    "transliteration": "sarīr",
+    "english_meaning": "bed",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sarir"
+    ]
+  },
+  {
+    "arabic": "سريعا",
+    "transliteration": "sarīʿan",
+    "english_meaning": "quickly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-sarian"
+    ]
+  },
+  {
+    "arabic": "سعر",
+    "transliteration": "sar",
+    "english_meaning": "price",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-sar"
+    ]
+  },
+  {
+    "arabic": "سفر",
+    "transliteration": "safar",
+    "english_meaning": "travel",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-jwaz-alsfr"
+    ]
+  },
+  {
+    "arabic": "سكان",
+    "transliteration": "sukkān",
+    "english_meaning": "population",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-sukkan"
+    ]
+  },
+  {
+    "arabic": "سكرتير",
+    "transliteration": "sikritēr",
+    "english_meaning": "secretary",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sikriter"
+    ]
+  },
+  {
+    "arabic": "سكن",
+    "transliteration": "sakana",
+    "english_meaning": "to live",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-sakana"
+    ]
+  },
+  {
+    "arabic": "سكين",
+    "transliteration": "sikkīn",
+    "english_meaning": "knife",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sikkin"
+    ]
+  },
+  {
+    "arabic": "سلسلة",
+    "transliteration": "silsila",
+    "english_meaning": "chain",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-silsila"
+    ]
+  },
+  {
+    "arabic": "سلم",
+    "transliteration": "sullam",
+    "english_meaning": "stairs",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sullam"
+    ]
+  },
+  {
+    "arabic": "سمك",
+    "transliteration": "samak",
+    "english_meaning": "fish",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-samak"
+    ]
+  },
+  {
+    "arabic": "سن",
+    "transliteration": "sinn",
+    "english_meaning": "tooth",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-sinn"
+    ]
+  },
+  {
+    "arabic": "سنة",
+    "transliteration": "sana",
+    "english_meaning": "year",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-sana"
+    ]
+  },
+  {
+    "arabic": "سهل",
+    "transliteration": "sahl",
+    "english_meaning": "easy",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-sahl"
+    ]
+  },
+  {
+    "arabic": "سوريا",
+    "transliteration": "sūriyā",
+    "english_meaning": "Syria",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-eavqwiki-suriya"
+    ]
+  },
+  {
+    "arabic": "سوق",
+    "transliteration": "sūq",
+    "english_meaning": "market",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-suq"
+    ]
+  },
+  {
+    "arabic": "سيارة",
+    "transliteration": "sayyāra",
+    "english_meaning": "car",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-sayyara"
+    ]
+  },
+  {
+    "arabic": "سيد",
+    "transliteration": "sayyid",
+    "english_meaning": "sir",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-sayyid"
+    ]
+  },
+  {
+    "arabic": "سيدة",
+    "transliteration": "sayyida",
+    "english_meaning": "lady",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-sayyida"
+    ]
+  },
+  {
+    "arabic": "سيطرة",
+    "transliteration": "sytra",
+    "english_meaning": "Control",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sytra"
+    ]
+  },
+  {
+    "arabic": "شاب",
+    "transliteration": "shābb",
+    "english_meaning": "young man",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-shabb"
+    ]
+  },
+  {
+    "arabic": "شاحنة",
+    "transliteration": "shāḥina",
+    "english_meaning": "truck",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-shahina"
+    ]
+  },
+  {
+    "arabic": "شارع",
+    "transliteration": "shāriʿ",
+    "english_meaning": "street",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shari"
+    ]
+  },
+  {
+    "arabic": "شاعر",
+    "transliteration": "shāʿir",
+    "english_meaning": "poet",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-shair"
+    ]
+  },
+  {
+    "arabic": "شاهد",
+    "transliteration": "shāhada",
+    "english_meaning": "to watch",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-shahada"
+    ]
+  },
+  {
+    "arabic": "شاي",
+    "transliteration": "shāy",
+    "english_meaning": "tea",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-shay"
+    ]
+  },
+  {
+    "arabic": "شباط",
+    "transliteration": "shubāṭ",
+    "english_meaning": "February",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-shubat"
+    ]
+  },
+  {
+    "arabic": "شباك",
+    "transliteration": "shubbāk",
+    "english_meaning": "window",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-shubbak"
+    ]
+  },
+  {
+    "arabic": "شبكة",
+    "transliteration": "shbka",
+    "english_meaning": "engagement present",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shbka"
+    ]
+  },
+  {
+    "arabic": "شبه",
+    "transliteration": "shibh",
+    "english_meaning": "quasi-; semi-",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-shibh-jazira"
+    ]
+  },
+  {
+    "arabic": "شجع",
+    "transliteration": "shja",
+    "english_meaning": "to encourage",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-shja"
+    ]
+  },
+  {
+    "arabic": "شرب",
+    "transliteration": "shariba",
+    "english_meaning": "to drink",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-shariba"
+    ]
+  },
+  {
+    "arabic": "شرط",
+    "transliteration": "shrt",
+    "english_meaning": "condition",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shrt"
+    ]
+  },
+  {
+    "arabic": "شرطي",
+    "transliteration": "shurṭī",
+    "english_meaning": "police officer",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shurti"
+    ]
+  },
+  {
+    "arabic": "شرفة",
+    "transliteration": "shurfa",
+    "english_meaning": "balcony",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-shurfa"
+    ]
+  },
+  {
+    "arabic": "شركة",
+    "transliteration": "sharika",
+    "english_meaning": "company (business)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sharika"
+    ]
+  },
+  {
+    "arabic": "شطرنج",
+    "transliteration": "shtrnj",
+    "english_meaning": "chess",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-shtrnj"
+    ]
+  },
+  {
+    "arabic": "شعب",
+    "transliteration": "shaʿb",
+    "english_meaning": "people",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shab"
+    ]
+  },
+  {
+    "arabic": "شعر",
+    "transliteration": "shaʿr",
+    "english_meaning": "hair",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shar"
+    ]
+  },
+  {
+    "arabic": "شعور",
+    "transliteration": "shuʿūr",
+    "english_meaning": "feeling",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shuur"
+    ]
+  },
+  {
+    "arabic": "شغف",
+    "transliteration": "shaghaf",
+    "english_meaning": "anxiousness",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-shaghaf"
+    ]
+  },
+  {
+    "arabic": "شقة",
+    "transliteration": "shaqqa",
+    "english_meaning": "apartment",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shaqqa"
+    ]
+  },
+  {
+    "arabic": "شكرا",
+    "transliteration": "shukran",
+    "english_meaning": "thank you",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-shukran"
+    ]
+  },
+  {
+    "arabic": "شكل",
+    "transliteration": "shkl",
+    "english_meaning": "shape",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shkl"
+    ]
+  },
+  {
+    "arabic": "شلال",
+    "transliteration": "shallāl",
+    "english_meaning": "waterfall",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-raghda-akbarali-shallal"
+    ]
+  },
+  {
+    "arabic": "شمال",
+    "transliteration": "shamāl",
+    "english_meaning": "north",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shamal"
+    ]
+  },
+  {
+    "arabic": "شمس",
+    "transliteration": "shams",
+    "english_meaning": "sun",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-shams"
+    ]
+  },
+  {
+    "arabic": "شهادة",
+    "transliteration": "shahāda",
+    "english_meaning": "certificate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-shahada"
+    ]
+  },
+  {
+    "arabic": "شهر",
+    "transliteration": "shahr",
+    "english_meaning": "month",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-shahr"
+    ]
+  },
+  {
+    "arabic": "شوكة",
+    "transliteration": "shawka",
+    "english_meaning": "fork",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shawka"
+    ]
+  },
+  {
+    "arabic": "صاحب",
+    "transliteration": "ṣāḥib",
+    "english_meaning": "owner",
+    "frequency": 1,
+    "clip_ids": [
+      "librivox-kalila-01-muqaddima"
+    ]
+  },
+  {
+    "arabic": "صالة",
+    "transliteration": "ṣāla",
+    "english_meaning": "living room",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-sala"
+    ]
+  },
+  {
+    "arabic": "صالح",
+    "transliteration": "salh",
+    "english_meaning": "valid",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-salh"
+    ]
+  },
+  {
+    "arabic": "صحراء",
+    "transliteration": "ṣaḥrāʾ",
+    "english_meaning": "desert",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-sahra"
+    ]
+  },
+  {
+    "arabic": "صحن",
+    "transliteration": "shn",
+    "english_meaning": "courtyard",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-shn"
+    ]
+  },
+  {
+    "arabic": "صديق",
+    "transliteration": "ṣadīq",
+    "english_meaning": "friend",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sadiq"
+    ]
+  },
+  {
+    "arabic": "صعب",
+    "transliteration": "ṣaʿb",
+    "english_meaning": "difficult",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-sab"
+    ]
+  },
+  {
+    "arabic": "صغير",
+    "transliteration": "ṣaghīr",
+    "english_meaning": "small",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-saghir"
+    ]
+  },
+  {
+    "arabic": "صفة",
+    "transliteration": "ṣifa",
+    "english_meaning": "description",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-sifa"
+    ]
+  },
+  {
+    "arabic": "صفر",
+    "transliteration": "ṣifr",
+    "english_meaning": "zero",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-sifr"
+    ]
+  },
+  {
+    "arabic": "صورة",
+    "transliteration": "ṣūra",
+    "english_meaning": "picture",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-sura"
+    ]
+  },
+  {
+    "arabic": "صينية",
+    "transliteration": "ṣīniyya",
+    "english_meaning": "tray",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-siniyya"
+    ]
+  },
+  {
+    "arabic": "ضحك",
+    "transliteration": "ḍaḥika",
+    "english_meaning": "to laugh",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-dahika"
+    ]
+  },
+  {
+    "arabic": "ضرر",
+    "transliteration": "drr",
+    "english_meaning": "Damage",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-drr"
+    ]
+  },
+  {
+    "arabic": "ضيق",
+    "transliteration": "ḍayyiq",
+    "english_meaning": "tight",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-dayyiq"
+    ]
+  },
+  {
+    "arabic": "طائرة",
+    "transliteration": "ṭāʾira",
+    "english_meaning": "airplane",
+    "frequency": 1,
+    "clip_ids": [
+      "spokenwiki-al-taira-airplane"
+    ]
+  },
+  {
+    "arabic": "طائفة",
+    "transliteration": "tayfa",
+    "english_meaning": "sect (denomination)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tayfa"
+    ]
+  },
+  {
+    "arabic": "طابعة",
+    "transliteration": "ṭābiʿa",
+    "english_meaning": "printer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-tabia"
+    ]
+  },
+  {
+    "arabic": "طابق",
+    "transliteration": "ṭābiq",
+    "english_meaning": "floor",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tabiq"
+    ]
+  },
+  {
+    "arabic": "طالب",
+    "transliteration": "ṭālib",
+    "english_meaning": "student (m.)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-talib"
+    ]
+  },
+  {
+    "arabic": "طاولة",
+    "transliteration": "ṭāwila",
+    "english_meaning": "table",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tawila"
+    ]
+  },
+  {
+    "arabic": "طباخ",
+    "transliteration": "ṭabbākh",
+    "english_meaning": "cook",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-tabbakh"
+    ]
+  },
+  {
+    "arabic": "طبيب",
+    "transliteration": "ṭabīb",
+    "english_meaning": "doctor (m.)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tabib"
+    ]
+  },
+  {
+    "arabic": "طبيعي",
+    "transliteration": "ṭabīʿī",
+    "english_meaning": "natural",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-tabii"
+    ]
+  },
+  {
+    "arabic": "طراز",
+    "transliteration": "traz",
+    "english_meaning": "model (fashion)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-traz"
+    ]
+  },
+  {
+    "arabic": "طرد",
+    "transliteration": "ṭard",
+    "english_meaning": "parcel",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-tard"
+    ]
+  },
+  {
+    "arabic": "طريق",
+    "transliteration": "ṭarīq",
+    "english_meaning": "road",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-tariq"
+    ]
+  },
+  {
+    "arabic": "طعام",
+    "transliteration": "ṭaʿām",
+    "english_meaning": "food",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-taam"
+    ]
+  },
+  {
+    "arabic": "طفل",
+    "transliteration": "ṭifl",
+    "english_meaning": "child",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-tifl"
+    ]
+  },
+  {
+    "arabic": "طلب",
+    "transliteration": "ṭalaba",
+    "english_meaning": "to request",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-talaba"
+    ]
+  },
+  {
+    "arabic": "طويل",
+    "transliteration": "ṭawīl",
+    "english_meaning": "tall",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-tawil"
+    ]
+  },
+  {
+    "arabic": "ظن",
+    "transliteration": "ẓanna",
+    "english_meaning": "to think",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-zanna"
+    ]
+  },
+  {
+    "arabic": "عائلة",
+    "transliteration": "ʿāʾila",
+    "english_meaning": "family",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-aila"
+    ]
+  },
+  {
+    "arabic": "عاد",
+    "transliteration": "ʿāda",
+    "english_meaning": "to return",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-ada"
+    ]
+  },
+  {
+    "arabic": "عادة",
+    "transliteration": "ʿādatan",
+    "english_meaning": "usually",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-adatan"
+    ]
+  },
+  {
+    "arabic": "عاش",
+    "transliteration": "ʿāsha",
+    "english_meaning": "to live",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-asha"
+    ]
+  },
+  {
+    "arabic": "عاصمة",
+    "transliteration": "ʿāṣima",
+    "english_meaning": "capital (city)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-asima"
+    ]
+  },
+  {
+    "arabic": "عالي",
+    "transliteration": "ʿālī",
+    "english_meaning": "high",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ali"
+    ]
+  },
+  {
+    "arabic": "عربي",
+    "transliteration": "ʿarabī",
+    "english_meaning": "Arabic",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-arabi"
+    ]
+  },
+  {
+    "arabic": "عرف",
+    "transliteration": "ʿarafa",
+    "english_meaning": "to know",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-arafa"
+    ]
+  },
+  {
+    "arabic": "عروس",
+    "transliteration": "arws",
+    "english_meaning": "bride",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-arws"
+    ]
+  },
+  {
+    "arabic": "عزيز",
+    "transliteration": "ʿazīz",
+    "english_meaning": "dear",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-aziz"
+    ]
+  },
+  {
+    "arabic": "عشرة",
+    "transliteration": "ʿashara",
+    "english_meaning": "ten",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-ashara"
+    ]
+  },
+  {
+    "arabic": "عشرون",
+    "transliteration": "ʿishrūn",
+    "english_meaning": "twenty",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-ishrun"
+    ]
+  },
+  {
+    "arabic": "عضو",
+    "transliteration": "ʿuḍw",
+    "english_meaning": "member",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-udw"
+    ]
+  },
+  {
+    "arabic": "علم",
+    "transliteration": "ʿallama",
+    "english_meaning": "to teach",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-allama"
+    ]
+  },
+  {
+    "arabic": "عليكم",
+    "transliteration": "ʿalaykum",
+    "english_meaning": "upon you",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-as-salamu-alaykum"
+    ]
+  },
+  {
+    "arabic": "عم",
+    "transliteration": "ʿamm",
+    "english_meaning": "paternal uncle",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-amm"
+    ]
+  },
+  {
+    "arabic": "عمان",
+    "transliteration": "ʿumān",
+    "english_meaning": "Oman",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-al-jahbad-uman"
+    ]
+  },
+  {
+    "arabic": "عمل",
+    "transliteration": "ʿamila",
+    "english_meaning": "to work",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-amila"
+    ]
+  },
+  {
+    "arabic": "عموما",
+    "transliteration": "ʿumūman",
+    "english_meaning": "in general",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-umuman"
+    ]
+  },
+  {
+    "arabic": "عودة",
+    "transliteration": "awda",
+    "english_meaning": "return",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-awda"
+    ]
+  },
+  {
+    "arabic": "عيد",
+    "transliteration": "ʿīd",
+    "english_meaning": "holiday; feast",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-xana000-id-al-milad"
+    ]
+  },
+  {
+    "arabic": "عيش",
+    "transliteration": "ʿaysh",
+    "english_meaning": "living",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-aysh"
+    ]
+  },
+  {
+    "arabic": "عين",
+    "transliteration": "ʿayn",
+    "english_meaning": "eye",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-kareem-akbarali-ayn"
+    ]
+  },
+  {
+    "arabic": "غابة",
+    "transliteration": "ghaba",
+    "english_meaning": "forest (woods)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-ghaba"
+    ]
+  },
+  {
+    "arabic": "غالبا",
+    "transliteration": "ghāliban",
+    "english_meaning": "often",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ghaliban"
+    ]
+  },
+  {
+    "arabic": "غدا",
+    "transliteration": "ghadan",
+    "english_meaning": "tomorrow",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ghadan"
+    ]
+  },
+  {
+    "arabic": "غرب",
+    "transliteration": "gharb",
+    "english_meaning": "west",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-gharb"
+    ]
+  },
+  {
+    "arabic": "غرفة",
+    "transliteration": "ghurfa",
+    "english_meaning": "room",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ghurfa"
+    ]
+  },
+  {
+    "arabic": "غطاء",
+    "transliteration": "ghta",
+    "english_meaning": "cover",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-ghta"
+    ]
+  },
+  {
+    "arabic": "غنى",
+    "transliteration": "ghannā",
+    "english_meaning": "to sing",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-ghanna"
+    ]
+  },
+  {
+    "arabic": "فارغ",
+    "transliteration": "fargh",
+    "english_meaning": "empty",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-fargh"
+    ]
+  },
+  {
+    "arabic": "فبراير",
+    "transliteration": "fibrāyir",
+    "english_meaning": "February",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-fibrayir"
+    ]
+  },
+  {
+    "arabic": "فتح",
+    "transliteration": "fataḥa",
+    "english_meaning": "to open",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-fataha"
+    ]
+  },
+  {
+    "arabic": "فجأة",
+    "transliteration": "fajʾatan",
+    "english_meaning": "suddenly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-fajatan"
+    ]
+  },
+  {
+    "arabic": "فرش",
+    "transliteration": "farasha",
+    "english_meaning": "to brush",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-farasha"
+    ]
+  },
+  {
+    "arabic": "فرشاة",
+    "transliteration": "furshāh",
+    "english_meaning": "brush",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-furshah"
+    ]
+  },
+  {
+    "arabic": "فستان",
+    "transliteration": "fustān",
+    "english_meaning": "dress",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-fustan"
+    ]
+  },
+  {
+    "arabic": "فصيلة",
+    "transliteration": "faṣīla",
+    "english_meaning": "platoon",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-fasila"
+    ]
+  },
+  {
+    "arabic": "فضل",
+    "transliteration": "faḍḍala",
+    "english_meaning": "to prefer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-faddala"
+    ]
+  },
+  {
+    "arabic": "فضلك",
+    "transliteration": "faḍlika",
+    "english_meaning": "your kindness (please)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-min-fadlika"
+    ]
+  },
+  {
+    "arabic": "فعلا",
+    "transliteration": "fiʿlan",
+    "english_meaning": "indeed",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-filan"
+    ]
+  },
+  {
+    "arabic": "فلسطين",
+    "transliteration": "filasṭīn",
+    "english_meaning": "Palestine",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-filastin"
+    ]
+  },
+  {
+    "arabic": "فندق",
+    "transliteration": "fndq",
+    "english_meaning": "hotel",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-fndq"
+    ]
+  },
+  {
+    "arabic": "فهم",
+    "transliteration": "fahima",
+    "english_meaning": "to understand",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-fahima"
+    ]
+  },
+  {
+    "arabic": "فورا",
+    "transliteration": "fawran",
+    "english_meaning": "immediately",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-fawran"
+    ]
+  },
+  {
+    "arabic": "فوق",
+    "transliteration": "fawq",
+    "english_meaning": "above",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-fawq"
+    ]
+  },
+  {
+    "arabic": "فيزياء",
+    "transliteration": "fīziyāʾ",
+    "english_meaning": "physics",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-fiziya"
+    ]
+  },
+  {
+    "arabic": "قائد",
+    "transliteration": "qāʾid",
+    "english_meaning": "commander",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qaid"
+    ]
+  },
+  {
+    "arabic": "قابل",
+    "transliteration": "qābala",
+    "english_meaning": "to meet",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qabala"
+    ]
+  },
+  {
+    "arabic": "قاد",
+    "transliteration": "qāda",
+    "english_meaning": "to drive",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qada"
+    ]
+  },
+  {
+    "arabic": "قارة",
+    "transliteration": "qārra",
+    "english_meaning": "continent",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-qarra"
+    ]
+  },
+  {
+    "arabic": "قاعدة",
+    "transliteration": "qāʿida",
+    "english_meaning": "base",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qaida"
+    ]
+  },
+  {
+    "arabic": "قال",
+    "transliteration": "qāla",
+    "english_meaning": "to say",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qala"
+    ]
+  },
+  {
+    "arabic": "قام",
+    "transliteration": "qāma",
+    "english_meaning": "to rise",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-qama"
+    ]
+  },
+  {
+    "arabic": "قبة",
+    "transliteration": "qba",
+    "english_meaning": "dome",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-raghda-akbarali-qba"
+    ]
+  },
+  {
+    "arabic": "قدم",
+    "transliteration": "qaddama",
+    "english_meaning": "to offer",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qaddama"
+    ]
+  },
+  {
+    "arabic": "قديم",
+    "transliteration": "qadīm",
+    "english_meaning": "old",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qadim"
+    ]
+  },
+  {
+    "arabic": "قرأ",
+    "transliteration": "qaraʾa",
+    "english_meaning": "to read",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qaraa"
+    ]
+  },
+  {
+    "arabic": "قرن",
+    "transliteration": "qrn",
+    "english_meaning": "century",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qrn"
+    ]
+  },
+  {
+    "arabic": "قريبا",
+    "transliteration": "qarīban",
+    "english_meaning": "soon",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qariban"
+    ]
+  },
+  {
+    "arabic": "قس",
+    "transliteration": "qiss",
+    "english_meaning": "priest",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-qiss"
+    ]
+  },
+  {
+    "arabic": "قصر",
+    "transliteration": "qsr",
+    "english_meaning": "palace",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-qsr"
+    ]
+  },
+  {
+    "arabic": "قصير",
+    "transliteration": "qaṣīr",
+    "english_meaning": "short",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qasir"
+    ]
+  },
+  {
+    "arabic": "قضى",
+    "transliteration": "qaḍā",
+    "english_meaning": "to spend (time)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-qada"
+    ]
+  },
+  {
+    "arabic": "قطار",
+    "transliteration": "qiṭār",
+    "english_meaning": "train",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qitar"
+    ]
+  },
+  {
+    "arabic": "قطر",
+    "transliteration": "qaṭar",
+    "english_meaning": "Qatar",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-qatar"
+    ]
+  },
+  {
+    "arabic": "قطعة",
+    "transliteration": "qtaa",
+    "english_meaning": "piece",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qtaa"
+    ]
+  },
+  {
+    "arabic": "قلب",
+    "transliteration": "qalb",
+    "english_meaning": "heart",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-qalb"
+    ]
+  },
+  {
+    "arabic": "قلم",
+    "transliteration": "qalam",
+    "english_meaning": "pen",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-qalam"
+    ]
+  },
+  {
+    "arabic": "قليلا",
+    "transliteration": "qalīlan",
+    "english_meaning": "a little",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qalilan"
+    ]
+  },
+  {
+    "arabic": "قمر",
+    "transliteration": "qamar",
+    "english_meaning": "moon",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-qamar"
+    ]
+  },
+  {
+    "arabic": "قميص",
+    "transliteration": "qamīṣ",
+    "english_meaning": "shirt",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qamis"
+    ]
+  },
+  {
+    "arabic": "قهوة",
+    "transliteration": "qahwa",
+    "english_meaning": "coffee",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-qahwa"
+    ]
+  },
+  {
+    "arabic": "قوس",
+    "transliteration": "qaws",
+    "english_meaning": "arch",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-qaws"
+    ]
+  },
+  {
+    "arabic": "قول",
+    "transliteration": "qawl",
+    "english_meaning": "saying",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-qawl"
+    ]
+  },
+  {
+    "arabic": "قيمة",
+    "transliteration": "qyma",
+    "english_meaning": "value",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-qyma"
+    ]
+  },
+  {
+    "arabic": "كاتب",
+    "transliteration": "kātib",
+    "english_meaning": "writer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-katib"
+    ]
+  },
+  {
+    "arabic": "كانون",
+    "transliteration": "kānūn",
+    "english_meaning": "Kanun (month name)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-kanun-ath-thani"
+    ]
+  },
+  {
+    "arabic": "كبير",
+    "transliteration": "kabīr",
+    "english_meaning": "big",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-kabir"
+    ]
+  },
+  {
+    "arabic": "كتاب",
+    "transliteration": "kitāb",
+    "english_meaning": "book",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-kitab"
+    ]
+  },
+  {
+    "arabic": "كتب",
+    "transliteration": "kataba",
+    "english_meaning": "to write",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-kataba"
+    ]
+  },
+  {
+    "arabic": "كثير",
+    "transliteration": "al-kathīr",
+    "english_meaning": "a lot",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-al-kathir"
+    ]
+  },
+  {
+    "arabic": "كثيرا",
+    "transliteration": "kathīran",
+    "english_meaning": "a lot",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-kathiran"
+    ]
+  },
+  {
+    "arabic": "كحول",
+    "transliteration": "kuḥūl",
+    "english_meaning": "alcohol",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-kuhul"
+    ]
+  },
+  {
+    "arabic": "كرسي",
+    "transliteration": "kursī",
+    "english_meaning": "chair",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-kursi"
+    ]
+  },
+  {
+    "arabic": "كليلة",
+    "transliteration": "Kalīla",
+    "english_meaning": "Kalila",
+    "frequency": 1,
+    "clip_ids": [
+      "librivox-kalila-01-muqaddima"
+    ]
+  },
+  {
+    "arabic": "كم",
+    "transliteration": "kam",
+    "english_meaning": "how many",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-kam"
+    ]
+  },
+  {
+    "arabic": "كنيسة",
+    "transliteration": "kanīsa",
+    "english_meaning": "church",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-kanisa"
+    ]
+  },
+  {
+    "arabic": "كيف",
+    "transliteration": "kayf",
+    "english_meaning": "how",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-kayf"
+    ]
+  },
+  {
+    "arabic": "كيمياء",
+    "transliteration": "kīmiyāʾ",
+    "english_meaning": "chemistry",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-kimiya"
+    ]
+  },
+  {
+    "arabic": "لأن",
+    "transliteration": "li-anna",
+    "english_meaning": "because",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-li-anna"
+    ]
+  },
+  {
+    "arabic": "لبس",
+    "transliteration": "labisa",
+    "english_meaning": "to wear",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-labisa"
+    ]
+  },
+  {
+    "arabic": "لبنان",
+    "transliteration": "lubnān",
+    "english_meaning": "Lebanon",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-eavqwiki-lubnan"
+    ]
+  },
+  {
+    "arabic": "لحم",
+    "transliteration": "laḥm",
+    "english_meaning": "meat",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-lahm"
+    ]
+  },
+  {
+    "arabic": "لله",
+    "transliteration": "li-llāh",
+    "english_meaning": "to God",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-al-hamdu-li-llah"
+    ]
+  },
+  {
+    "arabic": "لمع",
+    "transliteration": "lamaʿa",
+    "english_meaning": "to shine",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-lamaa"
+    ]
+  },
+  {
+    "arabic": "لواء",
+    "transliteration": "liwāʾ",
+    "english_meaning": "brigade",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-liwa"
+    ]
+  },
+  {
+    "arabic": "لوحة",
+    "transliteration": "lawḥa",
+    "english_meaning": "board; panel",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-lawhat-al-mafatih"
+    ]
+  },
+  {
+    "arabic": "ليبيا",
+    "transliteration": "lībiyā",
+    "english_meaning": "Libya",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-libiya"
+    ]
+  },
+  {
+    "arabic": "مؤخرا",
+    "transliteration": "muʾakhkharan",
+    "english_meaning": "recently",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-muakhkharan"
+    ]
+  },
+  {
+    "arabic": "مئة",
+    "transliteration": "miʾa",
+    "english_meaning": "hundred",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-mia-2"
+    ]
+  },
+  {
+    "arabic": "مائة",
+    "transliteration": "miʾa",
+    "english_meaning": "hundred",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-mia"
+    ]
+  },
+  {
+    "arabic": "مادة",
+    "transliteration": "mādda",
+    "english_meaning": "subject",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-madda"
+    ]
+  },
+  {
+    "arabic": "ماذا",
+    "transliteration": "mādhā",
+    "english_meaning": "what",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-madha"
+    ]
+  },
+  {
+    "arabic": "مارس",
+    "transliteration": "mārasa",
+    "english_meaning": "to practice",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-marasa"
+    ]
+  },
+  {
+    "arabic": "مايو",
+    "transliteration": "māyū",
+    "english_meaning": "May",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-mayu"
+    ]
+  },
+  {
+    "arabic": "مباشرة",
+    "transliteration": "mubāsharatan",
+    "english_meaning": "directly",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mubasharatan"
+    ]
+  },
+  {
+    "arabic": "متأخر",
+    "transliteration": "mutaʾakhkhir",
+    "english_meaning": "late",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mutaakhkhir"
+    ]
+  },
+  {
+    "arabic": "مترجم",
+    "transliteration": "mutarjim",
+    "english_meaning": "translator",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-mutarjim"
+    ]
+  },
+  {
+    "arabic": "متزوج",
+    "transliteration": "mutazawwij",
+    "english_meaning": "married (m.)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mutazawwij"
+    ]
+  },
+  {
+    "arabic": "متى",
+    "transliteration": "matā",
+    "english_meaning": "when",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mata"
+    ]
+  },
+  {
+    "arabic": "مجال",
+    "transliteration": "majāl",
+    "english_meaning": "field",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-majal"
+    ]
+  },
+  {
+    "arabic": "مجتمع",
+    "transliteration": "mujtamaʿ",
+    "english_meaning": "society",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mujtama"
+    ]
+  },
+  {
+    "arabic": "مجددا",
+    "transliteration": "mujaddadan",
+    "english_meaning": "again",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mujaddadan"
+    ]
+  },
+  {
+    "arabic": "مجرم",
+    "transliteration": "mujrim",
+    "english_meaning": "criminal",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-mujrim"
+    ]
+  },
+  {
+    "arabic": "مجلة",
+    "transliteration": "majalla",
+    "english_meaning": "magazine",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-majalla"
+    ]
+  },
+  {
+    "arabic": "محافظة",
+    "transliteration": "muḥāfaẓa",
+    "english_meaning": "keeping",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-muhafaza"
+    ]
+  },
+  {
+    "arabic": "محتوى",
+    "transliteration": "mhtwa",
+    "english_meaning": "content",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-mhtwa"
+    ]
+  },
+  {
+    "arabic": "محطة",
+    "transliteration": "maḥaṭṭa",
+    "english_meaning": "station",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mahatta"
+    ]
+  },
+  {
+    "arabic": "محيط",
+    "transliteration": "muḥīṭ",
+    "english_meaning": "ocean",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-muhit"
+    ]
+  },
+  {
+    "arabic": "مختلف",
+    "transliteration": "mukhtalif",
+    "english_meaning": "different",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mukhtalif"
+    ]
+  },
+  {
+    "arabic": "مخرج",
+    "transliteration": "makhraj",
+    "english_meaning": "exit",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-makhraj"
+    ]
+  },
+  {
+    "arabic": "مدخل",
+    "transliteration": "madkhal",
+    "english_meaning": "entrance",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-al-jahbad-madkhal"
+    ]
+  },
+  {
+    "arabic": "مدرس",
+    "transliteration": "mudarris",
+    "english_meaning": "teacher",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-annisa-tiara-ramadhani-mudarris"
+    ]
+  },
+  {
+    "arabic": "مدرسة",
+    "transliteration": "madrasa",
+    "english_meaning": "school",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-madrasa"
+    ]
+  },
+  {
+    "arabic": "مدير",
+    "transliteration": "mudīr",
+    "english_meaning": "manager",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mudir"
+    ]
+  },
+  {
+    "arabic": "مدينة",
+    "transliteration": "madīna",
+    "english_meaning": "city",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-madina"
+    ]
+  },
+  {
+    "arabic": "مذاق",
+    "transliteration": "mdhaq",
+    "english_meaning": "taste",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mdhaq"
+    ]
+  },
+  {
+    "arabic": "مركز",
+    "transliteration": "markaz",
+    "english_meaning": "center",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-markaz"
+    ]
+  },
+  {
+    "arabic": "مريض",
+    "transliteration": "marīḍ",
+    "english_meaning": "sick person",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-marid"
+    ]
+  },
+  {
+    "arabic": "مزارع",
+    "transliteration": "muzāriʿ",
+    "english_meaning": "farmer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-muzari"
+    ]
+  },
+  {
+    "arabic": "مزرعة",
+    "transliteration": "mazraʿa",
+    "english_meaning": "farm",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mazraa"
+    ]
+  },
+  {
+    "arabic": "مسؤول",
+    "transliteration": "mswwl",
+    "english_meaning": "Responsible",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mswwl"
+    ]
+  },
+  {
+    "arabic": "مساحة",
+    "transliteration": "misāḥa",
+    "english_meaning": "area",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-misaha"
+    ]
+  },
+  {
+    "arabic": "مساعدة",
+    "transliteration": "musāʿada",
+    "english_meaning": "help",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-musaada"
+    ]
+  },
+  {
+    "arabic": "مسافة",
+    "transliteration": "masāfa",
+    "english_meaning": "distance",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-masafa"
+    ]
+  },
+  {
+    "arabic": "مسبح",
+    "transliteration": "masbaḥ",
+    "english_meaning": "swimming pool",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-masbah"
+    ]
+  },
+  {
+    "arabic": "مستشفى",
+    "transliteration": "mustashfā",
+    "english_meaning": "hospital",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mustashfa"
+    ]
+  },
+  {
+    "arabic": "مستقيم",
+    "transliteration": "mstqym",
+    "english_meaning": "straight",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mstqym"
+    ]
+  },
+  {
+    "arabic": "مسجد",
+    "transliteration": "masjid",
+    "english_meaning": "mosque",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-masjid"
+    ]
+  },
+  {
+    "arabic": "مسرح",
+    "transliteration": "msrh",
+    "english_meaning": "theater",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-msrh"
+    ]
+  },
+  {
+    "arabic": "مشط",
+    "transliteration": "mashshaṭa",
+    "english_meaning": "to comb",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mashshata"
+    ]
+  },
+  {
+    "arabic": "مشغول",
+    "transliteration": "mashghūl",
+    "english_meaning": "busy",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-mashghul"
+    ]
+  },
+  {
+    "arabic": "مشكلة",
+    "transliteration": "mshkla",
+    "english_meaning": "problem",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mshkla"
+    ]
+  },
+  {
+    "arabic": "مشى",
+    "transliteration": "mashā",
+    "english_meaning": "to walk",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-masha"
+    ]
+  },
+  {
+    "arabic": "مصباح",
+    "transliteration": "miṣbāḥ",
+    "english_meaning": "lamp",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-misbah"
+    ]
+  },
+  {
+    "arabic": "مصر",
+    "transliteration": "miṣr",
+    "english_meaning": "Egypt",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-eavqwiki-misr"
+    ]
+  },
+  {
+    "arabic": "مصرف",
+    "transliteration": "maṣrif",
+    "english_meaning": "bank",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-masrif"
+    ]
+  },
+  {
+    "arabic": "مصعد",
+    "transliteration": "miṣʿad",
+    "english_meaning": "elevator",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-misad"
+    ]
+  },
+  {
+    "arabic": "مضيق",
+    "transliteration": "mdyq",
+    "english_meaning": "strait",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-mdyq"
+    ]
+  },
+  {
+    "arabic": "مطار",
+    "transliteration": "mtar",
+    "english_meaning": "airport",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-mtar"
+    ]
+  },
+  {
+    "arabic": "مطبخ",
+    "transliteration": "maṭbakh",
+    "english_meaning": "kitchen",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-matbakh"
+    ]
+  },
+  {
+    "arabic": "معا",
+    "transliteration": "maʿan",
+    "english_meaning": "together",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-maan"
+    ]
+  },
+  {
+    "arabic": "معرفة",
+    "transliteration": "maʿrifa",
+    "english_meaning": "knowledge",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-marifa"
+    ]
+  },
+  {
+    "arabic": "معلم",
+    "transliteration": "muʿallim",
+    "english_meaning": "teacher (m.)",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-muallim"
+    ]
+  },
+  {
+    "arabic": "مغلق",
+    "transliteration": "mughlaq",
+    "english_meaning": "closed",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-mughlaq"
+    ]
+  },
+  {
+    "arabic": "مفاتيح",
+    "transliteration": "mafātīḥ",
+    "english_meaning": "keys",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-lawhat-al-mafatih"
+    ]
+  },
+  {
+    "arabic": "مفتاح",
+    "transliteration": "mftah",
+    "english_meaning": "key",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mftah"
+    ]
+  },
+  {
+    "arabic": "مقاطعة",
+    "transliteration": "muqāṭaʿa",
+    "english_meaning": "district",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-muqataa"
+    ]
+  },
+  {
+    "arabic": "مقدمة",
+    "transliteration": "muqaddima",
+    "english_meaning": "preface",
+    "frequency": 1,
+    "clip_ids": [
+      "librivox-kalila-01-muqaddima"
+    ]
+  },
+  {
+    "arabic": "مقعد",
+    "transliteration": "mqad",
+    "english_meaning": "seat",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mqad"
+    ]
+  },
+  {
+    "arabic": "مكتب",
+    "transliteration": "maktab",
+    "english_meaning": "desk",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-maktab"
+    ]
+  },
+  {
+    "arabic": "ملابس",
+    "transliteration": "malābis",
+    "english_meaning": "clothing",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-malabis"
+    ]
+  },
+  {
+    "arabic": "ملعقة",
+    "transliteration": "milʿaqa",
+    "english_meaning": "spoon",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-milaqa"
+    ]
+  },
+  {
+    "arabic": "ممثل",
+    "transliteration": "mumaththil",
+    "english_meaning": "actor",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mumaththil"
+    ]
+  },
+  {
+    "arabic": "مناخ",
+    "transliteration": "manākh",
+    "english_meaning": "climate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-manakh"
+    ]
+  },
+  {
+    "arabic": "منزل",
+    "transliteration": "manzil",
+    "english_meaning": "home",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-manzil"
+    ]
+  },
+  {
+    "arabic": "منطقة",
+    "transliteration": "manṭiqa",
+    "english_meaning": "area",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mantiqa"
+    ]
+  },
+  {
+    "arabic": "منظر",
+    "transliteration": "mnzr",
+    "english_meaning": "scene",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mnzr"
+    ]
+  },
+  {
+    "arabic": "مهم",
+    "transliteration": "muhimm",
+    "english_meaning": "important",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-muhimm"
+    ]
+  },
+  {
+    "arabic": "مهندس",
+    "transliteration": "muhandis",
+    "english_meaning": "engineer",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-al-jahbad-muhandis"
+    ]
+  },
+  {
+    "arabic": "موسم",
+    "transliteration": "mawsim",
+    "english_meaning": "season",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-mawsim"
+    ]
+  },
+  {
+    "arabic": "موضع",
+    "transliteration": "mwda",
+    "english_meaning": "location",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mwda"
+    ]
+  },
+  {
+    "arabic": "موظف",
+    "transliteration": "muwaẓẓaf",
+    "english_meaning": "employee",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-muwazzaf"
+    ]
+  },
+  {
+    "arabic": "موقع",
+    "transliteration": "mawqiʿ",
+    "english_meaning": "location",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mawqi"
+    ]
+  },
+  {
+    "arabic": "ميزة",
+    "transliteration": "myza",
+    "english_meaning": "advantage",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-myza"
+    ]
+  },
+  {
+    "arabic": "ميل",
+    "transliteration": "mīl",
+    "english_meaning": "mile",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mil"
+    ]
+  },
+  {
+    "arabic": "ميناء",
+    "transliteration": "mīnāʾ",
+    "english_meaning": "port",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-mina"
+    ]
+  },
+  {
+    "arabic": "ناد",
+    "transliteration": "nādin",
+    "english_meaning": "club",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-nadin"
+    ]
+  },
+  {
+    "arabic": "نافذة",
+    "transliteration": "nāfidha",
+    "english_meaning": "window",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-nafidha"
+    ]
+  },
+  {
+    "arabic": "نام",
+    "transliteration": "nāma",
+    "english_meaning": "to sleep",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-nama"
+    ]
+  },
+  {
+    "arabic": "نبي",
+    "transliteration": "nabiyy",
+    "english_meaning": "prophet",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-nabiyy"
+    ]
+  },
+  {
+    "arabic": "نحيف",
+    "transliteration": "naḥīf",
+    "english_meaning": "slim",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-nahif"
+    ]
+  },
+  {
+    "arabic": "نسي",
+    "transliteration": "nasiya",
+    "english_meaning": "to forget",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-nasiya"
+    ]
+  },
+  {
+    "arabic": "نشاط",
+    "transliteration": "nashāṭ",
+    "english_meaning": "activity",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-nashat"
+    ]
+  },
+  {
+    "arabic": "نصف",
+    "transliteration": "niṣf",
+    "english_meaning": "half",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-nisf"
+    ]
+  },
+  {
+    "arabic": "نظارة",
+    "transliteration": "naẓẓāra",
+    "english_meaning": "eyeglasses",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-nazzara"
+    ]
+  },
+  {
+    "arabic": "نظف",
+    "transliteration": "naẓẓafa",
+    "english_meaning": "to clean",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-nazzafa"
+    ]
+  },
+  {
+    "arabic": "نظم",
+    "transliteration": "naẓẓama",
+    "english_meaning": "to organize",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-nazzama"
+    ]
+  },
+  {
+    "arabic": "نظيف",
+    "transliteration": "naẓīf",
+    "english_meaning": "clean",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-nazif"
+    ]
+  },
+  {
+    "arabic": "نعم",
+    "transliteration": "naʿam",
+    "english_meaning": "yes",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-naam"
+    ]
+  },
+  {
+    "arabic": "نقل",
+    "transliteration": "naqala",
+    "english_meaning": "to move",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-naqala"
+    ]
+  },
+  {
+    "arabic": "نموذج",
+    "transliteration": "nmwdhj",
+    "english_meaning": "example",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-nmwdhj"
+    ]
+  },
+  {
+    "arabic": "نهار",
+    "transliteration": "nahār",
+    "english_meaning": "daytime",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-nahar"
+    ]
+  },
+  {
+    "arabic": "نهر",
+    "transliteration": "nahr",
+    "english_meaning": "river",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-nahr"
+    ]
+  },
+  {
+    "arabic": "نوفمبر",
+    "transliteration": "nūfimbir",
+    "english_meaning": "November",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-nufimbir"
+    ]
+  },
+  {
+    "arabic": "نيسان",
+    "transliteration": "nīsān",
+    "english_meaning": "April",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-nisan"
+    ]
+  },
+  {
+    "arabic": "هاجر",
+    "transliteration": "hājara",
+    "english_meaning": "to emigrate",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-hajara"
+    ]
+  },
+  {
+    "arabic": "هضبة",
+    "transliteration": "hdba",
+    "english_meaning": "plateau",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-spotless-mind1988-hdba"
+    ]
+  },
+  {
+    "arabic": "هكذا",
+    "transliteration": "hākadha",
+    "english_meaning": "like this",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-hakadha"
+    ]
+  },
+  {
+    "arabic": "واحة",
+    "transliteration": "waha",
+    "english_meaning": "oasis",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-rashed-aljahdali-waha"
+    ]
+  },
+  {
+    "arabic": "واحد",
+    "transliteration": "wāḥid",
+    "english_meaning": "one",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-ov3for-wahid"
+    ]
+  },
+  {
+    "arabic": "واد",
+    "transliteration": "wādī",
+    "english_meaning": "valley",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-wadi"
+    ]
+  },
+  {
+    "arabic": "واسع",
+    "transliteration": "wāsiʿ",
+    "english_meaning": "spacious",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-wasi"
+    ]
+  },
+  {
+    "arabic": "واشنطن",
+    "transliteration": "wāshinṭun",
+    "english_meaning": "Washington",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-washintun"
+    ]
+  },
+  {
+    "arabic": "وجه",
+    "transliteration": "wajh",
+    "english_meaning": "face",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-wajh"
+    ]
+  },
+  {
+    "arabic": "وحدة",
+    "transliteration": "waḥda",
+    "english_meaning": "unit",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-wahda"
+    ]
+  },
+  {
+    "arabic": "ودمنة",
+    "transliteration": "wa-Dimna",
+    "english_meaning": "and Dimna",
+    "frequency": 1,
+    "clip_ids": [
+      "librivox-kalila-01-muqaddima"
+    ]
+  },
+  {
+    "arabic": "ورقة",
+    "transliteration": "waraqa",
+    "english_meaning": "paper",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-alnatiq-waraqa"
+    ]
+  },
+  {
+    "arabic": "وسادة",
+    "transliteration": "wsada",
+    "english_meaning": "pillow",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-wsada"
+    ]
+  },
+  {
+    "arabic": "وسهلا",
+    "transliteration": "wa sahlan",
+    "english_meaning": "and welcome (part of ahlan wa sahlan)",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-zinou2go-ahlan-wa-sahlan"
+    ]
+  },
+  {
+    "arabic": "وسيلة",
+    "transliteration": "wasīla",
+    "english_meaning": "means",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-wasila"
+    ]
+  },
+  {
+    "arabic": "وشك",
+    "transliteration": "washk",
+    "english_meaning": "verge (as in 'about to')",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-ala-washk"
+    ]
+  },
+  {
+    "arabic": "وطن",
+    "transliteration": "waṭan",
+    "english_meaning": "homeland",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-watan"
+    ]
+  },
+  {
+    "arabic": "وظيفة",
+    "transliteration": "waẓīfa",
+    "english_meaning": "job",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-wazifa"
+    ]
+  },
+  {
+    "arabic": "وعليكم",
+    "transliteration": "wa-ʿalaykum",
+    "english_meaning": "and upon you",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-wa-alaykumu-s-salam"
+    ]
+  },
+  {
+    "arabic": "وفاة",
+    "transliteration": "wafāh",
+    "english_meaning": "death",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-wafah"
+    ]
+  },
+  {
+    "arabic": "وقت",
+    "transliteration": "waqt",
+    "english_meaning": "time",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mustapha-waqt"
+    ]
+  },
+  {
+    "arabic": "وقف",
+    "transliteration": "waqafa",
+    "english_meaning": "to stand",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-waqafa"
+    ]
+  },
+  {
+    "arabic": "ولاية",
+    "transliteration": "wilāya",
+    "english_meaning": "state",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-wilaya"
+    ]
+  },
+  {
+    "arabic": "ولد",
+    "transliteration": "walad",
+    "english_meaning": "boy",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-adrianabdulbaha-walad"
+    ]
+  },
+  {
+    "arabic": "يد",
+    "transliteration": "yad",
+    "english_meaning": "hand",
+    "frequency": 1,
+    "clip_ids": [
+      "commons-yad"
+    ]
+  },
+  {
+    "arabic": "يسار",
+    "transliteration": "yasār",
+    "english_meaning": "left",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-yasar"
+    ]
+  },
+  {
+    "arabic": "يمين",
+    "transliteration": "yamīn",
+    "english_meaning": "right",
+    "frequency": 1,
+    "clip_ids": [
+      "shtooka-mohamed-yamin"
+    ]
+  },
+  {
+    "arabic": "يناير",
+    "transliteration": "yanāyir",
+    "english_meaning": "January",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-yanayir"
+    ]
+  },
+  {
+    "arabic": "يهودية",
+    "transliteration": "alyhwdya",
+    "english_meaning": "Judiasm",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-fjmustak-alyhwdya"
+    ]
+  },
+  {
+    "arabic": "يوليو",
+    "transliteration": "yūliyū",
+    "english_meaning": "July",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-yuliyu"
+    ]
+  },
+  {
+    "arabic": "يونيو",
+    "transliteration": "yūniyū",
+    "english_meaning": "June",
+    "frequency": 1,
+    "clip_ids": [
+      "ll-nehaoua-yuniyu"
+    ]
+  }
+]
