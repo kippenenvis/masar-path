@@ -1,7 +1,7 @@
 # Attribution for MSA speech clips
 
-1342 clips: **719 human recordings** and **623 synthetic TTS clips**. Web-ready MP3s are in `mp3/` (short clips: mono 24 kHz 64 kbps; the first 200 clips keep their original 44.1 kHz/128 kbps conversion). Originals are kept in `originals/` on the box (not in the mp3 zip).
-Every clip has its own license, author and attribution in `manifest.json` / `manifest.csv`; `word-audio-map.json` maps each app word to a clip. Converting to MP3 (and trimming silence) is a change that must be mentioned under Creative Commons licenses.
+1342 clips: **719 human recordings** and **623 synthetic TTS clips**. Web-ready MP3s are in `mp3/` (short clips: mono 24 kHz 64 kbps, normalized to about -16 LUFS; the first 200 clips keep their original 44.1 kHz/128 kbps conversion unless re-processed in the QA pass). Originals are kept in `originals/` on the box (not in the mp3 zip).
+Every clip has its own license, author and attribution in `manifest.json` / `manifest.csv`; `word-audio-map.json` maps each app word to a clip. Converting to MP3 (and trimming silence / loudness normalization) is a change that must be mentioned under Creative Commons licenses.
 
 ## How to reuse
 
@@ -13,11 +13,12 @@ Every clip has its own license, author and attribution in `manifest.json` / `man
 
 ## Sources
 
-- Shtooka Project: 364 clips
-- Lingua Libre / Wikimedia Commons: 328 clips
+- Shtooka Project: 366 clips
+- Lingua Libre / Wikimedia Commons: 326 clips
 - Wikimedia Commons (Arabic pronunciation): 26 clips
 - LibriVox / Internet Archive: 1 clips
-- Synthetic TTS (Nabra-7M-Distill ONNX): 623 clips
+- Synthetic TTS (SILMA TTS v1, Apache-2.0): 567 clips
+- Synthetic TTS (Nabra-7M-Distill ONNX): 56 clips
 
 Source details:
 
@@ -28,20 +29,23 @@ Source details:
 
 ## Synthetic TTS
 
-623 clips for app words that had no open-license human recording. Generated locally with **Nabra-7M-Distill** (Oddadmix; model weights and code Apache-2.0; https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX), single MSA voice pack `af_msa`.
-Pipeline tools (used only to prepare input, not distributed): espeak-ng (GPL-3.0) via misaki for phonemes; camel-tools MLE diacritizer with CALIMA MSA r13 data (GPL-2.0 data) for tashkeel on words that lacked it. The model card notes quality depends on tashkeel; automatic diacritization can be wrong, so these clips are a fallback, not a pronunciation reference.
-Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license), Meta MMS-TTS and ArTST/SpeechT5 ClArTTS (CC BY-NC), Habibi unified/SAU/UAE (CC BY-NC-SA).
+623 clips for app words that had no open-license human recording, in two engines (per-clip engine in `manifest.json` field `tts_engine`; spoken text in `tts_input`):
+
+- **SILMA TTS v1** — 567 clips (re-generated in the 2026-12-06 audio QA pass where it scored more clearly than the original). SILMA AI, 150M-parameter F5-TTS-architecture model. **Model weights: Apache-2.0** (https://huggingface.co/silma-ai/silma-tts); code: MIT (https://github.com/SILMA-AI/silma-tts). Voice: cloned from SILMA's **`silma-ref-voice-commercial.wav`**, the reference voice the project designates for commercial use (the default `ar.ref.24k.wav` is demo-only / non-commercial and was NOT used). Input was hand-vocalized (tashkeel) MSA text. Generated locally; loudness-normalized and converted to MP3.
+- **Nabra-7M-Distill** — 56 clips (original engine; kept where SILMA did not score better, or re-generated with corrected diacritics). Oddadmix; model weights and code Apache-2.0; https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX, voice pack `af_msa`.
+
+Pipeline tools (used only to prepare input, not distributed): espeak-ng (GPL-3.0) via misaki for phonemes; camel-tools MLE diacritizer with CALIMA MSA r13 data (GPL-2.0 data) for tashkeel on words that lacked it. Automatic diacritization can be wrong, so these clips are a fallback, not a pronunciation reference.
+Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license), Meta MMS-TTS and ArTST/SpeechT5 ClArTTS (CC BY-NC), Habibi unified/SAU/UAE (CC BY-NC-SA), SILMA default demo reference voice (non-commercial).
 
 ## Per-clip credits (human recordings)
 
-### CC BY 3.0 US (376 clips)
+### CC BY 3.0 US (378 clips)
 
 - `shtooka-mohamed-al-yawm` — اليوم — Pronunciation of «اليوم» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-al-ghad` — الغد — Pronunciation of «الغد» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-ghadan` — غداً — Pronunciation of «غداً» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-ams` — أمس — Pronunciation of «أمس» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-kayf` — كيف — Pronunciation of «كيف» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
-- `shtooka-mohamed-haythu-ayna` — حيث ؛ أين — Pronunciation of «حيث ؛ أين» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-limadha-lima` — لماذا ؛ لمَ — Pronunciation of «لماذا ؛ لمَ» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-huna` — هنا — Pronunciation of «هنا» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-hunaka` — هناك — Pronunciation of «هناك» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
@@ -123,21 +127,25 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `shtooka-mohamed-jamil` — جميل — Pronunciation of «جميل» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-sahl` — سهل — Pronunciation of «سهل» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-sab` — صعب — Pronunciation of «صعب» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
-- `shtooka-mohamed-abyad` — أبيض — Pronunciation of «أبيض» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-aswad` — أسود — Pronunciation of «أسود» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-ahmar` — أحمر — Pronunciation of «أحمر» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-akhdar` — أخضر — Pronunciation of «أخضر» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-azraq` — أزرق — Pronunciation of «أزرق» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `shtooka-mohamed-asfar` — أصفر — Pronunciation of «أصفر» by Zannane Mohamed, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mohamed. Converted to MP3.
 - `commons-daqiqa` — دقيقة — Pronunciation of «دقيقة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%AF%D9%82%D9%8A%D9%82%D8%A9.ogg. Converted to MP3.
+- `ll-zinou2go-umm` — أم — Pronunciation of «أم» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `commons-ibna` — ابنة — Pronunciation of «ابنة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%A7%D8%A8%D9%86%D8%A9.ogg. Converted to MP3.
 - `commons-akh` — أخ — Pronunciation of «أخ» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%A3%D8%AE.ogg. Converted to MP3.
 - `commons-aila` — عائلة — Pronunciation of «عائلة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9.ogg. Converted to MP3.
+- `ll-annisa-tiara-ramadhani-rajul` — رجل — Pronunciation of «رجل» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `commons-imraa` — امرأة — Pronunciation of «امرأة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%A7%D9%85%D8%B1%D8%A3%D8%A9.ogg. Converted to MP3.
 - `commons-zawj` — زوج — Pronunciation of «زوج» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%B2%D9%88%D8%AC.ogg. Converted to MP3.
 - `commons-zawja` — زوجة — Pronunciation of «زوجة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%B2%D9%88%D8%AC%D8%A9.ogg. Converted to MP3.
 - `commons-taam` — طعام — Pronunciation of «طعام» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%B7%D8%B9%D8%A7%D9%85.ogg. Converted to MP3.
+- `ll-annisa-tiara-ramadhani-qalam` — قلم — Pronunciation of «قلم» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
+- `ll-annisa-tiara-ramadhani-shams` — شمس — Pronunciation of «شمس» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `commons-sayyara` — سيارة — Pronunciation of «سيارة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9.ogg. Converted to MP3.
+- `ll-annisa-tiara-ramadhani-bab` — باب — Pronunciation of «باب» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `commons-hubb` — حب — Pronunciation of «حب» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%AD%D8%A8.ogg. Converted to MP3.
 - `commons-hayah` — حياة — Pronunciation of «حياة» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%AD%D9%8A%D8%A7%D8%A9.ogg. Converted to MP3.
 - `commons-yad` — يد — Pronunciation of «يد» by Nhaily Mustapha, Vion Nicolas, Shtooka Project (Mustapha pack) via Wikimedia Commons (CC BY 3.0 US). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D9%8A%D8%AF.ogg. Converted to MP3.
@@ -337,7 +345,6 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `shtooka-mustapha-misad` — مصعد — Pronunciation of «مصعد» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `shtooka-mustapha-shkl` — شكل — Pronunciation of «شكل» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `shtooka-mustapha-anisa` — آنسة — Pronunciation of «آنسة» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
-- `shtooka-mustapha-marid` — مريض — Pronunciation of «مريض» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `shtooka-mustapha-ijaza` — إجازة — Pronunciation of «إجازة» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `shtooka-mustapha-misbah` — مصباح — Pronunciation of «مصباح» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `shtooka-mustapha-myza` — ميزة — Pronunciation of «ميزة» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
@@ -413,8 +420,10 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `shtooka-mustapha-bidaya` — بداية — Pronunciation of «بداية» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 - `shtooka-mustapha-suq` — سوق — Pronunciation of «سوق» by Nhaily Mustapha, Shtooka Project / Association Alis (CC BY 3.0 US). Source: https://yojik.eu/audiocollections/audiocollections.html#arb-balm-mustapha. Converted to MP3.
 
-### CC BY-SA 4.0 (190 clips)
+### CC BY-SA 4.0 (192 clips)
 
+- `shtooka-mohamed-haythu-ayna` — حيث ؛ أين — Pronunciation of «حيث» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D8%AD%D9%8A%D8%AB.wav. Converted to MP3.
+- `shtooka-mohamed-abyad` — أبيض — Pronunciation of «ابيض» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A7%D8%A8%D9%8A%D8%B6.wav. Converted to MP3.
 - `ll-ali-opsylac-marhaban-bikum` — مرحبًا بكم — Pronunciation of «مرحبًا بكم» by Ali (Opsylac), Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ali_%28Opsylac%29-%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7_%D8%A8%D9%83%D9%85.wav. Converted to MP3.
 - `ll-kareem-akbarali-ahlan` — أهلا — Pronunciation of «أهلا» by Kareem (Akbarali), Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Kareem_%28Akbarali%29-%D8%A3%D9%87%D9%84%D8%A7.wav. Converted to MP3.
 - `ll-fjmustak-sabah-al-khayr` — صباح الخير — Pronunciation of «صباح الخير» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%B5%D8%A8%D8%A7%D8%AD_%D8%A7%D9%84%D8%AE%D9%8A%D8%B1.wav. Converted to MP3.
@@ -430,13 +439,12 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-nehaoua-hal` — هل — Pronunciation of «هل» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Nehaoua-%D9%87%D9%84.wav. Converted to MP3.
 - `ll-nehaoua-thalatha` — ثلاثة — Pronunciation of «ثلاثة» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Nehaoua-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9.wav. Converted to MP3.
 - `ll-fenakhay-arbaa` — أربعة — Pronunciation of «أربعة» by Fenakhay, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fenakhay-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9.wav. Converted to MP3.
-- `ll-fjmustak-alf` — ألف — Pronunciation of «ألف» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A3%D9%84%D9%81.wav. Converted to MP3.
-- `ll-fjmustak-as-sabt` — السبت — Pronunciation of «السبت» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA.wav. Converted to MP3.
+- `ll-fjmustak-alf` — ألف — Pronunciation of «ألف» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D8%A3%D9%84%D9%81.wav. Converted to MP3.
+- `ll-fjmustak-as-sabt` — السبت — Pronunciation of «السبت» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA.wav. Converted to MP3.
 - `ll-fjmustak-al-ahad` — الأحد — Pronunciation of «الأحد» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF.wav. Converted to MP3.
-- `ll-fjmustak-al-ithnayn` — الاثنين — Pronunciation of «الاثنين» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86.wav. Converted to MP3.
-- `ll-fjmustak-ath-thulatha` — الثلاثاء — Pronunciation of «الثلاثاء» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1.wav. Converted to MP3.
+- `ll-fjmustak-ath-thulatha` — الثلاثاء — Pronunciation of «الثلاثاء» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1.wav. Converted to MP3.
 - `ll-fjmustak-al-arbia` — الأربعاء — Pronunciation of «الأربعاء» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1.wav. Converted to MP3.
-- `ll-fjmustak-al-khamis` — الخميس — Pronunciation of «الخميس» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3.wav. Converted to MP3.
+- `ll-fjmustak-al-khamis` — الخميس — Pronunciation of «الخميس» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3.wav. Converted to MP3.
 - `ll-fjmustak-al-juma` — الجمعة — Pronunciation of «الجمعة» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9.wav. Converted to MP3.
 - `ll-nehaoua-masa` — مساء — Pronunciation of «مساء» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Nehaoua-%D9%85%D8%B3%D8%A7%D8%A1.wav. Converted to MP3.
 - `ll-fjmustak-nahar` — نهار — Pronunciation of «نهار» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D9%86%D9%87%D8%A7%D8%B1.wav. Converted to MP3.
@@ -444,6 +452,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-fenakhay-ab` — آب — Pronunciation of «آب» by Fenakhay, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fenakhay-%D8%A2%D8%A8.wav. Converted to MP3.
 - `ll-fenakhay-ukht` — أخت — Pronunciation of «أخت» by Fenakhay, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fenakhay-%D8%A3%D8%AE%D8%AA.wav. Converted to MP3.
 - `ll-adrianabdulbaha-walad` — ولد — Pronunciation of «ولد» by AdrianAbdulBaha, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-AdrianAbdulBaha-%D9%88%D9%84%D8%AF.wav. Converted to MP3.
+- `ll-zinou2go-khubz` — خَبْز — Pronunciation of «الخبز» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D8%A7%D9%84%D8%AE%D8%A8%D8%B2.wav. Converted to MP3.
 - `ll-fjmustak-arabi` — عربي — Pronunciation of «عربي» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%B9%D8%B1%D8%A8%D9%8A.wav. Converted to MP3.
 - `ll-fjmustak-al-arabiyya` — العربية — Pronunciation of «العربية» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.wav. Converted to MP3.
 - `ll-fjmustak-ard` — ارض — Pronunciation of «ارض» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Fjmustak-%D8%A7%D8%B1%D8%B6.wav. Converted to MP3.
@@ -480,7 +489,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-fjmustak-burkan` — بركان — Pronunciation of «بركان» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D8%B1%D9%83%D8%A7%D9%86.wav. Converted to MP3.
 - `ll-fjmustak-but` — بط — Pronunciation of «بط» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D8%B7.wav. Converted to MP3.
 - `ll-fjmustak-btl` — بطل — Pronunciation of «بطل» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D8%B7%D9%84.wav. Converted to MP3.
-- `ll-fjmustak-bad` — بعض — Pronunciation of «بعض» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D8%B9%D8%B6.wav. Converted to MP3.
+- `ll-fjmustak-bad` — بعض — Pronunciation of «بعض» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%A8%D8%B9%D8%B6.wav. Converted to MP3.
 - `ll-fjmustak-balad` — بلد — Pronunciation of «بلد» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D9%84%D8%AF.wav. Converted to MP3.
 - `ll-fjmustak-blgh` — بلغ — Pronunciation of «بلغ» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D9%84%D8%BA.wav. Converted to MP3.
 - `ll-fjmustak-binaya` — بناية — Pronunciation of «بناية» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D8%A8%D9%86%D8%A7%D9%8A%D8%A9.wav. Converted to MP3.
@@ -539,7 +548,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-fjmustak-qsr` — قصر — Pronunciation of «قصر» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%82%D8%B5%D8%B1.wav. Converted to MP3.
 - `ll-fjmustak-qawl` — قول — Pronunciation of «قول» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%82%D9%88%D9%84.wav. Converted to MP3.
 - `ll-fjmustak-kanun-ath-thani` — كانون الثاني — Pronunciation of «كانون الثاني» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%83%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.wav. Converted to MP3.
-- `ll-fjmustak-lan` — لن — Pronunciation of «لن» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%84%D9%86.wav. Converted to MP3.
+- `ll-fjmustak-lan` — لن — Pronunciation of «لن» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%84%D9%86.wav. Converted to MP3.
 - `ll-fjmustak-laysa` — ليس — Pronunciation of «ليس» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%84%D9%8A%D8%B3.wav. Converted to MP3.
 - `ll-fjmustak-majalla` — مجلة — Pronunciation of «مجلة» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%85%D8%AC%D9%84%D8%A9.wav. Converted to MP3.
 - `ll-fjmustak-muhit` — محيط — Pronunciation of «محيط» by Fjmustak, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%85%D8%AD%D9%8A%D8%B7.wav. Converted to MP3.
@@ -557,7 +566,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-kareem-akbarali-qiyada` — القيادة — Pronunciation of «القيادة» by Kareem (Akbarali), Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Kareem_(Akbarali)-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9.wav. Converted to MP3.
 - `ll-kareem-akbarali-al-kuwayt` — الكويت — Pronunciation of «الكويت» by Kareem (Akbarali), Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Kareem_(Akbarali)-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA.wav. Converted to MP3.
 - `ll-kareem-akbarali-al-yaman` — اليمن — Pronunciation of «اليمن» by Kareem (Akbarali), Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Kareem_(Akbarali)-%D8%A7%D9%84%D9%8A%D9%85%D9%86.wav. Converted to MP3.
-- `ll-nehaoua-adhar` — آذار — Pronunciation of «آذار» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%A2%D8%B0%D8%A7%D8%B1.wav. Converted to MP3.
+- `ll-nehaoua-adhar` — آذار — Pronunciation of «آذَار» by Zakaria Mimouni, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zakaria_Mimouni-%D8%A2%D8%B0%D9%8E%D8%A7%D8%B1.wav. Converted to MP3.
 - `ll-nehaoua-athnaa` — أثناء — Pronunciation of «أثناء» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1.wav. Converted to MP3.
 - `ll-nehaoua-aylul` — أيلول — Pronunciation of «أيلول» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%A3%D9%8A%D9%84%D9%88%D9%84.wav. Converted to MP3.
 - `ll-nehaoua-azma` — الأزمة — Pronunciation of «الأزمة» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9.wav. Converted to MP3.
@@ -568,11 +577,11 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-nehaoua-tahqiq` — تحقيق — Pronunciation of «تحقيق» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%AA%D8%AD%D9%82%D9%8A%D9%82.wav. Converted to MP3.
 - `ll-nehaoua-tammuz` — تموز — Pronunciation of «تموز» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%AA%D9%85%D9%88%D8%B2.wav. Converted to MP3.
 - `ll-nehaoua-haziran` — حزيران — Pronunciation of «حزيران» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%AD%D8%B2%D9%8A%D8%B1%D8%A7%D9%86.wav. Converted to MP3.
-- `ll-nehaoua-hasaba` — حسب — Pronunciation of «حسب» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%AD%D8%B3%D8%A8.wav. Converted to MP3.
+- `ll-nehaoua-hasaba` — حسب — Pronunciation of «حَسَبَ» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D8%AD%D9%8E%D8%B3%D9%8E%D8%A8%D9%8E.wav. Converted to MP3.
 - `ll-nehaoua-sibtambir` — سبتمبر — Pronunciation of «سبتمبر» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1.wav. Converted to MP3.
-- `ll-nehaoua-qatar` — قطر — Pronunciation of «قطر» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%82%D8%B7%D8%B1.wav. Converted to MP3.
+- `ll-nehaoua-qatar` — قطر — Pronunciation of «قطر» by Raghda (Akbarali), Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Raghda_(Akbarali)-%D9%82%D8%B7%D8%B1.wav. Converted to MP3.
 - `ll-nehaoua-libiya` — ليبيا — Pronunciation of «ليبيا» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7.wav. Converted to MP3.
-- `ll-nehaoua-marasa` — مارس — Pronunciation of «مارس» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%85%D8%A7%D8%B1%D8%B3.wav. Converted to MP3.
+- `ll-nehaoua-marasa` — مارس — Pronunciation of «مَارِس» by Spotless Mind1988, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Spotless_Mind1988-%D9%85%D9%8E%D8%A7%D8%B1%D9%90%D8%B3.wav. Converted to MP3.
 - `ll-nehaoua-mayu` — مايو — Pronunciation of «مايو» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%85%D8%A7%D9%8A%D9%88.wav. Converted to MP3.
 - `ll-nehaoua-nufimbir` — نوفمبر — Pronunciation of «نوفمبر» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1.wav. Converted to MP3.
 - `ll-nehaoua-washintun` — واشنطن — Pronunciation of «واشنطن» by Nehaoua, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Nehaoua-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86.wav. Converted to MP3.
@@ -606,23 +615,20 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-zakaria-mimouni-athath` — أثَاث — Pronunciation of «أثَاث» by Zakaria Mimouni, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zakaria_Mimouni-%D8%A3%D8%AB%D9%8E%D8%A7%D8%AB.wav. Converted to MP3.
 - `ll-zakaria-mimouni-ahya` — أَحْيَاء — Pronunciation of «أَحْيَاء» by Zakaria Mimouni, Lingua Libre, Wikimedia Commons (CC BY-SA 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zakaria_Mimouni-%D8%A3%D9%8E%D8%AD%D9%92%D9%8A%D9%8E%D8%A7%D8%A1.wav. Converted to MP3.
 
-### CC0 (63 clips)
+### CC0 (56 clips)
 
 - `ll-alnatiq-shukran` — شكرا — Pronunciation of «شكرا» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-AlNatiq-%D8%B4%D9%83%D8%B1%D8%A7.wav. Converted to MP3.
 - `ll-besma05-la` — لا — Pronunciation of «لا» by Besma05, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Besma05-%D9%84%D8%A7.wav. Converted to MP3.
 - `ll-besma05-hadhihi` — هذه — Pronunciation of «هذه» by Besma05, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Besma05-%D9%87%D8%B0%D9%87.wav. Converted to MP3.
 - `ll-alnatiq-kam` — كم — Pronunciation of «كم» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-AlNatiq-%D9%83%D9%85.wav. Converted to MP3.
 - `ll-besma05-man-min` — من — Pronunciation of «من» by Besma05, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Besma05-%D9%85%D9%86.wav. Converted to MP3.
-- `ll-ov3for-sifr` — صفر — Pronunciation of «صفر» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%B5%D9%81%D8%B1.wav. Converted to MP3.
 - `ll-ov3for-wahid` — واحد — Pronunciation of «واحد» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D9%88%D8%A7%D8%AD%D8%AF.wav. Converted to MP3.
-- `ll-ov3for-ithnan` — اثنان — Pronunciation of «اثنان» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%A7%D8%AB%D9%86%D8%A7%D9%86.wav. Converted to MP3.
 - `ll-ov3for-khamsa` — خمسة — Pronunciation of «خمسة» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%AE%D9%85%D8%B3%D8%A9.wav. Converted to MP3.
 - `ll-ov3for-sitta` — ستة — Pronunciation of «ستة» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%B3%D8%AA%D8%A9.wav. Converted to MP3.
 - `ll-ov3for-saba` — سبعة — Pronunciation of «سبعة» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%B3%D8%A8%D8%B9%D8%A9.wav. Converted to MP3.
 - `ll-ov3for-thamaniya` — ثمانية — Pronunciation of «ثمانية» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9.wav. Converted to MP3.
 - `ll-ov3for-tisa` — تسعة — Pronunciation of «تسعة» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%AA%D8%B3%D8%B9%D8%A9.wav. Converted to MP3.
 - `ll-ov3for-ashara` — عشرة — Pronunciation of «عشرة» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D8%B9%D8%B4%D8%B1%D8%A9.wav. Converted to MP3.
-- `ll-annisa-tiara-ramadhani-rajul` — رجل — Pronunciation of «رجل» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D8%B1%D8%AC%D9%84.wav. Converted to MP3.
 - `ll-alnatiq-tifl` — طفل — Pronunciation of «طفل» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-AlNatiq-%D8%B7%D9%81%D9%84.wav. Converted to MP3.
 - `ll-alnatiq-bint` — بنت — Pronunciation of «بنت» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-AlNatiq-%D8%A8%D9%86%D8%AA.wav. Converted to MP3.
 - `ll-annisa-tiara-ramadhani-ma` — ماء — Pronunciation of «ماء» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D9%85%D8%A7%D8%A1.wav. Converted to MP3.
@@ -630,13 +636,10 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-alnatiq-shay` — شاي — Pronunciation of «شاي» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-AlNatiq-%D8%B4%D8%A7%D9%8A.wav. Converted to MP3.
 - `ll-annisa-tiara-ramadhani-bayt` — بيت — Pronunciation of «بيت» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D8%A8%D9%8A%D8%AA.wav. Converted to MP3.
 - `ll-annisa-tiara-ramadhani-kitab` — كتاب — Pronunciation of «كتاب» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D9%83%D8%AA%D8%A7%D8%A8.wav. Converted to MP3.
-- `ll-annisa-tiara-ramadhani-qalam` — قلم — Pronunciation of «قلم» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D9%82%D9%84%D9%85.wav. Converted to MP3.
-- `ll-annisa-tiara-ramadhani-shams` — شمس — Pronunciation of «شمس» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D8%B4%D9%85%D8%B3.wav. Converted to MP3.
 - `ll-annisa-tiara-ramadhani-qamar` — قمر — Pronunciation of «قمر» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D9%82%D9%85%D8%B1.wav. Converted to MP3.
-- `ll-annisa-tiara-ramadhani-bab` — باب — Pronunciation of «باب» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Annisa_Tiara_Ramadhani-%D8%A8%D8%A7%D8%A8.wav. Converted to MP3.
 - `ll-shahjina-salam` — سلام — Pronunciation of «سلام» by Shahjina, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Shahjina-%D8%B3%D9%84%D8%A7%D9%85.wav. Converted to MP3.
 - `ll-ov3for-qalb` — قلب — Pronunciation of «قلب» by Ov3for, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Ov3for-%D9%82%D9%84%D8%A8.wav. Converted to MP3.
-- `ll-alnatiq-aghustus` — أغسطس — Pronunciation of «أغسطس» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-AlNatiq-%D8%A3%D8%BA%D8%B3%D8%B7%D8%B3.wav. Converted to MP3.
+- `ll-alnatiq-aghustus` — أغسطس — Pronunciation of «أَغُسْطُسُ» by XANA000, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-XANA000-%D8%A3%D9%8E%D8%BA%D9%8F%D8%B3%D9%92%D8%B7%D9%8F%D8%B3%D9%8F.wav. Converted to MP3.
 - `ll-alnatiq-antum` — أنتم — Pronunciation of «أنتم» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-AlNatiq-%D8%A3%D9%86%D8%AA%D9%85.wav. Converted to MP3.
 - `ll-alnatiq-as-sudan` — السودان — Pronunciation of «السودان» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-AlNatiq-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86.wav. Converted to MP3.
 - `ll-alnatiq-al-qahira` — القاهرة — Pronunciation of «القاهرة» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-AlNatiq-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.wav. Converted to MP3.
@@ -656,7 +659,6 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-alnatiq-waraqa` — ورقة — Pronunciation of «ورقة» by AlNatiq, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-AlNatiq-%D9%88%D8%B1%D9%82%D8%A9.wav. Converted to MP3.
 - `ll-annisa-tiara-ramadhani-talib` — طالب — Pronunciation of «طالب» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Annisa_Tiara_Ramadhani-%D8%B7%D8%A7%D9%84%D8%A8.wav. Converted to MP3.
 - `ll-annisa-tiara-ramadhani-kursi` — كرسي — Pronunciation of «كرسي» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Annisa_Tiara_Ramadhani-%D9%83%D8%B1%D8%B3%D9%8A.wav. Converted to MP3.
-- `ll-annisa-tiara-ramadhani-mudarris` — مدرس — Pronunciation of «مدرس» by Annisa Tiara Ramadhani, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Annisa_Tiara_Ramadhani-%D9%85%D8%AF%D8%B1%D8%B3.wav. Converted to MP3.
 - `ll-besma05-al-an` — أن — Pronunciation of «أن» by Besma05, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Besma05-%D8%A3%D9%86.wav. Converted to MP3.
 - `ll-besma05-bad` — بعد — Pronunciation of «بعد» by Besma05, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Besma05-%D8%A8%D8%B9%D8%AF.wav. Converted to MP3.
 - `ll-xana000-abril` — أَبْرِيل — Pronunciation of «أَبْرِيل» by XANA000, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-XANA000-%D8%A3%D9%8E%D8%A8%D9%92%D8%B1%D9%90%D9%8A%D9%84.wav. Converted to MP3.
@@ -672,7 +674,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-zinou2go-nazzama` — نظم — Pronunciation of «نظم» by Zinou2go, Lingua Libre, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D9%86%D8%B8%D9%85.wav. Converted to MP3.
 - `commons-harasa` — حَرَسَ — Pronunciation of «حَرَسَ» by Floxir, Wikimedia Commons (CC0). Source: https://commons.wikimedia.org/wiki/File:Ar-%D8%AD%D9%8E%D8%B1%D9%8E%D8%B3%D9%8E.ogg. Converted to MP3.
 
-### CC BY 4.0 (50 clips)
+### CC BY 4.0 (51 clips)
 
 - `ll-rashed-aljahdali-masa-al-khayr` — مساء الخير — Pronunciation of «مساء الخير» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Rashed_Aljahdali-%D9%85%D8%B3%D8%A7%D8%A1_%D8%A7%D9%84%D8%AE%D9%8A%D8%B1.wav. Converted to MP3.
 - `ll-rashed-aljahdali-min-fadlika` — من فضلك — Pronunciation of «من فضلك» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Rashed_Aljahdali-%D9%85%D9%86_%D9%81%D8%B6%D9%84%D9%83.wav. Converted to MP3.
@@ -682,6 +684,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-rashed-aljahdali-ayna` — أين — Pronunciation of «أين» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Rashed_Aljahdali-%D8%A3%D9%8A%D9%86.wav. Converted to MP3.
 - `ll-rashed-aljahdali-mia` — مائة — Pronunciation of «مائة» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Rashed_Aljahdali-%D9%85%D8%A7%D8%A6%D8%A9.wav. Converted to MP3.
 - `ll-rashed-aljahdali-mia-2` — مئة — Pronunciation of «مئة» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Rashed_Aljahdali-%D9%85%D8%A6%D8%A9.wav. Converted to MP3.
+- `ll-fjmustak-al-ithnayn` — الاثنين — Pronunciation of «الإثنين» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Rashed_Aljahdali-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86.wav. Converted to MP3.
 - `ll-al-jahbad-baghdad` — بغداد — Pronunciation of «بغداد» by Al-jahbaḏ, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Al-jahba%E1%B8%8F-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF.wav. Converted to MP3.
 - `ll-al-jahbad-uman` — عمان — Pronunciation of «عمان» by Al-jahbaḏ, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Al-jahba%E1%B8%8F-%D8%B9%D9%85%D8%A7%D9%86.wav. Converted to MP3.
 - `ll-al-jahbad-muhandis` — مهندس — Pronunciation of «مهندس» by Al-jahbaḏ, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Al-jahba%E1%B8%8F-%D9%85%D9%87%D9%86%D8%AF%D8%B3.wav. Converted to MP3.
@@ -725,7 +728,7 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-rashed-aljahdali-waha` — واحة — Pronunciation of «واحة» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Rashed_Aljahdali-%D9%88%D8%A7%D8%AD%D8%A9.wav. Converted to MP3.
 - `ll-rashed-aljahdali-yawm-as-sabt` — يوم السبت — Pronunciation of «يوم السبت» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Rashed_Aljahdali-%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B3%D8%A8%D8%AA.wav. Converted to MP3.
 
-### CC BY-SA 3.0 (32 clips)
+### CC BY-SA 3.0 (34 clips)
 
 - `ll-zinou2go-marhaban` — مرحبا — Pronunciation of «مرحبا» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7.wav. Converted to MP3.
 - `commons-as-salamu-alaykum` — السلام عليكم — Pronunciation of «السلام عليكم» by TwoThirty at English Wikibooks, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%D8%B9%D9%84%D9%8A%D9%83%D9%85.oga. Converted to MP3.
@@ -734,13 +737,15 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-zinou2go-naam` — نَعَم — Pronunciation of «نَعَم» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D9%86%D9%8E%D8%B9%D9%8E%D9%85.wav. Converted to MP3.
 - `ll-zinou2go-ana` — انا — Pronunciation of «انا» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%A7%D9%86%D8%A7.wav. Converted to MP3.
 - `ll-zinou2go-nahnu` — نَحْنُ — Pronunciation of «نَحْنُ» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D9%86%D9%8E%D8%AD%D9%92%D9%86%D9%8F.wav. Converted to MP3.
+- `ll-ov3for-sifr` — صفر — Pronunciation of «صفر» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D8%B5%D9%81%D8%B1.wav. Converted to MP3.
+- `ll-ov3for-ithnan` — اثنان — Pronunciation of «اثنان» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D8%A7%D8%AB%D9%86%D8%A7%D9%86.wav. Converted to MP3.
 - `ll-zinou2go-sabah` — صباح — Pronunciation of «صباح» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%B5%D8%A8%D8%A7%D8%AD.wav. Converted to MP3.
 - `ll-zinou2go-shahr` — شهر — Pronunciation of «شهر» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%B4%D9%87%D8%B1.wav. Converted to MP3.
-- `ll-zinou2go-umm` — أم — Pronunciation of «أم» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%A3%D9%85.wav. Converted to MP3.
-- `ll-zinou2go-khubz` — خَبْز — Pronunciation of «خَبْز» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%AE%D9%8E%D8%A8%D9%92%D8%B2.wav. Converted to MP3.
 - `ll-zinou2go-manzil` — مَنْزِل — Pronunciation of «مَنْزِل» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D9%85%D9%8E%D9%86%D9%92%D8%B2%D9%90%D9%84.wav. Converted to MP3.
 - `ll-zinou2go-bahr` — بَحْر — Pronunciation of «بَحْر» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%A8%D9%8E%D8%AD%D9%92%D8%B1.wav. Converted to MP3.
 - `spokenwiki-tarfih-leisure` — ترفيه (مقالة ويكيبيديا العربية المسموعة) — Pronunciation of «ترفيه (مقالة ويكيبيديا العربية المسموعة)» by Riadismet at Arabic Wikipedia, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:Leisure_Spoken_Arabic_article.ogg. Converted to MP3.
+- `shtooka-mustapha-marid` — مريض — Pronunciation of «مَرِيْض» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D9%85%D9%8E%D8%B1%D9%90%D9%8A%D9%92%D8%B6.wav. Converted to MP3.
+- `ll-annisa-tiara-ramadhani-mudarris` — مدرس — Pronunciation of «مدرس» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D9%85%D8%AF%D8%B1%D8%B3.wav. Converted to MP3.
 - `ll-zinou2go-twasl` — التواصل — Pronunciation of «التواصل» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84.wav. Converted to MP3.
 - `ll-zinou2go-musharaka` — المشاركة — Pronunciation of «المشاركة» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9.wav. Converted to MP3.
 - `ll-zinou2go-brbr` — بربر — Pronunciation of «بربر» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D8%A8%D8%B1%D8%A8%D8%B1.wav. Converted to MP3.
