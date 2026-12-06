@@ -1,0 +1,796 @@
+{
+ "by_id": {
+  "t-v-safara": {
+   "clip_id": "tts-theme-t-v-safara",
+   "file": "tts-theme_t-v-safara_to-travel.mp3",
+   "type": "tts",
+   "arabic": "سافر"
+  },
+  "t-v-wasala": {
+   "clip_id": "tts-theme-t-v-wasala",
+   "file": "tts-theme_t-v-wasala_to-arrive.mp3",
+   "type": "tts",
+   "arabic": "وصل"
+  },
+  "t-v-nazala": {
+   "clip_id": "tts-theme-t-v-nazala",
+   "file": "tts-theme_t-v-nazala_to-go-down.mp3",
+   "type": "tts",
+   "arabic": "نزل"
+  },
+  "t-v-dafaa": {
+   "clip_id": "tts-theme-t-v-dafaa",
+   "file": "tts-theme_t-v-dafaa_to-pay.mp3",
+   "type": "tts",
+   "arabic": "دفع"
+  },
+  "t-v-hazama": {
+   "clip_id": "tts-theme-t-v-hazama",
+   "file": "tts-theme_t-v-hazama_to-tie-up.mp3",
+   "type": "tts",
+   "arabic": "حزم"
+  },
+  "t-v-daa": {
+   "clip_id": "tts-theme-t-v-daa",
+   "file": "tts-theme_t-v-daa_to-get-lost.mp3",
+   "type": "tts",
+   "arabic": "ضاع"
+  },
+  "t-v-abara": {
+   "clip_id": "tts-theme-t-v-abara",
+   "file": "tts-theme_t-v-abara_to-cross.mp3",
+   "type": "tts",
+   "arabic": "عبر"
+  },
+  "t-n-safar": {
+   "clip_id": "tts-theme-t-n-safar",
+   "file": "tts-theme_t-n-safar_travel.mp3",
+   "type": "tts",
+   "arabic": "سفر"
+  },
+  "t-n-tadhkira": {
+   "clip_id": "tts-theme-t-n-tadhkira",
+   "file": "tts-theme_t-n-tadhkira_ticket.mp3",
+   "type": "tts",
+   "arabic": "تذكرة"
+  },
+  "t-n-tashira": {
+   "clip_id": "tts-theme-t-n-tashira",
+   "file": "tts-theme_t-n-tashira_visa.mp3",
+   "type": "tts",
+   "arabic": "تأشيرة"
+  },
+  "t-n-saih": {
+   "clip_id": "tts-theme-t-n-saih",
+   "file": "tts-theme_t-n-saih_tourist.mp3",
+   "type": "tts",
+   "arabic": "سائح"
+  },
+  "t-n-safina": {
+   "clip_id": "tts-theme-t-n-safina",
+   "file": "tts-theme_t-n-safina_ship.mp3",
+   "type": "tts",
+   "arabic": "سفينة"
+  },
+  "t-n-umla": {
+   "clip_id": "tts-theme-t-n-umla",
+   "file": "tts-theme_t-n-umla_currency.mp3",
+   "type": "tts",
+   "arabic": "عملة"
+  },
+  "t-n-hajz": {
+   "clip_id": "tts-theme-t-n-hajz",
+   "file": "tts-theme_t-n-hajz_reservation.mp3",
+   "type": "tts",
+   "arabic": "حجز"
+  },
+  "t-n-siyaha": {
+   "clip_id": "tts-theme-t-n-siyaha",
+   "file": "tts-theme_t-n-siyaha_tourism.mp3",
+   "type": "tts",
+   "arabic": "سياحة"
+  },
+  "t-adj-murih": {
+   "clip_id": "tts-theme-t-adj-murih",
+   "file": "tts-theme_t-adj-murih_comfortable.mp3",
+   "type": "tts",
+   "arabic": "مريح"
+  },
+  "t-adj-rakhis": {
+   "clip_id": "tts-theme-t-adj-rakhis",
+   "file": "tts-theme_t-adj-rakhis_cheap.mp3",
+   "type": "tts",
+   "arabic": "رخيص"
+  },
+  "t-adj-ghalin": {
+   "clip_id": "tts-theme-t-adj-ghalin",
+   "file": "tts-theme_t-adj-ghalin_expensive.mp3",
+   "type": "tts",
+   "arabic": "غال"
+  },
+  "t-adj-sari": {
+   "clip_id": "tts-theme-t-adj-sari",
+   "file": "tts-theme_t-adj-sari_fast.mp3",
+   "type": "tts",
+   "arabic": "سريع"
+  },
+  "t-adj-duwaliyy": {
+   "clip_id": "tts-theme-t-adj-duwaliyy",
+   "file": "tts-theme_t-adj-duwaliyy_international.mp3",
+   "type": "tts",
+   "arabic": "دولي"
+  },
+  "t-adj-mahalliyy": {
+   "clip_id": "tts-theme-t-adj-mahalliyy",
+   "file": "tts-theme_t-adj-mahalliyy_local.mp3",
+   "type": "tts",
+   "arabic": "محلي"
+  },
+  "t-adj-siyahiyy": {
+   "clip_id": "tts-theme-t-adj-siyahiyy",
+   "file": "tts-theme_t-adj-siyahiyy_touristic.mp3",
+   "type": "tts",
+   "arabic": "سياحي"
+  },
+  "t-adj-amin": {
+   "clip_id": "tts-theme-t-adj-amin",
+   "file": "tts-theme_t-adj-amin_safe.mp3",
+   "type": "tts",
+   "arabic": "آمن"
+  },
+  "t-adv-laylan": {
+   "clip_id": "tts-theme-t-adv-laylan",
+   "file": "tts-theme_t-adv-laylan_at-night.mp3",
+   "type": "tts",
+   "arabic": "ليلاً"
+  },
+  "t-v-aqlaa": {
+   "clip_id": "tts-theme-t-v-aqlaa",
+   "file": "tts-theme_t-v-aqlaa_to-take-off-plane.mp3",
+   "type": "tts",
+   "arabic": "أقلع"
+  },
+  "t-v-habata": {
+   "clip_id": "tts-theme-t-v-habata",
+   "file": "tts-theme_t-v-habata_to-descend.mp3",
+   "type": "tts",
+   "arabic": "هبط"
+  },
+  "t-v-saida": {
+   "clip_id": "tts-theme-t-v-saida",
+   "file": "tts-theme_t-v-saida_to-go-up.mp3",
+   "type": "tts",
+   "arabic": "صعد"
+  },
+  "t-v-algha": {
+   "clip_id": "tts-theme-t-v-algha",
+   "file": "tts-theme_t-v-algha_to-cancel.mp3",
+   "type": "tts",
+   "arabic": "ألغى"
+  },
+  "t-v-fattasha": {
+   "clip_id": "tts-theme-t-v-fattasha",
+   "file": "tts-theme_t-v-fattasha_to-inspect.mp3",
+   "type": "tts",
+   "arabic": "فتش"
+  },
+  "t-v-rabata": {
+   "clip_id": "tts-theme-t-v-rabata",
+   "file": "tts-theme_t-v-rabata_to-tie.mp3",
+   "type": "tts",
+   "arabic": "ربط"
+  },
+  "t-v-tawajjaha": {
+   "clip_id": "tts-theme-t-v-tawajjaha",
+   "file": "tts-theme_t-v-tawajjaha_to-head-toward.mp3",
+   "type": "tts",
+   "arabic": "توجه"
+  },
+  "t-v-wazana": {
+   "clip_id": "tts-theme-t-v-wazana",
+   "file": "tts-theme_t-v-wazana_to-weigh.mp3",
+   "type": "tts",
+   "arabic": "وزن"
+  },
+  "t-v-sajjala": {
+   "clip_id": "tts-theme-t-v-sajjala",
+   "file": "tts-theme_t-v-sajjala_to-register.mp3",
+   "type": "tts",
+   "arabic": "سجل"
+  },
+  "t-v-atfaa": {
+   "clip_id": "tts-theme-t-v-atfaa",
+   "file": "tts-theme_t-v-atfaa_to-turn-off.mp3",
+   "type": "tts",
+   "arabic": "أطفأ"
+  },
+  "t-v-tara": {
+   "clip_id": "tts-theme-t-v-tara",
+   "file": "tts-theme_t-v-tara_to-fly.mp3",
+   "type": "tts",
+   "arabic": "طار"
+  },
+  "t-v-nada": {
+   "clip_id": "tts-theme-t-v-nada",
+   "file": "tts-theme_t-v-nada_to-call-out.mp3",
+   "type": "tts",
+   "arabic": "نادى"
+  },
+  "t-n-taira": {
+   "clip_id": "tts-theme-t-n-taira",
+   "file": "tts-theme_t-n-taira_airplane.mp3",
+   "type": "tts",
+   "arabic": "طائرة"
+  },
+  "t-n-tayyar": {
+   "clip_id": "tts-theme-t-n-tayyar",
+   "file": "tts-theme_t-n-tayyar_pilot.mp3",
+   "type": "tts",
+   "arabic": "طيار"
+  },
+  "t-n-rakib": {
+   "clip_id": "tts-theme-t-n-rakib",
+   "file": "tts-theme_t-n-rakib_passenger.mp3",
+   "type": "tts",
+   "arabic": "راكب"
+  },
+  "t-n-musafir": {
+   "clip_id": "tts-theme-t-n-musafir",
+   "file": "tts-theme_t-n-musafir_traveler.mp3",
+   "type": "tts",
+   "arabic": "مسافر"
+  },
+  "t-n-wusul": {
+   "clip_id": "tts-theme-t-n-wusul",
+   "file": "tts-theme_t-n-wusul_arrival.mp3",
+   "type": "tts",
+   "arabic": "وصول"
+  },
+  "t-n-iqla": {
+   "clip_id": "tts-theme-t-n-iqla",
+   "file": "tts-theme_t-n-iqla_takeoff.mp3",
+   "type": "tts",
+   "arabic": "إقلاع"
+  },
+  "t-n-takhir": {
+   "clip_id": "tts-theme-t-n-takhir",
+   "file": "tts-theme_t-n-takhir_delay.mp3",
+   "type": "tts",
+   "arabic": "تأخير"
+  },
+  "t-n-nida": {
+   "clip_id": "tts-theme-t-n-nida",
+   "file": "tts-theme_t-n-nida_call.mp3",
+   "type": "tts",
+   "arabic": "نداء"
+  },
+  "t-adj-dakhiliyy": {
+   "clip_id": "tts-theme-t-adj-dakhiliyy",
+   "file": "tts-theme_t-adj-dakhiliyy_domestic.mp3",
+   "type": "tts",
+   "arabic": "داخلي"
+  },
+  "t-adj-akhir": {
+   "clip_id": "tts-theme-t-adj-akhir",
+   "file": "tts-theme_t-adj-akhir_last.mp3",
+   "type": "tts",
+   "arabic": "أخير"
+  },
+  "t-adj-maftuh": {
+   "clip_id": "tts-theme-t-adj-maftuh",
+   "file": "tts-theme_t-adj-maftuh_open.mp3",
+   "type": "tts",
+   "arabic": "مفتوح"
+  },
+  "t-adj-idafiyy": {
+   "clip_id": "tts-theme-t-adj-idafiyy",
+   "file": "tts-theme_t-adj-idafiyy_extra.mp3",
+   "type": "tts",
+   "arabic": "إضافي"
+  },
+  "t-adj-qadim": {
+   "clip_id": "tts-theme-t-adj-qadim",
+   "file": "tts-theme_t-adj-qadim_coming.mp3",
+   "type": "tts",
+   "arabic": "قادم"
+  },
+  "t-adj-mustaidd": {
+   "clip_id": "tts-theme-t-adj-mustaidd",
+   "file": "tts-theme_t-adj-mustaidd_ready.mp3",
+   "type": "tts",
+   "arabic": "مستعد"
+  },
+  "t-adj-karim": {
+   "clip_id": "tts-theme-t-adj-karim",
+   "file": "tts-theme_t-adj-karim_generous.mp3",
+   "type": "tts",
+   "arabic": "كريم"
+  },
+  "t-adv-halan": {
+   "clip_id": "tts-theme-t-adv-halan",
+   "file": "tts-theme_t-adv-halan_immediately.mp3",
+   "type": "tts",
+   "arabic": "حالاً"
+  },
+  "t-v-laiba": {
+   "clip_id": "tts-theme-t-v-laiba",
+   "file": "tts-theme_t-v-laiba_to-play.mp3",
+   "type": "tts",
+   "arabic": "لعب"
+  },
+  "t-v-raqasa": {
+   "clip_id": "tts-theme-t-v-raqasa",
+   "file": "tts-theme_t-v-raqasa_to-dance.mp3",
+   "type": "tts",
+   "arabic": "رقص"
+  },
+  "t-v-tabakha": {
+   "clip_id": "tts-theme-t-v-tabakha",
+   "file": "tts-theme_t-v-tabakha_to-cook.mp3",
+   "type": "tts",
+   "arabic": "طبخ"
+  },
+  "t-v-sada": {
+   "clip_id": "tts-theme-t-v-sada",
+   "file": "tts-theme_t-v-sada_to-hunt.mp3",
+   "type": "tts",
+   "arabic": "صاد"
+  },
+  "t-v-azafa": {
+   "clip_id": "tts-theme-t-v-azafa",
+   "file": "tts-theme_t-v-azafa_to-play-an-instrument.mp3",
+   "type": "tts",
+   "arabic": "عزف"
+  },
+  "t-v-sawwara": {
+   "clip_id": "tts-theme-t-v-sawwara",
+   "file": "tts-theme_t-v-sawwara_to-photograph.mp3",
+   "type": "tts",
+   "arabic": "صور"
+  },
+  "t-v-tasallaqa": {
+   "clip_id": "tts-theme-t-v-tasallaqa",
+   "file": "tts-theme_t-v-tasallaqa_to-climb.mp3",
+   "type": "tts",
+   "arabic": "تسلق"
+  },
+  "t-v-zaraa": {
+   "clip_id": "tts-theme-t-v-zaraa",
+   "file": "tts-theme_t-v-zaraa_to-plant.mp3",
+   "type": "tts",
+   "arabic": "زرع"
+  },
+  "t-n-hiwaya": {
+   "clip_id": "tts-theme-t-n-hiwaya",
+   "file": "tts-theme_t-n-hiwaya_hobby.mp3",
+   "type": "tts",
+   "arabic": "هواية"
+  },
+  "t-n-riyada": {
+   "clip_id": "tts-theme-t-n-riyada",
+   "file": "tts-theme_t-n-riyada_sport.mp3",
+   "type": "tts",
+   "arabic": "رياضة"
+  },
+  "t-n-qiraa": {
+   "clip_id": "tts-theme-t-n-qiraa",
+   "file": "tts-theme_t-n-qiraa_reading.mp3",
+   "type": "tts",
+   "arabic": "قراءة"
+  },
+  "t-n-musiqa": {
+   "clip_id": "tts-theme-t-n-musiqa",
+   "file": "tts-theme_t-n-musiqa_music.mp3",
+   "type": "tts",
+   "arabic": "موسيقى"
+  },
+  "t-n-sayd": {
+   "clip_id": "tts-theme-t-n-sayd",
+   "file": "tts-theme_t-n-sayd_hunting.mp3",
+   "type": "tts",
+   "arabic": "صيد"
+  },
+  "t-n-raqs": {
+   "clip_id": "tts-theme-t-n-raqs",
+   "file": "tts-theme_t-n-raqs_dancing.mp3",
+   "type": "tts",
+   "arabic": "رقص"
+  },
+  "t-n-ghina": {
+   "clip_id": "tts-theme-t-n-ghina",
+   "file": "tts-theme_t-n-ghina_singing.mp3",
+   "type": "tts",
+   "arabic": "غناء"
+  },
+  "t-n-luba": {
+   "clip_id": "tts-theme-t-n-luba",
+   "file": "tts-theme_t-n-luba_toy.mp3",
+   "type": "tts",
+   "arabic": "لعبة"
+  },
+  "t-n-kura": {
+   "clip_id": "tts-theme-t-n-kura",
+   "file": "tts-theme_t-n-kura_ball.mp3",
+   "type": "tts",
+   "arabic": "كرة"
+  },
+  "t-adj-mufaddal": {
+   "clip_id": "tts-theme-t-adj-mufaddal",
+   "file": "tts-theme_t-adj-mufaddal_favorite.mp3",
+   "type": "tts",
+   "arabic": "مفضل"
+  },
+  "t-adj-muthir": {
+   "clip_id": "tts-theme-t-adj-muthir",
+   "file": "tts-theme_t-adj-muthir_exciting.mp3",
+   "type": "tts",
+   "arabic": "مثير"
+  },
+  "t-adj-mashhur": {
+   "clip_id": "tts-theme-t-adj-mashhur",
+   "file": "tts-theme_t-adj-mashhur_famous.mp3",
+   "type": "tts",
+   "arabic": "مشهور"
+  },
+  "t-adj-nashit": {
+   "clip_id": "tts-theme-t-adj-nashit",
+   "file": "tts-theme_t-adj-nashit_active.mp3",
+   "type": "tts",
+   "arabic": "نشيط"
+  },
+  "t-adj-mahir": {
+   "clip_id": "tts-theme-t-adj-mahir",
+   "file": "tts-theme_t-adj-mahir_skillful.mp3",
+   "type": "tts",
+   "arabic": "ماهر"
+  },
+  "t-adj-musiqiyy": {
+   "clip_id": "tts-theme-t-adj-musiqiyy",
+   "file": "tts-theme_t-adj-musiqiyy_musical.mp3",
+   "type": "tts",
+   "arabic": "موسيقي"
+  },
+  "t-adj-hurr": {
+   "clip_id": "tts-theme-t-adj-hurr",
+   "file": "tts-theme_t-adj-hurr_free.mp3",
+   "type": "tts",
+   "arabic": "حر"
+  },
+  "t-adj-mufid": {
+   "clip_id": "tts-theme-t-adj-mufid",
+   "file": "tts-theme_t-adj-mufid_useful.mp3",
+   "type": "tts",
+   "arabic": "مفيد"
+  },
+  "t-adv-ahyanan": {
+   "clip_id": "tts-theme-t-adv-ahyanan",
+   "file": "tts-theme_t-adv-ahyanan_sometimes.mp3",
+   "type": "tts",
+   "arabic": "أحياناً"
+  },
+  "t-adv-nadiran": {
+   "clip_id": "tts-theme-t-adv-nadiran",
+   "file": "tts-theme_t-adv-nadiran_rarely.mp3",
+   "type": "tts",
+   "arabic": "نادراً"
+  },
+  "t-v-ghasala": {
+   "clip_id": "tts-theme-t-v-ghasala",
+   "file": "tts-theme_t-v-ghasala_to-wash.mp3",
+   "type": "tts",
+   "arabic": "غسل"
+  },
+  "t-v-salla": {
+   "clip_id": "tts-theme-t-v-salla",
+   "file": "tts-theme_t-v-salla_to-pray.mp3",
+   "type": "tts",
+   "arabic": "صلى"
+  },
+  "t-v-tasawwaqa": {
+   "clip_id": "tts-theme-t-v-tasawwaqa",
+   "file": "tts-theme_t-v-tasawwaqa_to-shop.mp3",
+   "type": "tts",
+   "arabic": "تسوق"
+  },
+  "t-v-irtaha": {
+   "clip_id": "tts-theme-t-v-irtaha",
+   "file": "tts-theme_t-v-irtaha_to-rest.mp3",
+   "type": "tts",
+   "arabic": "ارتاح"
+  },
+  "t-n-fatur": {
+   "clip_id": "tts-theme-t-n-fatur",
+   "file": "tts-theme_t-n-fatur_breakfast.mp3",
+   "type": "tts",
+   "arabic": "فطور"
+  },
+  "t-n-ghada": {
+   "clip_id": "tts-theme-t-n-ghada",
+   "file": "tts-theme_t-n-ghada_lunch.mp3",
+   "type": "tts",
+   "arabic": "غداء"
+  },
+  "t-n-asha": {
+   "clip_id": "tts-theme-t-n-asha",
+   "file": "tts-theme_t-n-asha_dinner.mp3",
+   "type": "tts",
+   "arabic": "عشاء"
+  },
+  "t-n-wajba": {
+   "clip_id": "tts-theme-t-n-wajba",
+   "file": "tts-theme_t-n-wajba_meal.mp3",
+   "type": "tts",
+   "arabic": "وجبة"
+  },
+  "t-n-nawm": {
+   "clip_id": "tts-theme-t-n-nawm",
+   "file": "tts-theme_t-n-nawm_sleep.mp3",
+   "type": "tts",
+   "arabic": "نوم"
+  },
+  "t-n-munabbih": {
+   "clip_id": "tts-theme-t-n-munabbih",
+   "file": "tts-theme_t-n-munabbih_alarm-clock.mp3",
+   "type": "tts",
+   "arabic": "منبه"
+  },
+  "t-n-layl": {
+   "clip_id": "tts-theme-t-n-layl",
+   "file": "tts-theme_t-n-layl_night.mp3",
+   "type": "tts",
+   "arabic": "ليل"
+  },
+  "t-adj-mutab": {
+   "clip_id": "tts-theme-t-adj-mutab",
+   "file": "tts-theme_t-adj-mutab_tired.mp3",
+   "type": "tts",
+   "arabic": "متعب"
+  },
+  "t-adj-jai": {
+   "clip_id": "tts-theme-t-adj-jai",
+   "file": "tts-theme_t-adj-jai_hungry.mp3",
+   "type": "tts",
+   "arabic": "جائع"
+  },
+  "t-adj-atshan": {
+   "clip_id": "tts-theme-t-adj-atshan",
+   "file": "tts-theme_t-adj-atshan_thirsty.mp3",
+   "type": "tts",
+   "arabic": "عطشان"
+  },
+  "t-adj-wasikh": {
+   "clip_id": "tts-theme-t-adj-wasikh",
+   "file": "tts-theme_t-adj-wasikh_dirty.mp3",
+   "type": "tts",
+   "arabic": "وسخ"
+  },
+  "t-adj-yawmiyy": {
+   "clip_id": "tts-theme-t-adj-yawmiyy",
+   "file": "tts-theme_t-adj-yawmiyy_daily.mp3",
+   "type": "tts",
+   "arabic": "يومي"
+  },
+  "t-adj-ladhidh": {
+   "clip_id": "tts-theme-t-adj-ladhidh",
+   "file": "tts-theme_t-adj-ladhidh_delicious.mp3",
+   "type": "tts",
+   "arabic": "لذيذ"
+  },
+  "t-adj-barid": {
+   "clip_id": "tts-theme-t-adj-barid",
+   "file": "tts-theme_t-adj-barid_cold.mp3",
+   "type": "tts",
+   "arabic": "بارد"
+  },
+  "t-adj-naim": {
+   "clip_id": "tts-theme-t-adj-naim",
+   "file": "tts-theme_t-adj-naim_asleep.mp3",
+   "type": "tts",
+   "arabic": "نائم"
+  },
+  "t-adj-jahiz": {
+   "clip_id": "tts-theme-t-adj-jahiz",
+   "file": "tts-theme_t-adj-jahiz_ready.mp3",
+   "type": "tts",
+   "arabic": "جاهز"
+  },
+  "t-adj-said": {
+   "clip_id": "tts-theme-t-adj-said",
+   "file": "tts-theme_t-adj-said_happy.mp3",
+   "type": "tts",
+   "arabic": "سعيد"
+  },
+  "t-adv-yawmiyyan": {
+   "clip_id": "tts-theme-t-adv-yawmiyyan",
+   "file": "tts-theme_t-adv-yawmiyyan_daily.mp3",
+   "type": "tts",
+   "arabic": "يوميا"
+  },
+  "t-n-amtia": {
+   "clip_id": "tts-theme-t-n-amtia",
+   "file": "tts-theme_t-n-amtia_luggage.mp3",
+   "type": "tts",
+   "arabic": "أمتعة"
+  },
+  "t-n-hubut": {
+   "clip_id": "tts-theme-t-n-hubut",
+   "file": "tts-theme_t-n-hubut_descent.mp3",
+   "type": "tts",
+   "arabic": "هبوط"
+  },
+  "t-adv-mutaakhkhiran": {
+   "clip_id": "tts-theme-t-adv-mutaakhkhiran",
+   "file": "tts-theme_t-adv-mutaakhkhiran_late.mp3",
+   "type": "tts",
+   "arabic": "متأخراً"
+  },
+  "t-adj-mughadir": {
+   "clip_id": "tts-theme-t-adj-mughadir",
+   "file": "tts-theme_t-adj-mughadir_departing.mp3",
+   "type": "tts",
+   "arabic": "مغادر"
+  },
+  "t-n-bitaqat-suud-at-taira": {
+   "clip_id": "tts-theme-t-n-bitaqat-suud-at-taira",
+   "file": "tts-theme_t-n-bitaqat-suud-at-taira_boarding-pass.mp3",
+   "type": "tts",
+   "arabic": "بطاقة صعود الطائرة"
+  },
+  "t-n-haqibat-yad": {
+   "clip_id": "tts-theme-t-n-haqibat-yad",
+   "file": "tts-theme_t-n-haqibat-yad_carry-on-bag.mp3",
+   "type": "tts",
+   "arabic": "حقيبة يد"
+  },
+  "t-n-maktab-at-tasjil": {
+   "clip_id": "tts-theme-t-n-maktab-at-tasjil",
+   "file": "tts-theme_t-n-maktab-at-tasjil_check-in-desk.mp3",
+   "type": "tts",
+   "arabic": "مكتب التسجيل"
+  },
+  "t-n-ijraat-al-amn": {
+   "clip_id": "tts-theme-t-n-ijraat-al-amn",
+   "file": "tts-theme_t-n-ijraat-al-amn_security-check.mp3",
+   "type": "tts",
+   "arabic": "إجراءات الأمن"
+  },
+  "t-n-hizam-al-amtia": {
+   "clip_id": "tts-theme-t-n-hizam-al-amtia",
+   "file": "tts-theme_t-n-hizam-al-amtia_baggage-claim-belt.mp3",
+   "type": "tts",
+   "arabic": "حزام الأمتعة"
+  },
+  "t-n-as-suq-al-hurra": {
+   "clip_id": "tts-theme-t-n-as-suq-al-hurra",
+   "file": "tts-theme_t-n-as-suq-al-hurra_duty-free-shop.mp3",
+   "type": "tts",
+   "arabic": "السوق الحرة"
+  },
+  "t-n-mawid-al-iqla": {
+   "clip_id": "tts-theme-t-n-mawid-al-iqla",
+   "file": "tts-theme_t-n-mawid-al-iqla_departure-takeoff-time.mp3",
+   "type": "tts",
+   "arabic": "موعد الإقلاع"
+  },
+  "t-n-ilgha-ar-rihla": {
+   "clip_id": "tts-theme-t-n-ilgha-ar-rihla",
+   "file": "tts-theme_t-n-ilgha-ar-rihla_flight-cancellation.mp3",
+   "type": "tts",
+   "arabic": "إلغاء الرحلة"
+  },
+  "t-n-tadhkirat-safar": {
+   "clip_id": "tts-theme-t-n-tadhkirat-safar",
+   "file": "tts-theme_t-n-tadhkirat-safar_travel-ticket.mp3",
+   "type": "tts",
+   "arabic": "تذكرة سفر"
+  },
+  "t-phr-sayyidati-sadati": {
+   "clip_id": "tts-theme-t-phr-sayyidati-sadati",
+   "file": "tts-theme_t-phr-sayyidati-sadati_ladies-and-gentlemen.mp3",
+   "type": "tts",
+   "arabic": "سيداتي سادتي"
+  },
+  "t-phr-marhaban-bikum-ala-matn-at-taira": {
+   "clip_id": "tts-theme-t-phr-marhaban-bikum-ala-matn-at-taira",
+   "file": "tts-theme_t-phr-marhaban-bikum-ala-matn-at-taira_welcome-aboard-the-plane.mp3",
+   "type": "tts",
+   "arabic": "مرحباً بكم على متن الطائرة"
+  },
+  "t-phr-yurja-rabt-ahzimat-al-aman": {
+   "clip_id": "tts-theme-t-phr-yurja-rabt-ahzimat-al-aman",
+   "file": "tts-theme_t-phr-yurja-rabt-ahzimat-al-aman_please-fasten-your-seat-belt.mp3",
+   "type": "tts",
+   "arabic": "يرجى ربط أحزمة الأمان"
+  },
+  "t-phr-natamanna-lakum-rihlatan-saida": {
+   "clip_id": "tts-theme-t-phr-natamanna-lakum-rihlatan-saida",
+   "file": "tts-theme_t-phr-natamanna-lakum-rihlatan-saida_we-wish-you-a-pleasant-trip.mp3",
+   "type": "tts",
+   "arabic": "نتمنى لكم رحلة سعيدة"
+  },
+  "t-phr-an-nida-al-akhir": {
+   "clip_id": "tts-theme-t-phr-an-nida-al-akhir",
+   "file": "tts-theme_t-phr-an-nida-al-akhir_final-call.mp3",
+   "type": "tts",
+   "arabic": "النداء الأخير"
+  },
+  "t-phr-hadha-huwa-an-nida-al-akhir-li-r": {
+   "clip_id": "tts-theme-t-phr-hadha-huwa-an-nida-al-akhir-li-r",
+   "file": "tts-theme_t-phr-hadha-huwa-an-nida-al-akhir-li-r_this-is-the-final-call-for-f.mp3",
+   "type": "tts",
+   "arabic": "هذا هو النداء الأخير للرحلة رقم"
+  },
+  "t-phr-ar-raja-at-tawajjuh-ila-al-bawwa": {
+   "clip_id": "tts-theme-t-phr-ar-raja-at-tawajjuh-ila-al-bawwa",
+   "file": "tts-theme_t-phr-ar-raja-at-tawajjuh-ila-al-bawwa_please-proceed-to-gate-numbe.mp3",
+   "type": "tts",
+   "arabic": "الرجاء التوجه إلى البوابة رقم"
+  },
+  "t-phr-ar-raja-min-al-musafirin-ala-mat": {
+   "clip_id": "tts-theme-t-phr-ar-raja-min-al-musafirin-ala-mat",
+   "file": "tts-theme_t-phr-ar-raja-min-al-musafirin-ala-mat_passengers-on-the-flight-are.mp3",
+   "type": "tts",
+   "arabic": "الرجاء من المسافرين على متن الرحلة"
+  },
+  "t-phr-tamma-ilgha-ar-rihla-raqm": {
+   "clip_id": "tts-theme-t-phr-tamma-ilgha-ar-rihla-raqm",
+   "file": "tts-theme_t-phr-tamma-ilgha-ar-rihla-raqm_flight-number-has-been-cance.mp3",
+   "type": "tts",
+   "arabic": "تم إلغاء الرحلة رقم"
+  },
+  "t-phr-tamma-tajil-mawid-iqla-at-taira": {
+   "clip_id": "tts-theme-t-phr-tamma-tajil-mawid-iqla-at-taira",
+   "file": "tts-theme_t-phr-tamma-tajil-mawid-iqla-at-taira_the-departure-time-has-been.mp3",
+   "type": "tts",
+   "arabic": "تم تأجيل موعد إقلاع الطائرة"
+  },
+  "t-phr-bi-sabab-su-al-ahwal-al-jawwiyya": {
+   "clip_id": "tts-theme-t-phr-bi-sabab-su-al-ahwal-al-jawwiyya",
+   "file": "tts-theme_t-phr-bi-sabab-su-al-ahwal-al-jawwiyya_due-to-bad-weather.mp3",
+   "type": "tts",
+   "arabic": "بسبب سوء الأحوال الجوية"
+  },
+  "t-phr-as-suud-ila-at-taira": {
+   "clip_id": "tts-theme-t-phr-as-suud-ila-at-taira",
+   "file": "tts-theme_t-phr-as-suud-ila-at-taira_boarding-the-plane.mp3",
+   "type": "tts",
+   "arabic": "الصعود إلى الطائرة"
+  },
+  "t-phr-hal-badaa-as-suud-ila-at-taira": {
+   "clip_id": "tts-theme-t-phr-hal-badaa-as-suud-ila-at-taira",
+   "file": "tts-theme_t-phr-hal-badaa-as-suud-ila-at-taira_has-boarding-started.mp3",
+   "type": "tts",
+   "arabic": "هل بدأ الصعود إلى الطائرة؟"
+  },
+  "t-phr-natadhir-min-kull-al-musafirin": {
+   "clip_id": "tts-theme-t-phr-natadhir-min-kull-al-musafirin",
+   "file": "tts-theme_t-phr-natadhir-min-kull-al-musafirin_we-apologize-to-all-passenge.mp3",
+   "type": "tts",
+   "arabic": "نعتذر من كل المسافرين"
+  },
+  "t-phr-sa-yatimm-al-ilan-an-mawid-rihla": {
+   "clip_id": "tts-theme-t-phr-sa-yatimm-al-ilan-an-mawid-rihla",
+   "file": "tts-theme_t-phr-sa-yatimm-al-ilan-an-mawid-rihla_another-flight-time-will-be.mp3",
+   "type": "tts",
+   "arabic": "سيتم الإعلان عن موعد رحلة أخرى قريباً"
+  },
+  "t-phr-li-madha-taakhkharat-ar-rihla": {
+   "clip_id": "tts-theme-t-phr-li-madha-taakhkharat-ar-rihla",
+   "file": "tts-theme_t-phr-li-madha-taakhkharat-ar-rihla_why-is-the-flight-delayed.mp3",
+   "type": "tts",
+   "arabic": "لماذا تأخرت الرحلة؟"
+  },
+  "t-phr-amtiati-mafquda": {
+   "clip_id": "tts-theme-t-phr-amtiati-mafquda",
+   "file": "tts-theme_t-phr-amtiati-mafquda_my-luggage-is-missing.mp3",
+   "type": "tts",
+   "arabic": "أمتعتي مفقودة"
+  },
+  "t-phr-kam-al-wazn-al-masmuh-bih": {
+   "clip_id": "tts-theme-t-phr-kam-al-wazn-al-masmuh-bih",
+   "file": "tts-theme_t-phr-kam-al-wazn-al-masmuh-bih_what-is-the-permitted-weight.mp3",
+   "type": "tts",
+   "arabic": "كم الوزن المسموح به؟"
+  }
+ }
+}
