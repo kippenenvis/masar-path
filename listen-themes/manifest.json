@@ -1,7 +1,7 @@
 {
  "title": "Masar Path themed-vocabulary audio",
  "description": "AI-generated (TTS) clips for themed words that had no existing recording. Not human recordings.",
- "clip_count": 132,
+ "clip_count": 138,
  "clips": [
   {
    "id": "tts-theme-t-v-safara",
@@ -16,7 +16,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "سَافَرَ",
    "set": "themes"
@@ -34,7 +34,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "وَصَلَ",
    "set": "themes"
@@ -52,7 +52,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "نَزَلَ",
    "set": "themes"
@@ -70,7 +70,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "دَفَعَ",
    "set": "themes"
@@ -88,7 +88,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "حَزَمَ",
    "set": "themes"
@@ -106,7 +106,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.696,
    "type": "tts",
    "tts_input": "ضَاعَ",
    "set": "themes"
@@ -124,7 +124,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "عَبَرَ",
    "set": "themes"
@@ -142,7 +142,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.72,
    "type": "tts",
    "tts_input": "سَفَر",
    "set": "themes"
@@ -160,7 +160,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.96,
    "type": "tts",
    "tts_input": "تَذْكِرَة",
    "set": "themes"
@@ -178,7 +178,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 1.008,
    "type": "tts",
    "tts_input": "تَأْشِيرَة",
    "set": "themes"
@@ -196,7 +196,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "سَائِح",
    "set": "themes"
@@ -214,7 +214,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "سَفِينَة",
    "set": "themes"
@@ -232,7 +232,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "عُمْلَة",
    "set": "themes"
@@ -250,7 +250,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "حَجْز",
    "set": "themes"
@@ -268,7 +268,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "سِيَاحَة",
    "set": "themes"
@@ -286,7 +286,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "مُرِيح",
    "set": "themes"
@@ -304,7 +304,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "رَخِيص",
    "set": "themes"
@@ -322,7 +322,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "غَالٍ",
    "set": "themes"
@@ -340,7 +340,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "سَرِيع",
    "set": "themes"
@@ -358,7 +358,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "دُوَلِيّ",
    "set": "themes"
@@ -376,7 +376,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.888,
    "type": "tts",
    "tts_input": "مَحَلِّيّ",
    "set": "themes"
@@ -394,7 +394,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "سِيَاحِيّ",
    "set": "themes"
@@ -412,7 +412,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "آمِن",
    "set": "themes"
@@ -430,7 +430,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "لَيْلًا",
    "set": "themes"
@@ -448,7 +448,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "أَقْلَعَ",
    "set": "themes"
@@ -466,7 +466,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.888,
    "type": "tts",
    "tts_input": "هَبَطَ",
    "set": "themes"
@@ -484,7 +484,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "صَعِدَ",
    "set": "themes"
@@ -502,7 +502,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "أَلْغَى",
    "set": "themes"
@@ -520,7 +520,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "فَتَّشَ",
    "set": "themes"
@@ -538,7 +538,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "رَبَطَ",
    "set": "themes"
@@ -556,7 +556,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.912,
    "type": "tts",
    "tts_input": "تَوَجَّهَ",
    "set": "themes"
@@ -574,7 +574,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "وَزَنَ",
    "set": "themes"
@@ -592,7 +592,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "سَجَّلَ",
    "set": "themes"
@@ -610,7 +610,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "أَطْفَأَ",
    "set": "themes"
@@ -628,7 +628,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.696,
    "type": "tts",
    "tts_input": "طَارَ",
    "set": "themes"
@@ -646,7 +646,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "نَادَى",
    "set": "themes"
@@ -664,7 +664,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.888,
    "type": "tts",
    "tts_input": "طَائِرَة",
    "set": "themes"
@@ -682,7 +682,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "طَيَّار",
    "set": "themes"
@@ -700,7 +700,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "رَاكِب",
    "set": "themes"
@@ -718,7 +718,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.888,
    "type": "tts",
    "tts_input": "مُسَافِر",
    "set": "themes"
@@ -736,7 +736,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "وُصُول",
    "set": "themes"
@@ -754,7 +754,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.888,
    "type": "tts",
    "tts_input": "إِقْلَاع",
    "set": "themes"
@@ -772,7 +772,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.888,
    "type": "tts",
    "tts_input": "تَأْخِير",
    "set": "themes"
@@ -790,7 +790,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "نِدَاء",
    "set": "themes"
@@ -808,7 +808,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "دَاخِلِيّ",
    "set": "themes"
@@ -826,7 +826,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "أَخِير",
    "set": "themes"
@@ -844,7 +844,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.96,
    "type": "tts",
    "tts_input": "مَفْتُوح",
    "set": "themes"
@@ -862,7 +862,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.912,
    "type": "tts",
    "tts_input": "إِضَافِيّ",
    "set": "themes"
@@ -880,7 +880,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "قَادِم",
    "set": "themes"
@@ -898,7 +898,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.912,
    "type": "tts",
    "tts_input": "مُسْتَعِدّ",
    "set": "themes"
@@ -916,7 +916,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "كَرِيم",
    "set": "themes"
@@ -934,7 +934,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "حَالًا",
    "set": "themes"
@@ -952,7 +952,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "لَعِبَ",
    "set": "themes"
@@ -970,7 +970,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "رَقَصَ",
    "set": "themes"
@@ -988,7 +988,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "طَبَخَ",
    "set": "themes"
@@ -1006,7 +1006,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.696,
    "type": "tts",
    "tts_input": "صَادَ",
    "set": "themes"
@@ -1024,7 +1024,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "عَزَفَ",
    "set": "themes"
@@ -1042,7 +1042,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "صَوَّرَ",
    "set": "themes"
@@ -1060,7 +1060,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.912,
    "type": "tts",
    "tts_input": "تَسَلَّقَ",
    "set": "themes"
@@ -1078,7 +1078,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "زَرَعَ",
    "set": "themes"
@@ -1096,7 +1096,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "هِوَايَة",
    "set": "themes"
@@ -1114,7 +1114,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "رِيَاضَة",
    "set": "themes"
@@ -1132,7 +1132,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "قِرَاءَة",
    "set": "themes"
@@ -1150,7 +1150,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "مُوسِيقَى",
    "set": "themes"
@@ -1168,7 +1168,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.72,
    "type": "tts",
    "tts_input": "صَيْد",
    "set": "themes"
@@ -1186,7 +1186,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "رَقْص",
    "set": "themes"
@@ -1204,7 +1204,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "غِنَاء",
    "set": "themes"
@@ -1222,7 +1222,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "لُعْبَة",
    "set": "themes"
@@ -1240,7 +1240,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "كُرَة",
    "set": "themes"
@@ -1258,7 +1258,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 1.008,
    "type": "tts",
    "tts_input": "مُفَضَّل",
    "set": "themes"
@@ -1276,7 +1276,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "مُثِير",
    "set": "themes"
@@ -1294,7 +1294,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "مَشْهُور",
    "set": "themes"
@@ -1312,7 +1312,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "نَشِيط",
    "set": "themes"
@@ -1330,7 +1330,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "مَاهِر",
    "set": "themes"
@@ -1348,7 +1348,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.912,
    "type": "tts",
    "tts_input": "مُوسِيقِيّ",
    "set": "themes"
@@ -1366,7 +1366,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.696,
    "type": "tts",
    "tts_input": "حُرّ",
    "set": "themes"
@@ -1384,7 +1384,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "مُفِيد",
    "set": "themes"
@@ -1402,7 +1402,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.936,
    "type": "tts",
    "tts_input": "أَحْيَانًا",
    "set": "themes"
@@ -1420,7 +1420,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "نَادِرًا",
    "set": "themes"
@@ -1438,7 +1438,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "غَسَلَ",
    "set": "themes"
@@ -1456,7 +1456,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.696,
    "type": "tts",
    "tts_input": "صَلَّى",
    "set": "themes"
@@ -1474,7 +1474,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.936,
    "type": "tts",
    "tts_input": "تَسَوَّقَ",
    "set": "themes"
@@ -1492,7 +1492,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.936,
    "type": "tts",
    "tts_input": "اِرْتَاحَ",
    "set": "themes"
@@ -1510,7 +1510,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "فَطُور",
    "set": "themes"
@@ -1528,7 +1528,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "غَدَاء",
    "set": "themes"
@@ -1546,7 +1546,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "عَشَاء",
    "set": "themes"
@@ -1564,7 +1564,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "وَجْبَة",
    "set": "themes"
@@ -1582,7 +1582,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "نَوْم",
    "set": "themes"
@@ -1600,7 +1600,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "مُنَبِّه",
    "set": "themes"
@@ -1618,7 +1618,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.696,
    "type": "tts",
    "tts_input": "لَيْل",
    "set": "themes"
@@ -1636,7 +1636,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.816,
    "type": "tts",
    "tts_input": "مُتْعَب",
    "set": "themes"
@@ -1654,7 +1654,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "جَائِع",
    "set": "themes"
@@ -1672,7 +1672,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "عَطْشَان",
    "set": "themes"
@@ -1690,7 +1690,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "وَسِخ",
    "set": "themes"
@@ -1708,7 +1708,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "يَوْمِيّ",
    "set": "themes"
@@ -1726,7 +1726,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "لَذِيذ",
    "set": "themes"
@@ -1744,7 +1744,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "بَارِد",
    "set": "themes"
@@ -1762,7 +1762,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.744,
    "type": "tts",
    "tts_input": "نَائِم",
    "set": "themes"
@@ -1780,7 +1780,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "جاهِز",
    "set": "themes"
@@ -1798,7 +1798,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.792,
    "type": "tts",
    "tts_input": "سَعِيد",
    "set": "themes"
@@ -1806,7 +1806,7 @@
   {
    "id": "tts-theme-t-adv-yawmiyyan",
    "filename": "tts-theme_t-adv-yawmiyyan_daily.mp3",
-   "arabic": "يوميا",
+   "arabic": "يومياً",
    "transliteration": "yawmiyyan",
    "english": "daily; every day",
    "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
@@ -1816,7 +1816,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.768,
    "type": "tts",
    "tts_input": "يَوْمِيًّا",
    "set": "themes"
@@ -1834,7 +1834,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.456,
+   "duration_seconds": 0.912,
    "type": "tts",
    "tts_input": "أَمْتِعَة",
    "set": "themes"
@@ -1852,7 +1852,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.504,
+   "duration_seconds": 0.84,
    "type": "tts",
    "tts_input": "هُبُوط",
    "set": "themes"
@@ -1870,7 +1870,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 1.152,
    "type": "tts",
    "tts_input": "مُتَأَخِّرًا",
    "set": "themes"
@@ -1888,7 +1888,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "word",
-   "duration_seconds": 0.48,
+   "duration_seconds": 0.864,
    "type": "tts",
    "tts_input": "مُغَادِر",
    "set": "themes"
@@ -1906,7 +1906,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 1.848,
    "type": "tts",
    "tts_input": "بِطَاقَة صُعُود الطَّائِرَة",
    "set": "themes"
@@ -1924,7 +1924,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 1.128,
    "type": "tts",
    "tts_input": "حَقِيبَة يَد",
    "set": "themes"
@@ -1942,7 +1942,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 1.2,
    "type": "tts",
    "tts_input": "مَكْتَب التَّسْجِيل",
    "set": "themes"
@@ -1960,7 +1960,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.344,
    "type": "tts",
    "tts_input": "إِجْرَاءَات الأَمْن",
    "set": "themes"
@@ -1978,7 +1978,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 1.44,
    "type": "tts",
    "tts_input": "حِزَام الأَمْتِعَة",
    "set": "themes"
@@ -1996,7 +1996,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.392,
    "type": "tts",
    "tts_input": "السُّوق الحُرَّة",
    "set": "themes"
@@ -2014,7 +2014,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 1.32,
    "type": "tts",
    "tts_input": "مَوْعِد الإِقْلَاع",
    "set": "themes"
@@ -2032,7 +2032,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.224,
    "type": "tts",
    "tts_input": "إِلْغَاء الرِّحْلَة",
    "set": "themes"
@@ -2050,7 +2050,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 1.272,
    "type": "tts",
    "tts_input": "تَذْكِرَة سَفَر",
    "set": "themes"
@@ -2068,7 +2068,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 1.44,
    "type": "tts",
    "tts_input": "سَيِّدَاتِي سَادَتِي",
    "set": "themes"
@@ -2086,7 +2086,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 2.304,
    "type": "tts",
    "tts_input": "مَرْحَبًا بِكُمْ عَلَى مَتْنِ الطَّائِرَة",
    "set": "themes"
@@ -2104,7 +2104,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 2.04,
    "type": "tts",
    "tts_input": "يُرْجَى رَبْطُ أَحْزِمَةِ الأَمَان",
    "set": "themes"
@@ -2122,7 +2122,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 2.4,
    "type": "tts",
    "tts_input": "نَتَمَنَّى لَكُمْ رِحْلَةً سَعِيدَة",
    "set": "themes"
@@ -2140,7 +2140,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.248,
    "type": "tts",
    "tts_input": "النِّدَاء الأَخِير",
    "set": "themes"
@@ -2158,7 +2158,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 2.88,
    "type": "tts",
    "tts_input": "هٰذَا هُوَ النِّدَاءُ الأَخِيرُ لِلرِّحْلَةِ رَقْم",
    "set": "themes"
@@ -2176,7 +2176,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 2.688,
    "type": "tts",
    "tts_input": "الرَّجَاءُ التَّوَجُّهُ إِلَى البَوَّابَةِ رَقْم",
    "set": "themes"
@@ -2194,7 +2194,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 3.144,
    "type": "tts",
    "tts_input": "الرَّجَاءُ مِنَ المُسَافِرِينَ عَلَى مَتْنِ الرِّحْلَة",
    "set": "themes"
@@ -2212,7 +2212,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 2.016,
    "type": "tts",
    "tts_input": "تَمَّ إِلْغَاءُ الرِّحْلَةِ رَقْم",
    "set": "themes"
@@ -2230,7 +2230,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 2.544,
    "type": "tts",
    "tts_input": "تَمَّ تَأْجِيلُ مَوْعِدِ إِقْلَاعِ الطَّائِرَة",
    "set": "themes"
@@ -2248,7 +2248,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 2.352,
    "type": "tts",
    "tts_input": "بِسَبَبِ سُوءِ الأَحْوَالِ الجَوِّيَّة",
    "set": "themes"
@@ -2266,7 +2266,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.704,
    "type": "tts",
    "tts_input": "الصُّعُود إِلَى الطَّائِرَة",
    "set": "themes"
@@ -2284,7 +2284,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 2.208,
    "type": "tts",
    "tts_input": "هَلْ بَدَأَ الصُّعُودُ إِلَى الطَّائِرَة",
    "set": "themes"
@@ -2302,7 +2302,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.48,
+   "duration_seconds": 2.232,
    "type": "tts",
    "tts_input": "نَعْتَذِرُ مِنْ كُلِّ المُسَافِرِين",
    "set": "themes"
@@ -2320,7 +2320,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 3.624,
    "type": "tts",
    "tts_input": "سَيَتِمُّ الإِعْلَانُ عَنْ مَوْعِدِ رِحْلَةٍ أُخْرَى قَرِيبًا",
    "set": "themes"
@@ -2338,7 +2338,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.944,
    "type": "tts",
    "tts_input": "لِمَاذَا تَأَخَّرَتِ الرِّحْلَة",
    "set": "themes"
@@ -2356,7 +2356,7 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.456,
+   "duration_seconds": 1.632,
    "type": "tts",
    "tts_input": "أَمْتِعَتِي مَفْقُودَة",
    "set": "themes"
@@ -2374,9 +2374,117 @@
    "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
    "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary or the cited phrase source. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
    "category": "phrase",
-   "duration_seconds": 0.504,
+   "duration_seconds": 1.944,
    "type": "tts",
    "tts_input": "كَمِ الوَزْنُ المَسْمُوحُ بِه",
+   "set": "themes"
+  },
+  {
+   "id": "tts-fix-c8-41",
+   "filename": "tts-fix_c8-41.mp3",
+   "arabic": "فرش",
+   "transliteration": "farrasha",
+   "english": "to brush",
+   "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
+   "source": "Synthetic TTS (Nabra-7M-Distill ONNX)",
+   "license": "Apache-2.0 (TTS model; synthetic audio)",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
+   "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
+   "category": "word",
+   "duration_seconds": 0.816,
+   "type": "tts",
+   "tts_input": "فَرَّشَ",
+   "set": "themes"
+  },
+  {
+   "id": "tts-fix-b26-15",
+   "filename": "tts-fix_b26-15.mp3",
+   "arabic": "حول",
+   "transliteration": "ḥawwala",
+   "english": "to change",
+   "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
+   "source": "Synthetic TTS (Nabra-7M-Distill ONNX)",
+   "license": "Apache-2.0 (TTS model; synthetic audio)",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
+   "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
+   "category": "word",
+   "duration_seconds": 0.768,
+   "type": "tts",
+   "tts_input": "حَوَّلَ",
+   "set": "themes"
+  },
+  {
+   "id": "tts-fix-b29-02",
+   "filename": "tts-fix_b29-02.mp3",
+   "arabic": "استرخى",
+   "transliteration": "istarkhā",
+   "english": "to relax; to hang loose",
+   "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
+   "source": "Synthetic TTS (Nabra-7M-Distill ONNX)",
+   "license": "Apache-2.0 (TTS model; synthetic audio)",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
+   "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
+   "category": "word",
+   "duration_seconds": 0.936,
+   "type": "tts",
+   "tts_input": "اِسْتَرْخَى",
+   "set": "themes"
+  },
+  {
+   "id": "tts-fix-b29-08",
+   "filename": "tts-fix_b29-08.mp3",
+   "arabic": "أوصى",
+   "transliteration": "awṣā",
+   "english": "to recommend",
+   "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
+   "source": "Synthetic TTS (Nabra-7M-Distill ONNX)",
+   "license": "Apache-2.0 (TTS model; synthetic audio)",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
+   "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
+   "category": "word",
+   "duration_seconds": 0.864,
+   "type": "tts",
+   "tts_input": "أَوْصَى",
+   "set": "themes"
+  },
+  {
+   "id": "tts-fix-b29-05",
+   "filename": "tts-fix_b29-05.mp3",
+   "arabic": "أقلع عن",
+   "transliteration": "aqlaʿa ʿan",
+   "english": "to quit",
+   "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
+   "source": "Synthetic TTS (Nabra-7M-Distill ONNX)",
+   "license": "Apache-2.0 (TTS model; synthetic audio)",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
+   "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
+   "category": "phrase",
+   "duration_seconds": 1.032,
+   "type": "tts",
+   "tts_input": "أَقْلَعَ عَنْ",
+   "set": "themes"
+  },
+  {
+   "id": "tts-fix-c7-12",
+   "filename": "tts-fix_c7-12.mp3",
+   "arabic": "علم الأحياء",
+   "transliteration": "ʿilm al-aḥyāʾ",
+   "english": "biology",
+   "source_url": "https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX",
+   "source": "Synthetic TTS (Nabra-7M-Distill ONNX)",
+   "license": "Apache-2.0 (TTS model; synthetic audio)",
+   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+   "author": "Synthetic voice (Nabra-7M-Distill, voice pack af_msa)",
+   "attribution": "Synthetic speech (not a human recording) generated locally with Nabra-7M-Distill (oddadmix, Apache-2.0), ONNX build, voice pack af_msa, from fully vowelized text taken from Wiktionary. Text-to-phoneme: espeak-ng via misaki (GPL-3.0, used as a tool only). Converted to MP3.",
+   "category": "phrase",
+   "duration_seconds": 1.128,
+   "type": "tts",
+   "tts_input": "عِلْم الْأَحْيَاء",
    "set": "themes"
   }
  ]

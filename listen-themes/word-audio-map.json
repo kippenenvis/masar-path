@@ -604,7 +604,7 @@
    "clip_id": "tts-theme-t-adv-yawmiyyan",
    "file": "tts-theme_t-adv-yawmiyyan_daily.mp3",
    "type": "tts",
-   "arabic": "يوميا"
+   "arabic": "يومياً"
   },
   "t-n-amtia": {
    "clip_id": "tts-theme-t-n-amtia",
@@ -791,6 +791,42 @@
    "file": "tts-theme_t-phr-kam-al-wazn-al-masmuh-bih_what-is-the-permitted-weight.mp3",
    "type": "tts",
    "arabic": "كم الوزن المسموح به؟"
+  },
+  "c8-41": {
+   "clip_id": "tts-fix-c8-41",
+   "file": "tts-fix_c8-41.mp3",
+   "type": "tts",
+   "arabic": "فرش"
+  },
+  "b26-15": {
+   "clip_id": "tts-fix-b26-15",
+   "file": "tts-fix_b26-15.mp3",
+   "type": "tts",
+   "arabic": "حول"
+  },
+  "b29-02": {
+   "clip_id": "tts-fix-b29-02",
+   "file": "tts-fix_b29-02.mp3",
+   "type": "tts",
+   "arabic": "استرخى"
+  },
+  "b29-08": {
+   "clip_id": "tts-fix-b29-08",
+   "file": "tts-fix_b29-08.mp3",
+   "type": "tts",
+   "arabic": "أوصى"
+  },
+  "b29-05": {
+   "clip_id": "tts-fix-b29-05",
+   "file": "tts-fix_b29-05.mp3",
+   "type": "tts",
+   "arabic": "أقلع عن"
+  },
+  "c7-12": {
+   "clip_id": "tts-fix-c7-12",
+   "file": "tts-fix_c7-12.mp3",
+   "type": "tts",
+   "arabic": "علم الأحياء"
   }
  }
 }
