@@ -1,6 +1,6 @@
 # Attribution for MSA speech clips
 
-1342 clips: **719 human recordings** and **623 synthetic TTS clips**. Web-ready MP3s are in `mp3/` (short clips: mono 24 kHz 64 kbps, normalized to about -16 LUFS; the first 200 clips keep their original 44.1 kHz/128 kbps conversion unless re-processed in the QA pass). Originals are kept in `originals/` on the box (not in the mp3 zip).
+1342 clips: **718 human recordings** and **624 synthetic TTS clips**. Web-ready MP3s are in `mp3/` (short clips: mono 24 kHz 64 kbps, normalized to about -16 LUFS; the first 200 clips keep their original 44.1 kHz/128 kbps conversion unless re-processed in the QA pass). Originals are kept in `originals/` on the box (not in the mp3 zip).
 Every clip has its own license, author and attribution in `manifest.json` / `manifest.csv`; `word-audio-map.json` maps each app word to a clip. Converting to MP3 (and trimming silence / loudness normalization) is a change that must be mentioned under Creative Commons licenses.
 
 ## How to reuse
@@ -14,10 +14,10 @@ Every clip has its own license, author and attribution in `manifest.json` / `man
 ## Sources
 
 - Shtooka Project: 366 clips
-- Lingua Libre / Wikimedia Commons: 326 clips
+- Lingua Libre / Wikimedia Commons: 325 clips
 - Wikimedia Commons (Arabic pronunciation): 26 clips
 - LibriVox / Internet Archive: 1 clips
-- Synthetic TTS (SILMA TTS v1, Apache-2.0): 567 clips
+- Synthetic TTS (SILMA TTS v1, Apache-2.0): 568 clips
 - Synthetic TTS (Nabra-7M-Distill ONNX): 56 clips
 
 Source details:
@@ -29,9 +29,9 @@ Source details:
 
 ## Synthetic TTS
 
-623 clips for app words that had no open-license human recording, in two engines (per-clip engine in `manifest.json` field `tts_engine`; spoken text in `tts_input`):
+624 clips for app words that had no open-license human recording, in two engines (per-clip engine in `manifest.json` field `tts_engine`; spoken text in `tts_input`):
 
-- **SILMA TTS v1** — 567 clips (re-generated in the 2026-12-06 audio QA pass where it scored more clearly than the original). SILMA AI, 150M-parameter F5-TTS-architecture model. **Model weights: Apache-2.0** (https://huggingface.co/silma-ai/silma-tts); code: MIT (https://github.com/SILMA-AI/silma-tts). Voice: cloned from SILMA's **`silma-ref-voice-commercial.wav`**, the reference voice the project designates for commercial use (the default `ar.ref.24k.wav` is demo-only / non-commercial and was NOT used). Input was hand-vocalized (tashkeel) MSA text. Generated locally; loudness-normalized and converted to MP3.
+- **SILMA TTS v1** — 568 clips (re-generated in the 2026-12-06 audio QA pass where it scored more clearly than the original). SILMA AI, 150M-parameter F5-TTS-architecture model. **Model weights: Apache-2.0** (https://huggingface.co/silma-ai/silma-tts); code: MIT (https://github.com/SILMA-AI/silma-tts). Voice: cloned from SILMA's **`silma-ref-voice-commercial.wav`**, the reference voice the project designates for commercial use (the default `ar.ref.24k.wav` is demo-only / non-commercial and was NOT used). Input was hand-vocalized (tashkeel) MSA text. Generated locally; loudness-normalized and converted to MP3.
 - **Nabra-7M-Distill** — 56 clips (original engine; kept where SILMA did not score better, or re-generated with corrected diacritics). Oddadmix; model weights and code Apache-2.0; https://huggingface.co/oddadmix/Nabra-7M-Distill-ONNX, voice pack `af_msa`.
 
 Pipeline tools (used only to prepare input, not distributed): espeak-ng (GPL-3.0) via misaki for phonemes; camel-tools MLE diacritizer with CALIMA MSA r13 data (GPL-2.0 data) for tashkeel on words that lacked it. Automatic diacritization can be wrong, so these clips are a fallback, not a pronunciation reference.
@@ -728,11 +728,10 @@ Rejected TTS options: Piper ar_JO kareem (training dataset has no stated license
 - `ll-rashed-aljahdali-waha` — واحة — Pronunciation of «واحة» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Rashed_Aljahdali-%D9%88%D8%A7%D8%AD%D8%A9.wav. Converted to MP3.
 - `ll-rashed-aljahdali-yawm-as-sabt` — يوم السبت — Pronunciation of «يوم السبت» by Rashed Aljahdali, Lingua Libre, Wikimedia Commons (CC BY 4.0). Source: https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Rashed_Aljahdali-%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B3%D8%A8%D8%AA.wav. Converted to MP3.
 
-### CC BY-SA 3.0 (34 clips)
+### CC BY-SA 3.0 (33 clips)
 
 - `ll-zinou2go-marhaban` — مرحبا — Pronunciation of «مرحبا» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7.wav. Converted to MP3.
 - `commons-as-salamu-alaykum` — السلام عليكم — Pronunciation of «السلام عليكم» by TwoThirty at English Wikibooks, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%D8%B9%D9%84%D9%8A%D9%83%D9%85.oga. Converted to MP3.
-- `ll-zinou2go-ahlan-wa-sahlan` — أهلا وسهلا — Pronunciation of «أهلا وسهلا» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%A3%D9%87%D9%84%D8%A7_%D9%88%D8%B3%D9%87%D9%84%D8%A7.wav. Converted to MP3.
 - `commons-al-hamdu-li-llah` — الحمد لله — Pronunciation of «الحمد لله» by ArabicAudios, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3AAr-%D8%A7%D9%84%D8%AD%D9%85%D8%AF_%D9%84%D9%84%D9%87.ogg. Converted to MP3.
 - `ll-zinou2go-naam` — نَعَم — Pronunciation of «نَعَم» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D9%86%D9%8E%D8%B9%D9%8E%D9%85.wav. Converted to MP3.
 - `ll-zinou2go-ana` — انا — Pronunciation of «انا» by Zinou2go, Lingua Libre, Wikimedia Commons (CC BY-SA 3.0). Source: https://commons.wikimedia.org/wiki/File%3ALL-Q13955_%28ara%29-Zinou2go-%D8%A7%D9%86%D8%A7.wav. Converted to MP3.

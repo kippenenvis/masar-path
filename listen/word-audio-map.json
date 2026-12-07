@@ -6,8 +6,8 @@
  "mapped": 1353,
  "uncovered": [],
  "counts": {
-  "existing-clip": 128,
-  "tts": 650,
+  "existing-clip": 127,
+  "tts": 651,
   "new-human-clip": 575
  },
  "unique_clips_used": 1256,
@@ -17,13 +17,13 @@
    "arabic": "أهلاً وسهلاً",
    "voiced_text": "أهلاً وسهلاً",
    "deck": "ch1",
-   "clip_id": "ll-zinou2go-ahlan-wa-sahlan",
+   "clip_id": "tts-ahlan-wa-sahlan",
    "filename": "lingualibre-zinou2go_ahlan-wa-sahlan_hello-and-welcome.mp3",
    "path": "mp3/lingualibre-zinou2go_ahlan-wa-sahlan_hello-and-welcome.mp3",
-   "type": "human",
-   "match": "existing-clip",
-   "source": "Lingua Libre / Wikimedia Commons",
-   "license": "CC BY-SA 3.0"
+   "type": "tts",
+   "match": "tts",
+   "source": "Synthetic TTS (SILMA TTS v1, F5-TTS architecture)",
+   "license": "Apache-2.0 (model weights); MIT (code); commercial-use reference voice"
   },
   {
    "id": "c1-02",
@@ -17604,9 +17604,9 @@
  ],
  "by_id": {
   "c1-01": {
-   "clip_id": "ll-zinou2go-ahlan-wa-sahlan",
+   "clip_id": "tts-ahlan-wa-sahlan",
    "file": "mp3/lingualibre-zinou2go_ahlan-wa-sahlan_hello-and-welcome.mp3",
-   "type": "human"
+   "type": "tts"
   },
   "c1-02": {
    "clip_id": "tts-asada-allahu-sabahakum",
@@ -24369,5 +24369,5 @@
    "type": "human"
   }
  },
- "qa_note": "Updated 2026-12-06 after audio QA: source/license/type fields reflect replaced clips; ids and filenames unchanged."
+ "qa_note": "Updated 2026-12-06 after audio QA: source/license/type fields reflect replaced clips; ids and filenames unchanged.  2026-12-07: c1-01 أهلاً وسهلاً replaced (same filename) with SILMA TTS v1 commercial-voice clip; previous Lingua Libre/Zinou2go recording was gated/choppy with a click and trailing noise."
 }

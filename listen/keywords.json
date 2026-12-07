@@ -35,10 +35,9 @@
     "arabic": "أهلا",
     "transliteration": "ahlan",
     "english_meaning": "hello",
-    "frequency": 2,
+    "frequency": 1,
     "clip_ids": [
-      "ll-kareem-akbarali-ahlan",
-      "ll-zinou2go-ahlan-wa-sahlan"
+      "ll-kareem-akbarali-ahlan"
     ]
   },
   {
@@ -5989,15 +5988,6 @@
     "frequency": 1,
     "clip_ids": [
       "shtooka-mustapha-wsada"
-    ]
-  },
-  {
-    "arabic": "وسهلا",
-    "transliteration": "wa sahlan",
-    "english_meaning": "and welcome (part of ahlan wa sahlan)",
-    "frequency": 1,
-    "clip_ids": [
-      "ll-zinou2go-ahlan-wa-sahlan"
     ]
   },
   {
